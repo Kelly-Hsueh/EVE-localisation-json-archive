@@ -172153,7 +172153,7 @@
     },
     "101849": {
         "en": "Prostitute",
-        "zh": "失足妇女"
+        "zh": "妓女"
     },
     "101850": {
         "en": "Freebooter's Key Beta",
@@ -697349,7 +697349,7 @@
     },
     "258907": {
         "en": "Operation of {[item]item.name} requires the following {[numeric]skillCount -> \"skill\", \"skills\"}: {requiredSkills}.",
-        "zh": "{[item]item.name}操作需要使用以下{[numeric]skillCount -> “技能”}：{requiredSkills}。"
+        "zh": "{[item]item.name}操作需要使用以下{[numeric]skillCount -> \"技能\", \"技能\"}：{requiredSkills}。"
     },
     "258908": {
         "en": "You have taken {item} off the {otheritem} before trying to sell it.",
@@ -711553,7 +711553,7 @@
     },
     "267761": {
         "en": "\"A den of thieves, scoundrels, bandits, black market dealers, gamblers, and traitors. We will bring it to heel.\"<br><br><i>- Executive General Heika Torigo.</i>",
-        "zh": "“一个污秽之所，满是乱序者、恶棍、强盗、黑市贩子、赌徒、老板和失足妇女。总之，是个度假的好地方”<br><br><i>- 某盖伦特议员。</i>"
+        "zh": "“一个污秽之所，满是乱序者、恶棍、强盗、黑市贩子、赌徒、老板和妓女。总之，是个度假的好地方”<br><br><i>- 某盖伦特议员。</i>"
     },
     "267762": {
         "en": "Metropolis",
@@ -765657,15 +765657,15 @@
     },
     "286470": {
         "en": "Hematos",
-        "zh": "未来人类级"
+        "zh": "溢血级"
     },
     "286471": {
         "en": "The Hematos is one of the smallest Blood Raider vessels in existence, though that doesn't make its appearance any less terrifying to the hapless innocents it may encounter. Like a spider, it is built to trap and drain any victim careless enough to wander into its clutches.\r\n\r\nThe Hematos is often employed by novice ship captains and staffed with crew that may not quite have mastered the art of bloodletting, which goes some way to explain its saturation of onboard cleaning systems.",
-        "zh": "未来人类级是血袭者现役体型最小的舰船之一，不过这并不妨碍它的猎物在看到它可怖的外形时感到无助与绝望。它就像蜘蛛一样，先捕获那些不小心落到它陷阱中的倒霉蛋，然后把它们一点点吸干。\n\n驾驶未来人类级的舰长往往是刚出道的菜鸟，船员们也没有完全掌握放血的艺术，这大概也解释了船上的清洁系统总是趋于饱和的原因。"
+        "zh": "溢血级是血袭者现役体型最小的舰船之一，不过这并不妨碍它的猎物在看到它可怖的外形时感到无助与绝望。它就像蜘蛛一样，先捕获那些不小心落到它陷阱中的倒霉蛋，然后把它们一点点吸干。\n\n驾驶溢血级的舰长往往是刚出道的菜鸟，船员们也没有完全掌握放血的艺术，这大概也解释了船上的清洁系统总是趋于饱和的原因。"
     },
     "286472": {
         "en": "Hematos Blueprint",
-        "zh": "未来人类级蓝图"
+        "zh": "溢血级蓝图"
     },
     "286473": {
         "en": "{charName} has accepted surrender offer from {offeringName}. The war will end in 24 hours. You received {iskOffer} as part of the surrender.",
@@ -782365,7 +782365,7 @@
     },
     "294484": {
         "en": "Gecko",
-        "zh": "壁虎级"
+        "zh": "壁虎"
     },
     "294485": {
         "en": "The Gecko was one of the results of the explosion in new technology deriving from the covert and highly illegal research labs known as Ghost Sites. It is a superdrone whose structure bears some similarity to Heavy Drones, but whose function is far deadlier.\r\n\r\nThe Gecko uses up twice the bandwidth of a regular drone, and in turn comes with twice the combat capabilities at much less the skill cost. It accomplishes this in part through an enigmatic new advancement in the theory of remote operations, which allows clone pilots much greater control of detached high-velocity equipment than had hereto been possible.",
@@ -782373,7 +782373,7 @@
     },
     "294486": {
         "en": "Gecko Blueprint",
-        "zh": "壁虎级蓝图"
+        "zh": "壁虎蓝图"
     },
     "294487": {
         "en": "Mackinaw ORE Development Edition",
@@ -853481,7 +853481,7 @@
     },
     "506172": {
         "en": "“Oh yeah, I was at C0T-77 when the fusion reactor went critical and blew the side out of the Crown Seven mineworks. We got more promethium out of the debris field in a day than in a month of drilling. I guess it got someone to thinking.” <i>– Ramon Fulcan, veteran moon-mining engineer</i>\r\n\r\nThe Tatara Refinery is a large-sized structure from the Upwell Consortium and specialized for moon-mining and reaction-based industrial operations. The Tatara is the heavy-duty, extended operations refinery in the Upwell Consortium’s line of industrial structures, and is able to use Upwell's Standup Service modules, allowing flexibility and customization of its functions. \r\n\r\nThis dedicated extraction and refining structure also provides access to Upwell’s L-Set line of rigs designed to improve productivity and optimization of various aspects of chemical reaction and moon-mining operations. The Tatara has docking facilities for subcapital ships, freighters, and capital industrial ships.\r\n\r\nThe Moon Drill Service Module can only be installed if the Refinery is deployed on the eligible moon mining position.",
-        "zh": "“啊，没错，C0T-77的聚变反应堆出事故炸飞了半个采矿地点那次，我就在现场。之后我们一天中从残骸里弄出来的钷比我们钻探一个月都来得多。我估计肯定有人从中受到了启发” <i>– 拉蒙·福尔肯，一位经验丰富的卫星开采工程师</i>\n\n\n\n塔塔拉精炼厂是昇威财团的一座大型建筑，专用于卫星开采和与反应相关的工业活动。阿塔诺是昇威财团工业建筑中的重载多功能精炼厂，还能使用昇威的屹立服务装备，从而实现更灵活且可定制的功能。 \n\n\n\n这座专门的开采和精炼建筑还提供昇威的大型改装件生产线，制造出的改装件能从多方面提高和优化化学反应和研卫星开采作业的生产率。塔塔拉还拥有可供非旗舰、火箭和旗舰级工业舰使用的停靠设施。\n\n\n\n卫星钻探服务装备只能安装在部署于合理的卫星开采位置的精炼厂上。"
+        "zh": "“啊，没错，C0T-77的聚变反应堆出事故炸飞了半个采矿地点那次，我就在现场。之后我们一天中从残骸里弄出来的钷比我们钻探一个月都来得多。我估计肯定有人从中受到了启发。” <i>– 拉蒙·福尔肯，一位经验丰富的卫星开采工程师</i>\n\n塔塔拉精炼厂是昇威财团的一座大型建筑，专用于卫星开采和与反应相关的工业活动。塔塔拉是昇威财团工业建筑中的重载多功能精炼厂，还能使用昇威的屹立服务装备，从而实现更灵活且可定制的功能。 \n\n这座专门的开采和精炼建筑还提供昇威的大型改装件生产线，制造出的改装件能从多方面提高和优化化学反应和卫星开采作业的生产率。塔塔拉还拥有可供非旗舰、货舰和旗舰级工业舰使用的停靠设施。\n\n卫星钻探服务装备只能安装在部署于合理的卫星开采位置的精炼厂上。"
     },
     "506173": {
         "en": "Custom gate 1",
@@ -877613,7 +877613,7 @@
     },
     "514569": {
         "en": "Add Crop Frame",
-        "zh": "添加军团边框"
+        "zh": "添加裁剪框"
     },
     "514570": {
         "en": "Add Left Arrow",
@@ -903549,7 +903549,7 @@
     },
     "524641": {
         "en": "Other locations - {[numeric]blueprints} {[numeric]blueprints -> \"Blueprint\", \"Blueprints\"} ",
-        "zh": "其他地点 -{[numeric]blueprints}{[numeric]blueprints -> “蓝图”、“蓝图们”} "
+        "zh": "其他地点 - {[numeric]blueprints}张{[numeric]blueprints -> \"蓝图\", \"蓝图\"} "
     },
     "524642": {
         "en": "Train Now To Level 1",
@@ -962265,7 +962265,7 @@
     },
     "550908": {
         "en": "Location Folder",
-        "zh": "地点文件夹156"
+        "zh": "地点文件夹"
     },
     "550909": {
         "en": "Show Access List Info",
@@ -971237,7 +971237,7 @@
     },
     "554194": {
         "en": "My HyperNodes<br>{active} / {owned} ({total} total)",
-        "zh": "我的超网节点<br>{active} / {owned} (供{total})"
+        "zh": "我的超网节点<br>{active} / {owned} (共{total})"
     },
     "554195": {
         "en": "Create",
@@ -1039225,7 +1039225,7 @@
     },
     "586691": {
         "en": "Residue Quantity",
-        "zh": "剩余数量"
+        "zh": "残渣数量"
     },
     "586692": {
         "en": "Residue Volume",
@@ -1045757,7 +1045757,7 @@
     },
     "589174": {
         "en": "Aralez",
-        "zh": "翼灵级"
+        "zh": "翼灵"
     },
     "589175": {
         "en": "A prototype medium combat drone designed by Mordu’s Legion.",
@@ -1045773,7 +1045773,7 @@
     },
     "589178": {
         "en": "Aralez Blueprint",
-        "zh": "翼灵级蓝图"
+        "zh": "翼灵蓝图"
     },
     "589179": {
         "en": "Warp Matrix Conduit Trace",
@@ -1083381,7 +1083381,7 @@
     },
     "637578": {
         "en": "Hematos Corporation Emblem",
-        "zh": "未来人类级军团纹章"
+        "zh": "溢血级军团纹章"
     },
     "637579": {
         "en": "Emblems by Paragon bring new light to your ship personalization.\r\n\r\nBy accessing your registered identity data, these nanoholographic projections emblazon your favorite vessels with symbols that matter to you. And now, by utilizing the latest in cloud-based AI synchronization, emblems remain stable even during warp.\r\n\r\nVisit your nearest IRIS and take part in Paragon's latest initiatives to unlock new emblems today.\r\n\r\nParagon; be more.\r\n\r\nWARNING: Emblems are auto-injected on purchases and cannot be transferred or traded between capsuleers. The Paragon corporation accepts no liability for failed transfer attempts.",
@@ -1084005,7 +1084005,7 @@
     },
     "637734": {
         "en": "Hematos Alliance Emblem",
-        "zh": "未来人类级联盟纹章"
+        "zh": "溢血级联盟纹章"
     },
     "637735": {
         "en": "Emblems by Paragon bring new light to your ship personalization.\r\n\r\nBy accessing your registered identity data, these nanoholographic projections emblazon your favorite vessels with symbols that matter to you. And now, by utilizing the latest in cloud-based AI synchronization, emblems remain stable even during warp.\r\n\r\nVisit your nearest IRIS and take part in Paragon's latest initiatives to unlock new emblems today.\r\n\r\nParagon; be more.\r\n\r\nWARNING: Emblems are auto-injected on purchases and cannot be transferred or traded between capsuleers. The Paragon corporation accepts no liability for failed transfer attempts.",
@@ -1102069,7 +1102069,7 @@
     },
     "649046": {
         "en": "{[numeric]numKills} {[numeric]numKills -> \"Kill\", \"Kills\"} in the Last Hour",
-        "zh": "过去一小时内的击杀次数为{[numeric]numKills} {[numeric]numKills -> }"
+        "zh": "过去一小时内的击杀次数为{[numeric]numKills}"
     },
     "649047": {
         "en": "[HF] No Escape - Combat Spawner",
@@ -1130193,7 +1130193,7 @@
     },
     "711538": {
         "en": "Insufficient {[item]type_id.name} available in Active Ship Cargo or Item Hangar ({[numeric]available_amount} {[numeric]available_amount -> \"unit\", \"units\"} available)",
-        "zh": "当前舰船货舱或物品机库内可用的{[item]type_id.name}不足（{[numeric]available_amount} {[numeric]available_amount -> “单位”}可用{[numeric]available_amount}个{[numeric]available_amount -> \"单位\", \"单位\"}可用）"
+        "zh": "当前舰船货舱或物品机库内可用的{[item]type_id.name}不足（{[numeric]available_amount}{[numeric]available_amount -> \"单位\", \"单位\"}可用）"
     },
     "711543": {
         "en": "Insufficient PLEX in Wallet ({[numeric]plex_balance, useGrouping})",
@@ -1175945,7 +1175945,7 @@
     },
     "1013521": {
         "en": "{[numeric]amount, useGrouping} {[numeric]amount -> \"day\", \"days\"} Omega time",
-        "zh": "{[numeric]amount, useGrouping} {[numeric]amount -> \"天\"、\"天\"}欧米伽克隆时间"
+        "zh": "{[numeric]amount, useGrouping}{[numeric]amount -> \"天\", \"天\"}欧米伽克隆时间"
     },
     "1013522": {
         "en": "Alpha",
@@ -1175957,7 +1175957,7 @@
     },
     "1013527": {
         "en": "{name} Copy ({[numeric]amount, useGrouping} {[numeric]amount -> \"run\", \"runs\"})",
-        "zh": "{name}复制（{[numeric]amount, useGrouping}{[numeric]amount -> \"轮\"，\"轮\"}）"
+        "zh": "{name}复制（{[numeric]amount, useGrouping}{[numeric]amount -> \"轮\", \"轮\"}）"
     },
     "1013555": {
         "en": "Pilot's License Extension (PLEX)",
@@ -1183305,7 +1183305,7 @@
     },
     "1018632": {
         "en": "{[numeric]amount} {[numeric]amount -> \"SARO Black Sites\", \"SARO Black Sites\"} in system",
-        "zh": "星系中的{[numeric]amount}{[numeric]amount -> 个“法序局秘密地点”}"
+        "zh": "星系中的{[numeric]amount}个{[numeric]amount -> \"法序局秘密地点\", \"法序局秘密地点\"}"
     },
     "1018633": {
         "en": "Bhaalgorn Wreck",
@@ -1183513,7 +1183513,7 @@
     },
     "1018775": {
         "en": "{[numeric]amount} {[numeric]amount -> \"SARO Black Site\", \"SARO Black Sites\"} in system",
-        "zh": "星系中的{[numeric]amount}{[numeric]amount -> 个“法序局秘密地点”}"
+        "zh": "星系中的{[numeric]amount}个{[numeric]amount -> \"法序局秘密地点\", \"法序局秘密地点\"}"
     },
     "1018779": {
         "en": "The selected item is not valid for this operation.",
@@ -1224309,7 +1224309,7 @@
     },
     "1044457": {
         "en": "{[numeric]numContributors} {[numeric]numContributors-> \"Active Contributor\", \"Active Contributors\"}",
-        "zh": "{[numeric]numContributors}次{[numeric]numContributors-> \"Active Contributor\", \"Active Contributors\"}"
+        "zh": "{[numeric]numContributors}位{[numeric]numContributors-> \"活跃的贡献者\", \"活跃的贡献者\"}"
     },
     "1044464": {
         "en": "Forever Creative",
@@ -1225213,7 +1225213,7 @@
     },
     "1045957": {
         "en": "{[numeric]numDays} {[numeric]numDays-> \"day\", \"days\"} left",
-        "zh": "剩余{[numeric]numDays} {[numeric]numDays->日}"
+        "zh": "剩余{[numeric]numDays}{[numeric]numDays-> \"天\", \"天\"}"
     },
     "1045964": {
         "en": "Cradle of War",
@@ -1226229,7 +1226229,7 @@
     },
     "1046758": {
         "en": "POI: Nemesis Test Center",
-        "zh": "目标点：纳美西斯级测试中心"
+        "zh": "目标点：纳美西斯测试中心"
     },
     "1046792": {
         "en": "Admin",
@@ -1226237,11 +1226237,11 @@
     },
     "1046796": {
         "en": "AEGIS Squall",
-        "zh": "统合部紧急干预和安全局狂风舰"
+        "zh": "统合部紧急干预和安全局狂风级"
     },
     "1046797": {
         "en": "The Squall is not registered, but information gathered by members of the Vanguard implies that it is working with AEGIS command as a part of some secret project. \r\n\r\nFind out where it is going, and you might just discover more.",
-        "zh": "狂风舰尚未登记注册，但先锋成员收集到的情报表明，此舰种正配合统合部紧急干预和安全局执行某项秘密计划。查明去向，也许就能发现更多线索。"
+        "zh": "狂风级尚未登记注册，但先锋成员收集到的情报表明，此舰种正配合统合部紧急干预和安全局执行某项秘密计划。查明去向，也许就能发现更多线索。"
     },
     "1046798": {
         "en": "Investigation Progress",
@@ -1226297,7 +1226297,7 @@
     },
     "1046872": {
         "en": "POI: Nemesis Research Outpost",
-        "zh": "目标点：纳美西斯级科研哨站"
+        "zh": "目标点：纳美西斯科研哨站"
     },
     "1046874": {
         "en": "Research Vault",
@@ -1226401,11 +1226401,11 @@
     },
     "1047054": {
         "en": "Nemesis Test Center",
-        "zh": "纳美西斯级测试中心"
+        "zh": "纳美西斯测试中心"
     },
     "1047058": {
         "en": "Nemesis Research Outpost",
-        "zh": "纳美西斯级科研哨站"
+        "zh": "纳美西斯科研哨站"
     },
     "1047082": {
         "en": "Surveillance Vault",
@@ -1226945,7 +1226945,7 @@
     },
     "1047338": {
         "en": "AEGIS activities are being revealed throughout space. Track down AEGIS Squalls and locate sites to aid in Avalon Investigations, gaining rewards and a chance to earn the flotilla’s trust on behalf of your local empire.",
-        "zh": "统合部紧急干预和安全局的活动正在全宇宙范围内逐步暴露。追踪狂风庇护者并定位任务地点，协助完成“阿瓦隆调查”，获取奖励，并有机会代表本地帝国赢得舰队信任。"
+        "zh": "统合部紧急干预和安全局的活动正在全宇宙范围内逐步暴露。追踪统合部紧急干预和安全局狂风级并定位任务地点，协助完成“阿瓦隆调查”，获取奖励，并有机会代表本地帝国赢得舰队信任。"
     },
     "1047372": {
         "en": "Hull Damage Received",
@@ -1227053,7 +1227053,7 @@
     },
     "1047442": {
         "en": "Nemesis Command Outpost",
-        "zh": "纳美西斯级指挥哨站"
+        "zh": "纳美西斯指挥哨站"
     },
     "1047444": {
         "en": "Federation Day Celebration Crate",
@@ -1227261,7 +1227261,7 @@
     },
     "1047507": {
         "en": "<i>Destroy 10 Nemesis Research Outposts, Nemesis Test Centers, or AEGIS Security Platforms found at POIs in Avalon Investigations systems.<br><br>POIs are invisible to all scanning methods and cannot be discovered directly. They are, however, destinations on AEGIS Squall routes.</i>",
-        "zh": "<i>摧毁10个在阿瓦隆调查星系的目标点中发现的纳美西斯级研究哨站、纳美西斯级测试中心或统合部紧急干预和安全局安保平台。<br><br>目标点无法通过任何扫描手段直接发现。但它们会作为狂风庇护者航线的目的地出现。</i>"
+        "zh": "<i>摧毁10个在阿瓦隆调查星系的目标点中发现的纳美西斯科研哨站、纳美西斯测试中心或统合部紧急干预和安全局安保平台。<br><br>目标点无法通过任何扫描手段直接发现。但它们会作为统合部紧急干预和安全局狂风级航线的目的地出现。</i>"
     },
     "1047508": {
         "en": "Vanguard Avalon: Roamer Main Challenge",
@@ -1227269,11 +1227269,11 @@
     },
     "1047509": {
         "en": "AEGIS Squalls destroyed",
-        "zh": "已摧毁狂风庇护者"
+        "zh": "已摧毁统合部紧急干预和安全局狂风级"
     },
     "1047510": {
         "en": "<i>Scan down and destroy 15 AEGIS Squall ships in Avalon Investigations systems.</i>",
-        "zh": "<i>扫描并摧毁15艘阿瓦隆调查星系中的统合部紧急干预和安全局狂风级。"
+        "zh": "<i>扫描并摧毁15艘阿瓦隆调查星系中的统合部紧急干预和安全局狂风级。</i>"
     },
     "1047511": {
         "en": "Vanguard Avalon: Mini Bosses Repeatable Challenge",
@@ -1227285,7 +1227285,7 @@
     },
     "1047513": {
         "en": "<i>Destroy six Deputy Directors in AEGIS Joint Operation Center, POI: AEGIS Security Platform, or Nemesis Command Outpost sites.</i>",
-        "zh": ""
+        "zh": "<i>摧毁6艘副局长舰船，它们位于统合部紧急干预和安全局联合行动中心、目标点：统合部紧急干预和安全局安保平台或纳美西斯指挥哨站地点。</i>"
     },
     "1047515": {
         "en": "Vanguard Avalon: Mini Bosses Main Challenge",
@@ -1227297,7 +1227297,7 @@
     },
     "1047517": {
         "en": "<i>Destroy 15 Deputy Directors in AEGIS Joint Operation Center, POI: AEGIS Security Platform, or Nemesis Command Outpost sites.</i>",
-        "zh": ""
+        "zh": "<i>摧毁15艘副局长舰船，它们位于统合部紧急干预和安全局联合行动中心、目标点：统合部紧急干预和安全局安保平台或纳美西斯指挥哨站地点。</i>"
     },
     "1047518": {
         "en": "Vanguard Avalon: Roamer Repeatable",
@@ -1227305,11 +1227305,11 @@
     },
     "1047519": {
         "en": "AEGIS Squalls destroyed",
-        "zh": "已摧毁狂风庇护者"
+        "zh": "已摧毁统合部紧急干预和安全局狂风级"
     },
     "1047520": {
         "en": "<i>Scan down and destroy six AEGIS Squall ships in Avalon Investigations systems.</i>",
-        "zh": "<i>扫描并摧毁阿瓦隆调查系统中的6艘狂风庇护者舰船。</i>"
+        "zh": "<i>扫描并摧毁阿瓦隆调查星系中的6艘统合部紧急干预和安全局狂风级。</i>"
     },
     "1047536": {
         "en": "The first-ever fighter carrier constructed by the Caldari State, under the command of the legendary Admiral Tovil-Toba. Originally constructed as a water freighter, the Kairiola was refitted in response to the Gallente's bombardment of Caldari Prime.",
@@ -1227533,7 +1227533,7 @@
     },
     "1047751": {
         "en": "Poteque 'Prospector' Salvaging SV-906",
-        "zh": "打捞SV-906的波特克“掘金者”"
+        "zh": "波特克 掘金者 打捞 SV-906"
     },
     "1047752": {
         "en": "A neural Interface upgrade that boosts the pilot's exploration skills.\r\n\r\n6% increase to chance of salvage retrieval.",
@@ -1227541,7 +1227541,7 @@
     },
     "1047755": {
         "en": "Poteque 'Prospector' Salvaging SV-906 Blueprint",
-        "zh": "打捞SV-906的波特克“掘金者”蓝图"
+        "zh": "波特克 掘金者 打捞 SV-906蓝图"
     },
     "1047756": {
         "en": "VDB_Cloud_Infinite_02a_Fluffy",
@@ -1227625,7 +1227625,7 @@
     },
     "1047799": {
         "en": "Investigate SARO Black Sites",
-        "zh": "调查法序局遗址以发现流浪者遗物（占位符）"
+        "zh": "调查法序局秘密地点"
     },
     "1047800": {
         "en": "Avalon Investigations",
@@ -1227725,7 +1227725,7 @@
     },
     "1047848": {
         "en": "AEGIS Battlecruiser Wreck",
-        "zh": "庇护者战列巡洋舰残骸"
+        "zh": "统合部紧急干预和安全局战列巡洋舰残骸"
     },
     "1047849": {
         "en": "The remains of a destroyed ship. Perhaps with the proper equipment something of value could be salvaged from it.",
@@ -1227733,7 +1227733,7 @@
     },
     "1047850": {
         "en": "AEGIS Battleship Wreck",
-        "zh": "庇护者战列舰残骸"
+        "zh": "统合部紧急干预和安全局战列舰残骸"
     },
     "1047851": {
         "en": "The remains of a destroyed ship. Perhaps with the proper equipment something of value could be salvaged from it.",
@@ -1227741,7 +1227741,7 @@
     },
     "1047852": {
         "en": "AEGIS Frigate Wreck",
-        "zh": "庇护者护卫舰残骸"
+        "zh": "统合部紧急干预和安全局护卫舰残骸"
     },
     "1047853": {
         "en": "The remains of a destroyed ship. Perhaps with the proper equipment something of value could be salvaged from it.",
@@ -1227749,7 +1227749,7 @@
     },
     "1047854": {
         "en": "AEGIS Cruiser Wreck",
-        "zh": "庇护者巡洋舰残骸"
+        "zh": "统合部紧急干预和安全局巡洋舰残骸"
     },
     "1047855": {
         "en": "The remains of a destroyed ship. Perhaps with the proper equipment something of value could be salvaged from it.",
@@ -1227813,7 +1227813,7 @@
     },
     "1047966": {
         "en": "AEGIS Squall Wreck",
-        "zh": "狂风级庇护者残骸"
+        "zh": "统合部紧急干预和安全局狂风级残骸"
     },
     "1047967": {
         "en": "The remains of a destroyed ship. Perhaps with the proper equipment something of value could be salvaged from it.",
@@ -1227833,7 +1227833,7 @@
     },
     "1047982": {
         "en": "<i>Destroy four Nemesis Research Outposts, Nemesis Test Centers, or AEGIS Security Platforms found at POIs in Avalon Investigations systems.<br><br>POIs are invisible to all scanning methods and cannot be discovered directly. They are, however, destinations on AEGIS Squall routes.</i>",
-        "zh": "<i>摧毁4个纳美西斯级研究哨站、纳美西斯级测试中心或统合部紧急干预和安全局安保平台（位于阿瓦隆调查星系中的POI）。<br><br>POI无法通过任何扫描手段直接发现。但它们会作为狂风庇护者航线的目的地出现。</i>"
+        "zh": "<i>摧毁4个纳美西斯科研哨站、纳美西斯测试中心或统合部紧急干预和安全局安保平台（位于阿瓦隆调查星系中的POI）。<br><br>POI无法通过任何扫描手段直接发现。但它们会作为统合部紧急干预和安全局狂风级航线的目的地出现。</i>"
     },
     "1047983": {
         "en": "Vanguard Avalon: Hacking Main Challenge",
@@ -1227869,7 +1227869,7 @@
     },
     "1047991": {
         "en": "<i>Salvage 150 Upwell Wrecks, Upwell Avalanche Wrecks, Flotilla Aeon Wreckages or Target Wrecks found in Upwell Wreckage or POI: Nemesis Test Center sites.</i>",
-        "zh": "<i>打捞在昇威残骸或POI中发现的150艘昇威残骸、雪崩级昇威残骸、万古级分舰队残骸或目标残骸：纳美西斯级测试中心站点。</i>"
+        "zh": "<i>打捞在昇威残骸或POI中发现的150艘昇威残骸、雪崩级昇威残骸、万古级分舰队残骸或目标残骸：纳美西斯测试中心站点。</i>"
     },
     "1047992": {
         "en": "Vanguard Avalon: Salvaging Repeatable Challenge",
@@ -1227893,7 +1227893,7 @@
     },
     "1047997": {
         "en": "<i>Destroy five Director Thunderchild ships.<br><br>These Aegis military commanders can be found in Nemesis Command Outpost sites, which only appear once Avalon Investigations influence reaches 100%.</i>",
-        "zh": "<i>摧毁5艘雷裔级局长舰船。<br><br>这些庇护者军事指挥官可在纳美西斯指挥哨站点中找到，这些地点仅在阿瓦隆调查影响力达到100%后才会出现。</i>"
+        "zh": "<i>摧毁5艘雷裔级局长舰船。<br><br>这些统合部紧急干预和安全局军事指挥官可在纳美西斯指挥哨站点中找到，这些地点仅在阿瓦隆调查影响力达到100%后才会出现。</i>"
     },
     "1047998": {
         "en": "Vanguard Avalon: Big Boss Repeating Challenge",
@@ -1227905,7 +1227905,7 @@
     },
     "1048000": {
         "en": "<i>Destroy two Director Thunderchild ships.<br><br>These Aegis military commanders can be found in Nemesis Command Outpost sites, which only appear once Avalon Investigations influence reaches 100%.</i>",
-        "zh": "<i>摧毁2艘雷裔级局长舰船。<br><br>这些庇护者军事指挥官可在纳美西斯指挥哨站点中找到，这些地点仅在阿瓦隆调查影响力达到100%后才会出现。</i>"
+        "zh": "<i>摧毁2艘雷裔级局长舰船。<br><br>这些统合部紧急干预和安全局军事指挥官可在纳美西斯指挥哨站点中找到，这些地点仅在阿瓦隆调查影响力达到100%后才会出现。</i>"
     },
     "1048001": {
         "en": "Vanguard Avalon: Item Trader Main Challenge",
@@ -1228297,7 +1228297,7 @@
     },
     "1048216": {
         "en": "Aralez",
-        "zh": "翼灵级"
+        "zh": "翼灵"
     },
     "1048217": {
         "en": "A prototype medium combat drone designed by Mordu’s Legion.",
@@ -1230941,7 +1230941,7 @@
     },
     "1050299": {
         "en": "Lose {[numeric]amount} {[numeric]amount -> \"ship\", \"ships\"}",
-        "zh": "损失{[numeric]amount} {[numeric]amount -> 艘\"舰船\", \"舰船\"}"
+        "zh": "损失{[numeric]amount}艘{[numeric]amount -> \"舰船\", \"舰船\"}"
     },
     "1050300": {
         "en": "",
@@ -1230953,7 +1230953,7 @@
     },
     "1050302": {
         "en": "Participate in {[numeric]amount} {[numeric]amount -> \"Duel with another capsuleer\", \"Duels with other capsuleers\"} ",
-        "zh": "参与{[numeric]amount}{[numeric]amount -> 场\"与其他克隆飞行员的决斗\", \"与其他克隆飞行员的决斗\"} "
+        "zh": "参与{[numeric]amount}场{[numeric]amount -> \"与其他克隆飞行员的决斗\", \"与其他克隆飞行员的决斗\"} "
     },
     "1050303": {
         "en": "",
@@ -1236109,7 +1236109,7 @@
     },
     "1052927": {
         "en": "Successfully hack {[numeric]amount} {[numeric]amount -> \"container\", \"containers\"} with a Data or Relic Analyzer",
-        "zh": "用数据分析仪或遗迹分析仪成功破译{[numeric]amount}{[numeric]amount -> 个\"货柜\", \"货柜\"}"
+        "zh": "用数据分析仪或遗迹分析仪成功破译{[numeric]amount}个{[numeric]amount -> \"货柜\", \"货柜\"}"
     },
     "1052928": {
         "en": "",
@@ -1236157,7 +1236157,7 @@
     },
     "1052946": {
         "en": "Successfully hack {[numeric]amount} {[numeric]amount -> \"container\", \"containers\"} in Low-Security space",
-        "zh": "成功破译位于低安星系的{[numeric]amount} {[numeric]amount -> 个\"货柜\", \"货柜\"}"
+        "zh": "成功破译位于低安星系的{[numeric]amount}个{[numeric]amount -> \"货柜\", \"货柜\"}"
     },
     "1052947": {
         "en": "",
@@ -1236169,7 +1236169,7 @@
     },
     "1052949": {
         "en": "Successfully hack {[numeric]amount} {[numeric]amount -> \"container\", \"containers\"} in Null-Security Space",
-        "zh": "成功破译位于零安星系的{[numeric]amount}{[numeric]amount -> 个\"货柜\", \"货柜\"}"
+        "zh": "成功破译位于零安星系的{[numeric]amount}个{[numeric]amount -> \"货柜\", \"货柜\"}"
     },
     "1052950": {
         "en": "",
@@ -1236181,7 +1236181,7 @@
     },
     "1052952": {
         "en": "Successfully hack {[numeric]amount} {[numeric]amount -> \"container\", \"containers\"} in Wormholes space",
-        "zh": "成功破译位于虫洞空间的{[numeric]amount}{[numeric]amount -> 个\"货柜\", \"货柜\"}"
+        "zh": "成功破译位于虫洞空间的{[numeric]amount}个{[numeric]amount -> \"货柜\", \"货柜\"}"
     },
     "1052953": {
         "en": "",
@@ -1236193,7 +1236193,7 @@
     },
     "1052957": {
         "en": "Scan {[numeric]amount} {[numeric]amount -> \"Wormhole\", \"Wormholes\"} to 100% signal strength",
-        "zh": "扫描{[numeric]amount}{[numeric]amount -> 个\"虫洞\", \"虫洞\"}直至信号强度达到100%"
+        "zh": "扫描{[numeric]amount}个{[numeric]amount -> \"虫洞\", \"虫洞\"}直至信号强度达到100%"
     },
     "1052958": {
         "en": "",
@@ -1236205,7 +1236205,7 @@
     },
     "1052960": {
         "en": "Visit {[numeric]amount} {[numeric]amount -> \"System\", \"Different Systems\"} in High-Security space",
-        "zh": "前往高安星系的{[numeric]amount}{[numeric]amount -> 个\"星系\", \"不同星系\"}"
+        "zh": "前往高安星系的{[numeric]amount}个{[numeric]amount -> \"星系\", \"不同星系\"}"
     },
     "1052961": {
         "en": "",
@@ -1236217,7 +1236217,7 @@
     },
     "1052965": {
         "en": "Visit {[numeric]amount} {[numeric]amount -> \"System\", \"Different Systems\"} in Low-Security space",
-        "zh": "前往低安星系的{[numeric]amount}{[numeric]amount -> 个\"星系\", \"不同星系\"}"
+        "zh": "前往低安星系的{[numeric]amount}个{[numeric]amount -> \"星系\", \"不同星系\"}"
     },
     "1052966": {
         "en": "",
@@ -1236229,7 +1236229,7 @@
     },
     "1052968": {
         "en": "Visit {[numeric]amount} {[numeric]amount -> \"System\", \"Different Systems\"} in Null-Security space",
-        "zh": "前往零安星系的{[numeric]amount}{[numeric]amount -> 个\"星系\", \"不同星系\"}"
+        "zh": "前往零安星系的{[numeric]amount}个{[numeric]amount -> \"星系\", \"不同星系\"}"
     },
     "1052969": {
         "en": "",
@@ -1236565,7 +1236565,7 @@
     },
     "1053113": {
         "en": "Deal the final damage that destroys {[numeric]amount} {[numeric]amount -> \"capsuleer\", \"capsuleers\"}",
-        "zh": "造成最后一击，歼灭{[numeric]amount} {[numeric]amount -> 名\"克隆飞行员\", \"克隆飞行员\"}"
+        "zh": "造成最后一击，歼灭{[numeric]amount}名{[numeric]amount -> \"克隆飞行员\", \"克隆飞行员\"}"
     },
     "1053114": {
         "en": "",
@@ -1239673,7 +1239673,7 @@
     },
     "1055442": {
         "en": "Hunt down and delivered the Killing Blow to {[numeric]amount, useGrouping} {[numeric]amount -> \"FC Corp Pilot\", \"FC Corp Pilots\"} ",
-        "zh": "追捕并送出致命一击，击杀{[numeric]amount, useGrouping}{[numeric]amount -> 名\"FC军团飞行员\", \"FC军团飞行员\"} "
+        "zh": "追捕并送出致命一击，击杀{[numeric]amount, useGrouping}名{[numeric]amount -> \"FC军团飞行员\", \"FC军团飞行员\"} "
     },
     "1055443": {
         "en": "",
@@ -1239685,7 +1239685,7 @@
     },
     "1055449": {
         "en": "Deal the final damage that destroys {[numeric]amount, useGrouping} {[numeric]amount -> \"capsuleer capsule\", \"capsuleer's capsules\"} ",
-        "zh": "造成最后一击，摧毁{[numeric]amount, useGrouping} {[numeric]amount -> 个“克隆飞行员太空舱”} "
+        "zh": "造成最后一击，摧毁{[numeric]amount, useGrouping}个{[numeric]amount -> \"克隆飞行员太空舱\", \"克隆飞行员太空舱\"} "
     },
     "1055450": {
         "en": "Breakfast is served all day",
@@ -1239697,7 +1239697,7 @@
     },
     "1055452": {
         "en": "Join {[numeric]amount, useGrouping} {[numeric]amount -> \"Fleet\", \"Fleets\"} ",
-        "zh": "加入{[numeric]amount, useGrouping} {[numeric]amount -> 支\"舰队\", \"舰队\"} "
+        "zh": "加入{[numeric]amount, useGrouping}支{[numeric]amount -> \"舰队\", \"舰队\"} "
     },
     "1055453": {
         "en": "",
@@ -1246969,6 +1246969,10 @@
     },
     "1065140": {
         "en": "Avalanche Mabebu Exchange SKIN",
+        "zh": ""
+    },
+    "1066100": {
+        "en": "Gallente",
         "zh": ""
     }
 }
