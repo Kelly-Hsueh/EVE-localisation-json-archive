@@ -4,6 +4,7 @@ Full per-build details live under `changelog/sisi/`. This file is a lightweight 
 
 | Date | Build | Added | Modified | Removed |
 |------|-------|-------|----------|---------|
+| 2026-12-03 | [3775383](changelog/sisi/2026-Q4/3775383.md) | 59 | 72 | 0 |
 | 2026-11-27 | [3747624](changelog/sisi/2026-Q4/3747624.md) | 76 | 4313 | 21 |
 | 2026-11-06 | [3678022](changelog/sisi/2026-Q4/3678022.md) | 2933 | 981 | 136 |
 | 2026-10-07 | [3590715](changelog/sisi/2026-Q4/3590715.md) | 630 | 23 | 14 |
