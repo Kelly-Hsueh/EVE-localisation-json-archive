@@ -76,7 +76,7 @@ GitHub Releases are tagged `tq-{build}` or `sisi-{build}` and contain:
 ## Local Usage
 
 > [!IMPORTANT]
-> Requires Python 3.10 or later.
+> Requires Python 3.11 or later.
 
 ```bash
 pip install -r requirements.txt
