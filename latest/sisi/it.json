@@ -24160,7 +24160,7 @@
         "it": "La più grande scuola al mondo di EVE, con quasi mezzo milione di studenti, la UoC ha da tempo agito come un punto focale per scambi culturali e ideologici. La UoC offre una vasta gamma di discipline di studio, ma è meglio conosciuta per il suo vasto dipartimento di antropologia."
     },
     "61090": {
-        "en": "The President is the head of the executive branch of the Federal government. In many respects they are the most powerful individual in New Eden. The current President of the Gallente Federation is Celes Aguard.",
+        "en": "The President is the head of the executive branch of the Federal government. In many respects they are the most powerful individual in New Eden. The current President of the Gallente Federation is Alix Moreau, elected in YC128.",
         "it": "Il presidente è il capo del ramo esecutivo del governo federale. Per molti aspetti è la persona più potente di New Eden. L'attuale presidente, Jacus Roden, è un industriale trilionario che si è fatto da sé e che capeggia con estrema astuzia e una determinazione ferrea."
     },
     "61091": {
@@ -670504,7 +670504,7 @@
         "it": ""
     },
     "236287": {
-        "en": "Designer: House of Ranai\r\n\r\nLook trendy, sharp and casual, all at once. Our dark camo 'Function' shirt keeps you cool with a pretreated weave of soft material that emphasizes a strong mind in a strong body. Designed to be suitable for any kind of circumstance, from formal meetings to more relaxed gatherings, this shirt will take you anywhere you want to go.",
+        "en": "Designer: House of Ranai\r\n\r\nLook trendy, sharp and casual, all at once. Our desert camo 'Function' shirt keeps you cool with a pretreated weave of soft material that emphasizes a strong mind in a strong body. Designed to be suitable for any kind of circumstance, from formal meetings to more relaxed gatherings, this shirt will take you anywhere you want to go.",
         "it": ""
     },
     "236288": {
@@ -750544,7 +750544,7 @@
         "it": ""
     },
     "277853": {
-        "en": "Armor Hardeners that shift resistance based on damaged received.",
+        "en": "Armor Hardeners that shift resistance based on damage received.",
         "it": ""
     },
     "277854": {
@@ -752840,7 +752840,7 @@
         "it": ""
     },
     "279315": {
-        "en": "Improves control over, and flow between, nano membranes that react to damage by shifting resistances.\r\n\r\nReduces cycle time of Reactive Armor Hardeners, Flex Armor Hardeners and Flex Shield Hardeners by 10% per level and capacitor need by 15% per level.",
+        "en": "Improves control over, and flow between, nano membranes that react to damage by shifting resistances.\r\n\r\nReduces cycle time of Reactive Armor Hardeners, Reactive Shield Hardeners, Flex Armor Hardeners and Flex Shield Hardeners by 10% per level and capacitor need by 15% per level.",
         "it": ""
     },
     "279316": {
@@ -834584,7 +834584,7 @@
         "it": ""
     },
     "318141": {
-        "en": "Maximum Ship Jump cap",
+        "en": "Maximum Ship Jump Cap",
         "it": ""
     },
     "318142": {
@@ -1026700,7 +1026700,7 @@
         "it": ""
     },
     "581826": {
-        "en": "Allows activation whilst cloaked from a stargate jump",
+        "en": "Allows activation while cloaked from a stargate jump",
         "it": ""
     },
     "581831": {
@@ -1146900,7 +1146900,7 @@
         "it": ""
     },
     "727080": {
-        "en": "Golden Sabik vials are worn as pendants by  Blood Raiders as a sign of their faith and dedication. They are stained with blood in a ceremony where their wearer was inducted into the faith.\r\n\r\nThe markings on this vial prove that it belonged to a high ranking member of the Blood Raider Covenant. It serves as proof that they have been defeated and can be traded with CONCORD or the DED.",
+        "en": "Golden Sabik vials are worn as pendants by Blood Raiders as a sign of their faith and dedication. They are stained with blood in a ceremony where their wearer was inducted into the faith.\r\n\r\nThe markings on this vial prove that it belonged to a high ranking member of the Blood Raider Covenant. It serves as proof that they have been defeated and can be traded with CONCORD or the DED.",
         "it": ""
     },
     "727087": {
@@ -1148576,7 +1148576,7 @@
         "it": ""
     },
     "727757": {
-        "en": "DSHR-01H Highsec Ice Storm Filament",
+        "en": "Expired DSHR-01H Highsec Ice Storm Filament",
         "it": ""
     },
     "727758": {
@@ -1188560,7 +1188560,7 @@
         "it": ""
     },
     "1022641": {
-        "en": "CPD-10N Nullsec Ice Storm Filament",
+        "en": "Expired CPD-10N Nullsec Ice Storm Filament",
         "it": ""
     },
     "1022642": {
@@ -1188568,7 +1188568,7 @@
         "it": ""
     },
     "1022643": {
-        "en": "CMT-05N Nullsec Ice Storm Filament",
+        "en": "Expired CMT-05N Nullsec Ice Storm Filament",
         "it": ""
     },
     "1022644": {
@@ -1188576,7 +1188576,7 @@
         "it": ""
     },
     "1022645": {
-        "en": "BLTZN-05L Lowsec Ice Storm Filament",
+        "en": "Expired BLTZN-05L Lowsec Ice Storm Filament",
         "it": ""
     },
     "1022646": {
@@ -1188584,7 +1188584,7 @@
         "it": ""
     },
     "1022647": {
-        "en": "VXN-01N Nullsec Ice Storm Filament",
+        "en": "Expired VXN-01N Nullsec Ice Storm Filament",
         "it": ""
     },
     "1022648": {
@@ -1188592,7 +1188592,7 @@
         "it": ""
     },
     "1022649": {
-        "en": "RDLF-10L Lowsec Ice Storm Filament",
+        "en": "Expired RDLF-10L Lowsec Ice Storm Filament",
         "it": ""
     },
     "1022650": {
@@ -1188600,7 +1188600,7 @@
         "it": ""
     },
     "1022651": {
-        "en": "PRNCR-10H Highsec Ice Storm Filament",
+        "en": "Expired PRNCR-10H Highsec Ice Storm Filament",
         "it": ""
     },
     "1022652": {
@@ -1188608,7 +1188608,7 @@
         "it": ""
     },
     "1022653": {
-        "en": "DSHR-01H Highsec Ice Storm Filament",
+        "en": "Expired DSHR-01H Highsec Ice Storm Filament",
         "it": ""
     },
     "1022654": {
@@ -1188616,7 +1188616,7 @@
         "it": ""
     },
     "1022655": {
-        "en": "DNNR-01L Lowsec Ice Storm Filament",
+        "en": "Expired DNNR-01L Lowsec Ice Storm Filament",
         "it": ""
     },
     "1022656": {
@@ -1188624,7 +1188624,7 @@
         "it": ""
     },
     "1022660": {
-        "en": "DNCR-05H Highsec Ice Storm Filament ",
+        "en": "Expired DNCR-05H Highsec Ice Storm Filament",
         "it": ""
     },
     "1022661": {
@@ -1189108,7 +1189108,7 @@
         "it": ""
     },
     "1022880": {
-        "en": "Ice Storm Filaments Crate",
+        "en": "Yoiul Y127 Ice Storm Filaments Crate",
         "it": ""
     },
     "1022881": {
@@ -1189116,7 +1189116,7 @@
         "it": ""
     },
     "1022882": {
-        "en": "Expired Yoiul Festival Booster Crate",
+        "en": "Yoiul Festival Y127 Booster Crate",
         "it": ""
     },
     "1022883": {
@@ -1189124,7 +1189124,7 @@
         "it": ""
     },
     "1022884": {
-        "en": "Expired Yoiul Festival Brainfreeze Crate",
+        "en": "Yoiul Y127 Yoiul Festival Brainfreeze Crate",
         "it": ""
     },
     "1022885": {
@@ -1189148,7 +1189148,7 @@
         "it": ""
     },
     "1022890": {
-        "en": "ORE Green Salvage Package",
+        "en": "Yoiul Y127 ORE Green Salvage Package",
         "it": ""
     },
     "1022891": {
@@ -1189156,7 +1189156,7 @@
         "it": ""
     },
     "1022892": {
-        "en": "ORE White Salvage Package",
+        "en": "Yoiul Y127 ORE White Salvage Package",
         "it": ""
     },
     "1022893": {
@@ -1189164,7 +1189164,7 @@
         "it": ""
     },
     "1022894": {
-        "en": "ORE Red Salvage Package",
+        "en": "Yoiul Y127 ORE Red Salvage Package",
         "it": ""
     },
     "1022895": {
@@ -1189172,7 +1189172,7 @@
         "it": ""
     },
     "1022896": {
-        "en": "Peculiar Icebound Salvage",
+        "en": "Yoiul Y127 Peculiar Icebound Salvage",
         "it": ""
     },
     "1022897": {
@@ -1189180,7 +1189180,7 @@
         "it": ""
     },
     "1022898": {
-        "en": "Rare Icebound Salvage",
+        "en": "Yoiul Y127 Rare Icebound Salvage",
         "it": ""
     },
     "1022899": {
@@ -1189188,11 +1189188,11 @@
         "it": ""
     },
     "1022900": {
-        "en": "Unusual Icebound Salvage",
+        "en": "Yoiul Y127 Unusual Icebound Salvage",
         "it": ""
     },
     "1022901": {
-        "en": "Ice Storm Filaments Crate",
+        "en": "Yoiul Y127 Ice Storm Filaments Crate",
         "it": ""
     },
     "1022902": {
@@ -1189200,7 +1189200,7 @@
         "it": ""
     },
     "1022903": {
-        "en": "Expired Yoiul Festival Booster Crate",
+        "en": "Yoiul Festival Y127 Booster Crate",
         "it": ""
     },
     "1022904": {
@@ -1189208,7 +1189208,7 @@
         "it": ""
     },
     "1022905": {
-        "en": "Expired Yoiul Festival Brainfreeze Crate",
+        "en": "Yoiul Y127 Yoiul Festival Brainfreeze Crate",
         "it": ""
     },
     "1022906": {
@@ -1189232,7 +1189232,7 @@
         "it": ""
     },
     "1022911": {
-        "en": "ORE Green Salvage Package",
+        "en": "Yoiul Y127 ORE Green Salvage Package",
         "it": ""
     },
     "1022912": {
@@ -1189240,7 +1189240,7 @@
         "it": ""
     },
     "1022913": {
-        "en": "ORE White Salvage Package",
+        "en": "Yoiul Y127 ORE White Salvage Package",
         "it": ""
     },
     "1022914": {
@@ -1189248,7 +1189248,7 @@
         "it": ""
     },
     "1022915": {
-        "en": "ORE Red Salvage Package",
+        "en": "Yoiul Y127 ORE Red Salvage Package",
         "it": ""
     },
     "1022916": {
@@ -1189256,7 +1189256,7 @@
         "it": ""
     },
     "1022917": {
-        "en": "Peculiar Icebound Salvage",
+        "en": "Yoiul Y127 Peculiar Icebound Salvage",
         "it": ""
     },
     "1022918": {
@@ -1189264,7 +1189264,7 @@
         "it": ""
     },
     "1022919": {
-        "en": "Rare Icebound Salvage",
+        "en": "Yoiul Y127 Rare Icebound Salvage",
         "it": ""
     },
     "1022920": {
@@ -1189272,7 +1189272,7 @@
         "it": ""
     },
     "1022921": {
-        "en": "Unusual Icebound Salvage",
+        "en": "Yoiul Y127 Unusual Icebound Salvage",
         "it": ""
     },
     "1022922": {
@@ -1192740,7 +1192740,7 @@
         "it": ""
     },
     "1028252": {
-        "en": "Express Tool-Swiper",
+        "en": "Tool-Swiper",
         "it": ""
     },
     "1028253": {
@@ -1192780,7 +1192780,7 @@
         "it": ""
     },
     "1028262": {
-        "en": "Express Power-Drainer",
+        "en": "Power-Drainer",
         "it": ""
     },
     "1028263": {
@@ -1193412,7 +1193412,7 @@
         "it": ""
     },
     "1028494": {
-        "en": "Cryostorm Clarifier",
+        "en": "Expired Cryostorm Clarifier",
         "it": ""
     },
     "1028495": {
@@ -1193420,7 +1193420,7 @@
         "it": ""
     },
     "1028496": {
-        "en": "Cryostorm Mapper",
+        "en": "Expired Cryostorm Mapper",
         "it": ""
     },
     "1028497": {
@@ -1193428,7 +1193428,7 @@
         "it": ""
     },
     "1028498": {
-        "en": "Cryostorm Reconciler",
+        "en": "Expired Cryostorm Reconciler",
         "it": ""
     },
     "1028499": {
@@ -1193548,7 +1193548,7 @@
         "it": ""
     },
     "1028705": {
-        "en": "Cryostatic Estimator",
+        "en": "Expired Cryostatic Estimator",
         "it": ""
     },
     "1028706": {
@@ -1193556,7 +1193556,7 @@
         "it": ""
     },
     "1028707": {
-        "en": "Cryostatic Suppressor",
+        "en": "Expired Cryostatic Suppressor",
         "it": ""
     },
     "1028708": {
@@ -1193564,7 +1193564,7 @@
         "it": ""
     },
     "1028709": {
-        "en": "Cryostatic Nullifier",
+        "en": "Expired Cryostatic Nullifier",
         "it": ""
     },
     "1028710": {
@@ -1193656,7 +1193656,7 @@
         "it": ""
     },
     "1028754": {
-        "en": "Deposit Cryostorm Clarifier",
+        "en": "Optional: Deposit Cryostorm Clarifier",
         "it": ""
     },
     "1028755": {
@@ -1193988,7 +1193988,7 @@
         "it": ""
     },
     "1028894": {
-        "en": "Deposit Cryostatic Estimator",
+        "en": "Optional: Deposit Cryostatic Estimator",
         "it": ""
     },
     "1028896": {
@@ -1196624,7 +1196624,7 @@
         "it": ""
     },
     "1030272": {
-        "en": "Cryograph Diffractor",
+        "en": "Expired Cryograph Diffractor",
         "it": ""
     },
     "1030273": {
@@ -1196632,7 +1196632,7 @@
         "it": ""
     },
     "1030274": {
-        "en": "Cryograph Exactor",
+        "en": "Expired Cryograph Exactor",
         "it": ""
     },
     "1030275": {
@@ -1196640,7 +1196640,7 @@
         "it": ""
     },
     "1030276": {
-        "en": "Cryograph Resolver",
+        "en": "Expired Cryograph Resolver",
         "it": ""
     },
     "1030277": {
@@ -1196652,7 +1196652,7 @@
         "it": ""
     },
     "1030279": {
-        "en": "ORE Faded Cache",
+        "en": "Yoiul Y127 ORE Faded Cache",
         "it": ""
     },
     "1030280": {
@@ -1196660,7 +1196660,7 @@
         "it": ""
     },
     "1030281": {
-        "en": "ORE Friable Cache",
+        "en": "Yoiul Y127 ORE Friable Cache",
         "it": ""
     },
     "1030282": {
@@ -1196668,11 +1196668,11 @@
         "it": ""
     },
     "1030283": {
-        "en": "ORE Fresh Cache",
+        "en": "Yoiul Y127 ORE Fresh Cache",
         "it": ""
     },
     "1030284": {
-        "en": "ORE Faded Cache",
+        "en": "Yoiul Y127 ORE Faded Cache",
         "it": ""
     },
     "1030285": {
@@ -1196680,7 +1196680,7 @@
         "it": ""
     },
     "1030286": {
-        "en": "ORE Friable Cache",
+        "en": "Yoiul Y127 ORE Friable Cache",
         "it": ""
     },
     "1030287": {
@@ -1196688,7 +1196688,7 @@
         "it": ""
     },
     "1030288": {
-        "en": "ORE Fresh Cache",
+        "en": "Yoiul Y127 ORE Fresh Cache",
         "it": ""
     },
     "1030289": {
@@ -1197652,11 +1197652,11 @@
         "it": ""
     },
     "1030686": {
-        "en": "Verity Tech Crate",
+        "en": "Yoiul Y127 Verity Tech Crate",
         "it": ""
     },
     "1030687": {
-        "en": "Verity Tech Crate",
+        "en": "Yoiul Y127 Verity Tech Crate",
         "it": ""
     },
     "1030688": {
@@ -1197708,7 +1197708,7 @@
         "it": ""
     },
     "1030733": {
-        "en": "Deposit Cryostatic Suppressor",
+        "en": "Optional: Deposit Cryostatic Suppressor",
         "it": ""
     },
     "1030734": {
@@ -1197716,11 +1197716,11 @@
         "it": ""
     },
     "1030735": {
-        "en": "Deposit Cryostatic Nullifier",
+        "en": "Optional: Deposit Cryostatic Nullifier",
         "it": ""
     },
     "1030736": {
-        "en": "Deposit a Cryostorm Nullifier into the Sansha’s Stormfield Projector to make a nearby Relay accessible to hacking.",
+        "en": "Deposit a Cryostatic Nullifier into the Sansha’s Stormfield Projector to make a nearby Relay accessible to hacking.",
         "it": ""
     },
     "1030755": {
@@ -1197756,11 +1197756,11 @@
         "it": ""
     },
     "1030770": {
-        "en": "Deposit Cryostorm Mapper",
+        "en": "Optional: Deposit Cryostorm Mapper",
         "it": ""
     },
     "1030771": {
-        "en": "Deposit Cryostorm Reconciler",
+        "en": "Optional: Deposit Cryostorm Reconciler",
         "it": ""
     },
     "1030780": {
@@ -1200352,7 +1200352,7 @@
         "it": ""
     },
     "1031457": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031458": {
@@ -1200364,7 +1200364,7 @@
         "it": ""
     },
     "1031460": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031461": {
@@ -1200376,7 +1200376,7 @@
         "it": ""
     },
     "1031463": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031464": {
@@ -1200412,7 +1200412,7 @@
         "it": ""
     },
     "1031472": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031473": {
@@ -1200424,7 +1200424,7 @@
         "it": ""
     },
     "1031475": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031476": {
@@ -1200436,7 +1200436,7 @@
         "it": ""
     },
     "1031478": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031479": {
@@ -1200448,7 +1200448,7 @@
         "it": ""
     },
     "1031481": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031482": {
@@ -1200472,7 +1200472,7 @@
         "it": ""
     },
     "1031487": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031488": {
@@ -1200484,7 +1200484,7 @@
         "it": ""
     },
     "1031490": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031491": {
@@ -1200520,7 +1200520,7 @@
         "it": ""
     },
     "1031499": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031500": {
@@ -1200580,7 +1200580,7 @@
         "it": ""
     },
     "1031514": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031515": {
@@ -1200592,7 +1200592,7 @@
         "it": ""
     },
     "1031517": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031518": {
@@ -1200612,19 +1200612,19 @@
         "it": ""
     },
     "1031522": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031523": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031524": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031525": {
-        "en": "This SKIN will be applied directly to your character's SKIN collection when redeemed, instead of being placed in your inventory.",
+        "en": "Auroras, or polar lights, are a universal concept and shared experience among the peoples of New Eden. The heavily-populated terrestrial home planets are particularly noted for stories and myths involving these striking, dancing lights in the sky.\r\n\r\nTo the Amarr, the aurora are linked to ancient religious stories and are sometimes known as \"Sefrim Banners\", alluding to the angelic figures considered messengers from God. A tradition of the appearance of these lights heralding divine approval for the armies of Amarr during the Reclaiming of Athra is well attested.\r\n\r\nFor the Caldari, the polar lights are the enigmatic \"Flame Wind\", a mysterious force in the animistic mythology of Caldari Prime's pre-industrial era. On the cold Caldari home world, the appearance of the aurora was associated with unusual weather and sudden migrations of animals.\r\n\r\nThe various nations of Gallente Prime had their ancient legends about polar lights but knew the aurora to be an interaction of atmosphere, magnetic fields and stellar winds from the time of the \"Airship Wars\". Viewing aurora on airship trips to the polar regions of Gallente Prime is a popular tourist activity on the planet.\r\n\r\nThe Minmatar have a somewhat mixed viewpoint on aurora, with some believing that such lights were seen during the storms that wracked Matar during the \"Day of Darkness\" that heralded the Amarr invasion. However, most think this notion misreads the fragmentary tales of what happened in those times. The traditional view of the polar lights, at least for tribes such as the Brutor and Sebiestor, is that they represent a \"standing place gathering\" or moot of tribal spirits.\r\n\r\nAt the time of the Yoiul Festival, the aurora lights of the worlds of New Eden are one reminder of the shared history of the people of the cluster and have becomes a symbol to some of their universal connections with one another.",
         "it": ""
     },
     "1031537": {
@@ -1244220,11 +1244220,11 @@
         "it": ""
     },
     "1057837": {
-        "en": "Path to Conquest",
+        "en": "Military Campaigns",
         "it": ""
     },
     "1057838": {
-        "en": "Path to Conquest Achievements",
+        "en": "Military Campaign Achievements",
         "it": ""
     },
     "1057839": {
