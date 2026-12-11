@@ -1148576,7 +1148576,7 @@
         "de": "Die Frostline-Labore, eine Tochtergesellschaft von Outer Ring Excavations, sind weiterhin führend in der Entwicklung neuer Technologien, um die Ressourcenförderung im Nullsicherheitsraum zu beschleunigen. Filamente, die bei Gefechten mit dem Triglavia-Kollektiv erbeutet wurden, liefern eine Fülle an Informationen, die studiert werden müssen. Aufkommende metaliminale Stürme wie unbeständige Eisstürme sind ein klares Interessengebiet für Technologien zur Ressourcenförderung. Um der Yoiul-Zeit Rechnung zu tragen – und um ihren Datenbestand zu erweitern – beschloss Frostline, die neuesten Varianten ihrer Transportfilamente mit Kapselpiloten aus ganz New Eden zu teilen. Für eine begrenzte Zeit können Piloten diese experimentellen metaliminalen Filamente nutzen, um schneller an Orte mit unbeständigen Eisstürmen in New Eden zu reisen. Dieses DNCR-05H-Hochsicherheitsraum-Eissturm-Filament kann bis zu fünf Kapselpiloten transportieren und ist in seiner Reichweite auf Ziele in unbeständigen Eisstürmen im Hochsicherheitsraum eingeschränkt."
     },
     "727757": {
-        "en": "DSHR-01H Highsec Ice Storm Filament",
+        "en": "Expired DSHR-01H Highsec Ice Storm Filament",
         "de": "DSHR-01H Highsec Ice Storm Filament"
     },
     "727758": {
@@ -1228689,7 +1228689,7 @@
     },
     "1048551": {
         "en": "bonus to <a href=showinfo:3309>Large Energy Turret</a> damage",
-        "de": "Bonus auf den Schaden von <a href=showinfo:3306>großen Energiegeschütztürmen</a>"
+        "de": "Bonus auf den Schaden von <a href=showinfo:3309>großen Energiegeschütztürmen</a>"
     },
     "1048552": {
         "en": "reduction in <a href=showinfo:3309>Large Energy Turret</a> powergrid requirement",
@@ -1248739,6 +1248739,10 @@
         "en": "Log in daily for up to 655,000 SP, SKINs, SKINR components, boosters, and more.",
         "de": "Melden Sie sich täglich an und erhalten bis zu 655.000 SP, SKINs, SKINR-Komponenten, Booster & mehr."
     },
+    "1066752": {
+        "en": "Module Spacing",
+        "de": ""
+    },
     "1066753": {
         "en": "<i>Issued to commemorate the opening of Manifest to capsuleers, the original guidelines were revised within the hour after Erdinhok submitted a request for clarification tagged with a wreck location.</i>",
         "de": ""
@@ -1248755,12 +1248759,20 @@
         "en": "Burnt-out Wheel Generator",
         "de": ""
     },
+    "1066764": {
+        "en": "Adjust the space between modules in the module tray.",
+        "de": ""
+    },
     "1066765": {
         "en": "During a holocast of the Alliance Tournament XXII preliminary rounds, Harbinger pilot Lost Touch became trapped in a freak micro-singularity. Trapped beyond this infinitesimal event horizon, the capsuleer appeared stuck in a state of final destruction, endlessly venting atmosphere and fire. \r\n\r\nA vigil was held for the unfortunate pilot using Harbinger-shaped candles, inscribed with his final words, <i>“Well, I guess I live here now”</i>",
         "de": ""
     },
     "1066766": {
         "en": "Harbinger Candle",
+        "de": ""
+    },
+    "1066768": {
+        "en": "HUD Opacity",
         "de": ""
     },
     "1066771": {
@@ -1248937,6 +1248949,26 @@
     },
     "1066828": {
         "en": "Melted Cargo Container",
+        "de": ""
+    },
+    "1067007": {
+        "en": "HUD Scale",
+        "de": ""
+    },
+    "1067535": {
+        "en": "Health Display",
+        "de": ""
+    },
+    "1067536": {
+        "en": "Proportional",
+        "de": ""
+    },
+    "1067537": {
+        "en": "Even",
+        "de": ""
+    },
+    "1067538": {
+        "en": "Stacked",
         "de": ""
     }
 }

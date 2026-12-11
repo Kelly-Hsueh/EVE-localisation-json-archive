@@ -1148576,7 +1148576,7 @@
         "ko": "아우터링 채굴조합에 소속된 프로스트라인 연구소는 위험 지역에서의 자원 추출을 위해 각종 최첨단 기술을 개발하고 있습니다. 지난 트리글라비안과의 전투를 통해 입수한 필라멘트는 불안정한 얼음 폭풍과 같은 메타경계성 폭풍을 분석하고 새로운 추출 기술을 개발하는 데 활용되었습니다.\r\n\r\n프로스트라인 연구소는 요이얼의 정신을 기리고 데이터베이스를 확장하기 위해 신규 필라멘트를 캡슐리어들에게 배포하기로 결정했습니다. 캡슐리어들은 일정 기간 동안 메타경계성 필라멘트를 통해 뉴에덴 각지에 생성된 불안정한 얼음 폭풍으로 이동할 수 있습니다.\r\n\r\nDNCR-05H 얼음 폭풍 필라멘트 사용 시 5명의 캡슐리어를 하이 시큐리티 지역에 위치한 불안정한 얼음 폭풍으로 이동시킬 수 있습니다."
     },
     "727757": {
-        "en": "DSHR-01H Highsec Ice Storm Filament",
+        "en": "Expired DSHR-01H Highsec Ice Storm Filament",
         "ko": "DSHR-01H 하이 시큐리티 얼음 폭풍 필라멘트"
     },
     "727758": {
@@ -1228689,7 +1228689,7 @@
     },
     "1048551": {
         "en": "bonus to <a href=showinfo:3309>Large Energy Turret</a> damage",
-        "ko": "<a href=showinfo:3306>대형 에너지 터렛</a> 피해량 증가"
+        "ko": "<a href=showinfo:3309>대형 에너지 터렛</a> 피해량 증가"
     },
     "1048552": {
         "en": "reduction in <a href=showinfo:3309>Large Energy Turret</a> powergrid requirement",
@@ -1248739,6 +1248739,10 @@
         "en": "Log in daily for up to 655,000 SP, SKINs, SKINR components, boosters, and more.",
         "ko": "매일 로그인해 최대 655,000 스킬 포인트, SKIN, SKINR 디자인 요소, 부스터 등 다양한 보상을 받으세요."
     },
+    "1066752": {
+        "en": "Module Spacing",
+        "ko": ""
+    },
     "1066753": {
         "en": "<i>Issued to commemorate the opening of Manifest to capsuleers, the original guidelines were revised within the hour after Erdinhok submitted a request for clarification tagged with a wreck location.</i>",
         "ko": ""
@@ -1248755,12 +1248759,20 @@
         "en": "Burnt-out Wheel Generator",
         "ko": ""
     },
+    "1066764": {
+        "en": "Adjust the space between modules in the module tray.",
+        "ko": ""
+    },
     "1066765": {
         "en": "During a holocast of the Alliance Tournament XXII preliminary rounds, Harbinger pilot Lost Touch became trapped in a freak micro-singularity. Trapped beyond this infinitesimal event horizon, the capsuleer appeared stuck in a state of final destruction, endlessly venting atmosphere and fire. \r\n\r\nA vigil was held for the unfortunate pilot using Harbinger-shaped candles, inscribed with his final words, <i>“Well, I guess I live here now”</i>",
         "ko": ""
     },
     "1066766": {
         "en": "Harbinger Candle",
+        "ko": ""
+    },
+    "1066768": {
+        "en": "HUD Opacity",
         "ko": ""
     },
     "1066771": {
@@ -1248937,6 +1248949,26 @@
     },
     "1066828": {
         "en": "Melted Cargo Container",
+        "ko": ""
+    },
+    "1067007": {
+        "en": "HUD Scale",
+        "ko": ""
+    },
+    "1067535": {
+        "en": "Health Display",
+        "ko": ""
+    },
+    "1067536": {
+        "en": "Proportional",
+        "ko": ""
+    },
+    "1067537": {
+        "en": "Even",
+        "ko": ""
+    },
+    "1067538": {
+        "en": "Stacked",
         "ko": ""
     }
 }

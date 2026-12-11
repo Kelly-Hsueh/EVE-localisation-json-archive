@@ -861432,7 +861432,7 @@
         "en": "Frostline Laboratories, a subsidiary division of Outer Ring Excavations, continues to be a leader in the development of new technologies to expedite resource extraction in hostile environments. Filaments acquired from skirmishes with Triglavian Collective vessels have provided a wealth of information to study and emerging metaliminal storms, such as volatile ice storms, are a clear field of interest for resource extraction technologies.\r\n\r\nTo further the spirit of Yoiul—and continue expanding their data pool—Frostline has chosen to share the latest variants of their transport filaments with capsuleers across New Eden. For a limited time, pilots will be able to use these experimental metaliminal filaments to more quickly travel to locations affected by volatile ice storms across New Eden.\r\n\r\nThis DNCR-05H Highsec Ice Storm Filament can transport up to five capsuleers and is configured to limit its range of destinations to volatile ice storms in high-sec space."
     },
     "727757": {
-        "en": "DSHR-01H Highsec Ice Storm Filament"
+        "en": "Expired DSHR-01H Highsec Ice Storm Filament"
     },
     "727758": {
         "en": "Frostline Laboratories, a subsidiary division of Outer Ring Excavations, continues to be a leader in the development of new technologies to expedite resource extraction in hostile environments. Filaments acquired from skirmishes with Triglavian Collective vessels have provided a wealth of information to study and emerging metaliminal storms, such as volatile ice storms, are a clear field of interest for resource extraction technologies.\r\n\r\nTo further the spirit of Yoiul—and continue expanding their data pool—Frostline has chosen to share the latest variants of their transport filaments with capsuleers across New Eden. For a limited time, pilots will be able to use these experimental metaliminal filaments to more quickly travel to locations affected by volatile ice storms across New Eden.\r\n\r\nThis DSHR-01H Highsec Ice Storm Filament can transport one individual capsuleer and is configured to limit its range of destinations to volatile ice storms in high-sec space."
@@ -936554,6 +936554,9 @@
     "1066122": {
         "en": "Log in daily for up to 655,000 SP, SKINs, SKINR components, boosters, and more."
     },
+    "1066752": {
+        "en": "Module Spacing"
+    },
     "1066753": {
         "en": "<i>Issued to commemorate the opening of Manifest to capsuleers, the original guidelines were revised within the hour after Erdinhok submitted a request for clarification tagged with a wreck location.</i>"
     },
@@ -936566,11 +936569,17 @@
     "1066761": {
         "en": "Burnt-out Wheel Generator"
     },
+    "1066764": {
+        "en": "Adjust the space between modules in the module tray."
+    },
     "1066765": {
         "en": "During a holocast of the Alliance Tournament XXII preliminary rounds, Harbinger pilot Lost Touch became trapped in a freak micro-singularity. Trapped beyond this infinitesimal event horizon, the capsuleer appeared stuck in a state of final destruction, endlessly venting atmosphere and fire. \r\n\r\nA vigil was held for the unfortunate pilot using Harbinger-shaped candles, inscribed with his final words, <i>“Well, I guess I live here now”</i>"
     },
     "1066766": {
         "en": "Harbinger Candle"
+    },
+    "1066768": {
+        "en": "HUD Opacity"
     },
     "1066771": {
         "en": "A slightly scorched souvenir commemorating a dispute that attracted several hundred interested parties. Everyone remembers the Dalamo, although accounts of the event differ."
@@ -936703,5 +936712,20 @@
     },
     "1066828": {
         "en": "Melted Cargo Container"
+    },
+    "1067007": {
+        "en": "HUD Scale"
+    },
+    "1067535": {
+        "en": "Health Display"
+    },
+    "1067536": {
+        "en": "Proportional"
+    },
+    "1067537": {
+        "en": "Even"
+    },
+    "1067538": {
+        "en": "Stacked"
     }
 }

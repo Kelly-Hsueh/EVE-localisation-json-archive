@@ -1148576,7 +1148576,7 @@
         "ja": "アウターリング発掘調査の子会社であるフロストライン研究所は、敵対的な環境における資源採掘を迅速化する新技術の開発をリードし続けている。トリグラビアンコレクティブの船との争いで得られたフィラメントは、研究のための豊富な情報を提供してくれた。さらに、揮発性アイスストームに代表されるメタリミナルストームが、資源抽出技術における関心分野であることは明白だ。\r\n\r\nヨイウルの精神のもと、またデータプールを拡大し続けるため、フロストラインはトランスポートフィラメントの最新モデルをニューエデンのカプセラと共有することにした。期間限定でパイロットはこれらの試験的なメタリミナルフィラメントを利用して、より迅速に揮発性アイスストームの影響下にある場所に向かうため、ニューエデンを移動することができるようになる。\r\n\r\nこのDNCR-05Hハイセク・アイスストームフィラメントは、最大5人のカプセラを運ぶことができる。行き先はハイセク宙域内の揮発性アイスストームに限定されている。"
     },
     "727757": {
-        "en": "DSHR-01H Highsec Ice Storm Filament",
+        "en": "Expired DSHR-01H Highsec Ice Storm Filament",
         "ja": "DSHR-01Hハイセク・アイスストームフィラメント"
     },
     "727758": {
@@ -1228689,7 +1228689,7 @@
     },
     "1048551": {
         "en": "bonus to <a href=showinfo:3309>Large Energy Turret</a> damage",
-        "ja": "<a href=showinfo:3306>大型エネルギータレット</a>のダメージにボーナス"
+        "ja": "<a href=showinfo:3309>大型エネルギータレット</a>のダメージにボーナス"
     },
     "1048552": {
         "en": "reduction in <a href=showinfo:3309>Large Energy Turret</a> powergrid requirement",
@@ -1248739,6 +1248739,10 @@
         "en": "Log in daily for up to 655,000 SP, SKINs, SKINR components, boosters, and more.",
         "ja": "毎日ログインして、最大 655,000 SP、SKIN、SKINR コンポーネント、ブースターな どを手に入れましょう。"
     },
+    "1066752": {
+        "en": "Module Spacing",
+        "ja": ""
+    },
     "1066753": {
         "en": "<i>Issued to commemorate the opening of Manifest to capsuleers, the original guidelines were revised within the hour after Erdinhok submitted a request for clarification tagged with a wreck location.</i>",
         "ja": ""
@@ -1248755,12 +1248759,20 @@
         "en": "Burnt-out Wheel Generator",
         "ja": ""
     },
+    "1066764": {
+        "en": "Adjust the space between modules in the module tray.",
+        "ja": ""
+    },
     "1066765": {
         "en": "During a holocast of the Alliance Tournament XXII preliminary rounds, Harbinger pilot Lost Touch became trapped in a freak micro-singularity. Trapped beyond this infinitesimal event horizon, the capsuleer appeared stuck in a state of final destruction, endlessly venting atmosphere and fire. \r\n\r\nA vigil was held for the unfortunate pilot using Harbinger-shaped candles, inscribed with his final words, <i>“Well, I guess I live here now”</i>",
         "ja": ""
     },
     "1066766": {
         "en": "Harbinger Candle",
+        "ja": ""
+    },
+    "1066768": {
+        "en": "HUD Opacity",
         "ja": ""
     },
     "1066771": {
@@ -1248937,6 +1248949,26 @@
     },
     "1066828": {
         "en": "Melted Cargo Container",
+        "ja": ""
+    },
+    "1067007": {
+        "en": "HUD Scale",
+        "ja": ""
+    },
+    "1067535": {
+        "en": "Health Display",
+        "ja": ""
+    },
+    "1067536": {
+        "en": "Proportional",
+        "ja": ""
+    },
+    "1067537": {
+        "en": "Even",
+        "ja": ""
+    },
+    "1067538": {
+        "en": "Stacked",
         "ja": ""
     }
 }

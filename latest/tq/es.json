@@ -183665,7 +183665,7 @@
     },
     "104854": {
         "en": "Nova Fury Cruise Missile",
-        "es": "Plano de misil de crucero Nova Fury"
+        "es": "Misil de crucero Nova Fury"
     },
     "104855": {
         "en": "Nova Precision Cruise Missile",
@@ -1148576,7 +1148576,7 @@
         "es": "Frostline Laboratories, una filial de Outer Ring Excavations, sigue siendo líder en el desarrollo de nuevas tecnologías para acelerar la extracción de recursos en entornos hostiles. Los filamentos adquiridos en escaramuzas con naves del Colectivo Triglaviano han proporcionado una gran cantidad de información para su estudio y las tormentas metaliminales emergentes, como las de hielo volátil, son un claro campo de interés para las tecnologías de extracción de recursos.\r\n\r\nPara continuar con el espíritu de Yoiul y seguir expandiendo su reserva de datos, Frostline ha decidido compartir las variantes más recientes de sus filamentos de transporte con los capsulistas de Nuevo Edén. Por tiempo limitado, los pilotos podrán usar estos filamentos metaliminales experimentales para viajar con mayor rapidez a territorios afectados por tormentas de hielo volátil.\r\n\r\nEste filamento de tormenta de hielo de seguridad alta DNCR-05H puede transportar hasta cinco capsulistas y está configurado para limitar su rango de destinos a las tormentas de hielo volátil del espacio de alta seguridad."
     },
     "727757": {
-        "en": "DSHR-01H Highsec Ice Storm Filament",
+        "en": "Expired DSHR-01H Highsec Ice Storm Filament",
         "es": "Filamento de tormenta de hielo DSHR-01H para seguridad alta"
     },
     "727758": {
@@ -1228689,7 +1228689,7 @@
     },
     "1048551": {
         "en": "bonus to <a href=showinfo:3309>Large Energy Turret</a> damage",
-        "es": "de bonificación al daño de la <a href=showinfo:3306>torreta de energía grande</a>."
+        "es": "de bonificación al daño de la <a href=showinfo:3309>torreta de energía grande</a>."
     },
     "1048552": {
         "en": "reduction in <a href=showinfo:3309>Large Energy Turret</a> powergrid requirement",
@@ -1248739,6 +1248739,10 @@
         "en": "Log in daily for up to 655,000 SP, SKINs, SKINR components, boosters, and more.",
         "es": "Inicia sesión cada día y obtén hasta 655 000 PH, SKIN, componentes del SKINR, potenciadores y más."
     },
+    "1066752": {
+        "en": "Module Spacing",
+        "es": ""
+    },
     "1066753": {
         "en": "<i>Issued to commemorate the opening of Manifest to capsuleers, the original guidelines were revised within the hour after Erdinhok submitted a request for clarification tagged with a wreck location.</i>",
         "es": ""
@@ -1248755,12 +1248759,20 @@
         "en": "Burnt-out Wheel Generator",
         "es": ""
     },
+    "1066764": {
+        "en": "Adjust the space between modules in the module tray.",
+        "es": ""
+    },
     "1066765": {
         "en": "During a holocast of the Alliance Tournament XXII preliminary rounds, Harbinger pilot Lost Touch became trapped in a freak micro-singularity. Trapped beyond this infinitesimal event horizon, the capsuleer appeared stuck in a state of final destruction, endlessly venting atmosphere and fire. \r\n\r\nA vigil was held for the unfortunate pilot using Harbinger-shaped candles, inscribed with his final words, <i>“Well, I guess I live here now”</i>",
         "es": ""
     },
     "1066766": {
         "en": "Harbinger Candle",
+        "es": ""
+    },
+    "1066768": {
+        "en": "HUD Opacity",
         "es": ""
     },
     "1066771": {
@@ -1248937,6 +1248949,26 @@
     },
     "1066828": {
         "en": "Melted Cargo Container",
+        "es": ""
+    },
+    "1067007": {
+        "en": "HUD Scale",
+        "es": ""
+    },
+    "1067535": {
+        "en": "Health Display",
+        "es": ""
+    },
+    "1067536": {
+        "en": "Proportional",
+        "es": ""
+    },
+    "1067537": {
+        "en": "Even",
+        "es": ""
+    },
+    "1067538": {
+        "en": "Stacked",
         "es": ""
     }
 }

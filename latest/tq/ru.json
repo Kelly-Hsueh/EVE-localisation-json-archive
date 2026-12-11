@@ -1148576,7 +1148576,7 @@
         "ru": "Лаборатории «Иней», одно из подразделений Окраинной рудной экспедиции, держат уверенное лидерство в разработке новых технологий, позволяющих добывать ресурсы в неблагоприятных условиях. Массу новых сведений удалось получить благодаря изучению нитей, добытых в результате столкновений с кораблями Триглава, а то и дело возникающие металиминальные бури (например, нестабильные ледяные) представляют большой интерес для учёных, занимающихся технологиями по добыче ресурсов. Для поддержания духа Йольского фестиваля и для дальнейшего пополнения базы данных лаборатория «Иней» решила поделиться новейшими модификациями транспортных нитей с капсулёрами Нового Эдема. На ограниченный срок пилоты получат в своё распоряжение эти экспериментальные металиминальные нити, которые позволят им быстрее добираться до территорий Нового Эдема, где бушуют нестабильные ледяные бури. Эта нить ледяной бури DSHR-05H для систем с высоким уровнем безопасности предназначена максимум для пятерых капсулёров и настроена таким образом, что отправляет пилотов только к нестабильным ледяным бурям в системах с высоким уровнем безопасности."
     },
     "727757": {
-        "en": "DSHR-01H Highsec Ice Storm Filament",
+        "en": "Expired DSHR-01H Highsec Ice Storm Filament",
         "ru": "DSHR-01H Highsec Ice Storm Filament"
     },
     "727758": {
@@ -1228689,7 +1228689,7 @@
     },
     "1048551": {
         "en": "bonus to <a href=showinfo:3309>Large Energy Turret</a> damage",
-        "ru": "бонус к урону <a href=showinfo:3306>больших лазерных орудий</a>"
+        "ru": "бонус к урону <a href=showinfo:3309>больших лазерных орудий</a>"
     },
     "1048552": {
         "en": "reduction in <a href=showinfo:3309>Large Energy Turret</a> powergrid requirement",
@@ -1239473,7 +1239473,7 @@
     },
     "1055265": {
         "en": "<i>The ultranationalist Gallentia Primacy are ambushing research expeditions. Eliminate them and retrieve our prototypes.</i>\r\nSalvage wrecks in Ambushed Federation Expeditions to recover <url=showinfo:97554>Pulse-Mimic Circuitry</url> then trade it at the Item Trader outside the Federation Navy Anchorage in <url=showinfo:5//30003788>Intaki</url>.\r\n\r\n<i>Ambushed Federation Expeditions</i> can be found in Gallente High Sec and Low Sec. A higher concentration of them can be found in Bulwark Systems and systems occupied by the <a href=showinfo:30//500004>Gallente Federation</a> through <a href=\"localsvc:contentGroupID=35&method=AgencyOpenAndShow\">Factional Warfare</a> in the warzone.\r\nA smaller amount of <url=showinfo:97554>Pulse-Mimic Circuitry</url> may be able to be recovered from <i>SARO Lockups.</i> found in <url=show_on_map:119>SARO Black Sites</url>.",
-        "ru": "<i>Ультранационалисты из «Превосходства Галленции» устраивают засады на наши научные экспедиции. Сокрушите их и верните наши прототипы.</i>\r\nДемонтируйте обломки судов разгромленных галлентских экспедиций, извлекайте <url=showinfo:97554>схемы имитатора импульса</url> и обменивайте их у торговца неподалёку от якорной станции галлентского флота в системе <url=showinfo:5//30003788>Intaki</url>.\r\n\r\n<i>Разгромленные калдарские экспедиции</i> можно найти в галлентском пространстве с высоким и низким уровнем безопасности. Их наибольшая концентрация наблюдается в системах оплота, а также на территориях, занятых <a href=showinfo:30//500004>Галлентской Федерацией</a> в ходе <a href=\"localsvc:contentGroupID=35&method=AgencyOpenAndShow\">межгосударственных войн</a> в зоне боевых действий.\r\nИногда <url=showinfo:97554>схемы имитатора импульса</url> попадаются и в <i>хранилищах СОПП</i>, расположенных в <url=show_on_map:119>районах Чёрного отряда СОПП</url>."
+        "ru": "<i>Ультранационалисты из «Превосходства Галленции» устраивают засады на наши научные экспедиции. Сокрушите их и верните наши прототипы. </i>Демонтируйте обломки судов разгромленных галлентских экспедиций, извлекайте <url=showinfo:97554>схемы имитатора импульса</url> и обменивайте их у торговца неподалёку от якорной станции галлентского флота в системе <url=showinfo:5//30003788>Intaki</url>.\r\n<i>Разгромленные калдарские экспедиции</i> можно найти в галлентском пространстве с высоким и низким уровнем безопасности. Их наибольшая концентрация наб<a href=showinfo:30//500004>людается в системах оплота, а также на территориях, занятых Галлентской Федерацией</a> в ходе <a href=\"localsvc:contentGroupID=35&method=AgencyOpenAndShow\">межгосударственных войн</a> в зоне боевых действий."
     },
     "1055266": {
         "en": "<i>We cannot let the State out-maneuver us, capture their complexes and bring us their Strategic Intelligence.</i>\r\nDestroy hostile non-capsuleers that are defending State controlled FW complexes to retrieve <url=showinfo:97550>State Strategic Intel</url> then trade it at the Item Trader outside the Federation Navy Anchorage in <url=showinfo:5//30003788>Intaki</url>.\r\n\r\nWhile not required to complete this objective. It is recommended that you enlist with the <a href=showinfo:30//500004>Gallente Federation</a> in <a href=\"localsvc:contentGroupID=35&method=AgencyOpenAndShow\">Factional Warfare</a> as unenlisted players entering FW Complexes will receive a suspect timer on entering and be targets to all capsuleers.",
@@ -1242821,7 +1242821,7 @@
     },
     "1056685": {
         "en": "UNAT Zero Tolerance",
-        "ru": "Ультранаци не пройдут"
+        "ru": "Ультранационалистам — ноль терпимости"
     },
     "1056686": {
         "en": "Destroy {[numeric]amount, useGrouping} Gallentia Primacy hostiles in Ambushed Federation Expedition sites.",
@@ -1242869,7 +1242869,7 @@
     },
     "1056698": {
         "en": "Prime Primacy",
-        "ru": "Превосходство над нацистами"
+        "ru": "Высшее превосходство"
     },
     "1056699": {
         "en": "Destroy {[numeric]amount, useGrouping} Gallentia Primacy hostiles in Ambushed Federation Expedition sites.",
@@ -1248739,6 +1248739,10 @@
         "en": "Log in daily for up to 655,000 SP, SKINs, SKINR components, boosters, and more.",
         "ru": "Заходите каждый день и получите до 655 000 СП, окраски, декоративные элементы, стимуляторы и пр."
     },
+    "1066752": {
+        "en": "Module Spacing",
+        "ru": ""
+    },
     "1066753": {
         "en": "<i>Issued to commemorate the opening of Manifest to capsuleers, the original guidelines were revised within the hour after Erdinhok submitted a request for clarification tagged with a wreck location.</i>",
         "ru": ""
@@ -1248755,12 +1248759,20 @@
         "en": "Burnt-out Wheel Generator",
         "ru": ""
     },
+    "1066764": {
+        "en": "Adjust the space between modules in the module tray.",
+        "ru": ""
+    },
     "1066765": {
         "en": "During a holocast of the Alliance Tournament XXII preliminary rounds, Harbinger pilot Lost Touch became trapped in a freak micro-singularity. Trapped beyond this infinitesimal event horizon, the capsuleer appeared stuck in a state of final destruction, endlessly venting atmosphere and fire. \r\n\r\nA vigil was held for the unfortunate pilot using Harbinger-shaped candles, inscribed with his final words, <i>“Well, I guess I live here now”</i>",
         "ru": ""
     },
     "1066766": {
         "en": "Harbinger Candle",
+        "ru": ""
+    },
+    "1066768": {
+        "en": "HUD Opacity",
         "ru": ""
     },
     "1066771": {
@@ -1248937,6 +1248949,26 @@
     },
     "1066828": {
         "en": "Melted Cargo Container",
+        "ru": ""
+    },
+    "1067007": {
+        "en": "HUD Scale",
+        "ru": ""
+    },
+    "1067535": {
+        "en": "Health Display",
+        "ru": ""
+    },
+    "1067536": {
+        "en": "Proportional",
+        "ru": ""
+    },
+    "1067537": {
+        "en": "Even",
+        "ru": ""
+    },
+    "1067538": {
+        "en": "Stacked",
         "ru": ""
     }
 }
