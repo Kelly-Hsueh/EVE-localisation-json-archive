@@ -1146620,24 +1146620,24 @@
         "es": "Licencia que, una vez activada y dentro de tu colección de SKINR, permite un único uso de un nanorrevestimiento básico en la secuenciación de SKIN.\r\n\r\nLa secuencia digital de este nanorrevestimiento se ha vinculado y, aunque solo se puede usar una vez, no se requieren carpetas de secuencias cuando se consume en la secuenciación de una licencia de SKIN."
     },
     "726972": {
-        "en": "Brutal Splatter Pattern - Limited",
-        "es": "Patrón Salpicadura brutal (limitado)"
+        "en": "Brutal Splatter - Limited",
+        "es": "Salpicadura brutal (limitado)"
     },
     "726973": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "es": "Licencia que, una vez activada y dentro de tu colección de SKINR, permite un único uso de un patrón en la secuenciación de SKIN.\r\n\r\nLa secuencia digital de esta licencia de patrón se ha vinculado y, aunque solo se puede usar una vez, no se requieren carpetas de secuencias cuando se consume en la secuenciación de una licencia de SKIN."
     },
     "726974": {
-        "en": "Annointed Dead Pattern - Limited",
-        "es": "Patrón Ungido fúnebre (limitado)"
+        "en": "Anointed Dead - Limited",
+        "es": "Ungido fúnebre (limitado)"
     },
     "726975": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "es": "Licencia que, una vez activada y dentro de tu colección de SKINR, permite un único uso de un patrón en la secuenciación de SKIN.\r\n\r\nLa secuencia digital de esta licencia de patrón se ha vinculado y, aunque solo se puede usar una vez, no se requieren carpetas de secuencias cuando se consume en la secuenciación de una licencia de SKIN."
     },
     "726976": {
-        "en": "Annointed Dead Pattern - Unlimited",
-        "es": "Patrón Ungido fúnebre (ilimitado)"
+        "en": "Anointed Dead - Unlimited",
+        "es": "Ungido fúnebre (ilimitado)"
     },
     "726977": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide <a href=showinfo:81348>Alignment Sequencer</a> to bind the unique SKIN licenses you are producing.",
@@ -1146736,7 +1146736,7 @@
         "es": "Salpicadura brutal"
     },
     "727001": {
-        "en": "Annointed Dead",
+        "en": "Anointed Dead",
         "es": "Ungido fúnebre"
     },
     "727002": {
@@ -1219092,8 +1219092,8 @@
         "es": "misiones completadas"
     },
     "1042178": {
-        "en": "Epic Arc Completion",
-        "es": "Finalización de arco épico"
+        "en": "Complete Epic Arcs",
+        "es": "Completa arcos épicos"
     },
     "1042179": {
         "en": "Complete Epic Arcs",
@@ -1248078,6 +1248078,14 @@
     "1063677": {
         "en": "bonus to overload effectiveness of Cryonic modules",
         "es": "de bonificación a la eficacia de sobrecarga de los módulos criónicos."
+    },
+    "1064500": {
+        "en": "This market order will cost <b>{isk}</b> in broker's fees to set up. Are you sure you want to continue?",
+        "es": "Este pedido del mercado tendrá un coste de <b>{isk}</b> en concepto de comisiones. ¿Seguro que quieres continuar?"
+    },
+    "1064501": {
+        "en": "Confirm Order",
+        "es": "Confirmar pedido"
     },
     "1064554": {
         "en": "Frost Thorn",

@@ -1146620,24 +1146620,24 @@
         "fr": "Une licence pour l'utilisation unique d'un nanorevêtement basique dans le séquençage de SKIN, une fois activé et intégré à votre collection SKINR. La séquence numérique de ce nanorevêtement a été fixée et, bien qu'elle ne puisse être utilisée qu'une seule fois, aucun fixateur de séquence n'est nécessaire lorsqu'elle est consommée dans le séquençage d'une licence de SKIN."
     },
     "726972": {
-        "en": "Brutal Splatter Pattern - Limited",
-        "fr": "Motif Effusion de brutalité - Limité"
+        "en": "Brutal Splatter - Limited",
+        "fr": "Effusion de brutalité - Limité"
     },
     "726973": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "fr": "Une licence pour l'utilisation unique d'un motif dans le séquençage de SKIN, une fois activé et intégré à votre collection SKINR. La séquence numérique de cette licence de motif a été fixée et, bien qu'elle ne puisse être utilisée qu'une seule fois, aucun fixateur de séquence n'est nécessaire lorsqu'elle est consommée dans le séquençage d'une licence de SKIN."
     },
     "726974": {
-        "en": "Annointed Dead Pattern - Limited",
-        "fr": "Motif Onction mortelle - Limité"
+        "en": "Anointed Dead - Limited",
+        "fr": "Onction mortelle - Limité"
     },
     "726975": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "fr": "Une licence pour l'utilisation unique d'un motif dans le séquençage de SKIN, une fois activé et intégré à votre collection SKINR. La séquence numérique de cette licence de motif a été fixée et, bien qu'elle ne puisse être utilisée qu'une seule fois, aucun fixateur de séquence n'est nécessaire lorsqu'elle est consommée dans le séquençage d'une licence de SKIN."
     },
     "726976": {
-        "en": "Annointed Dead Pattern - Unlimited",
-        "fr": "Motif Onction mortelle - Illimité"
+        "en": "Anointed Dead - Unlimited",
+        "fr": "Onction mortelle - Illimité"
     },
     "726977": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide <a href=showinfo:81348>Alignment Sequencer</a> to bind the unique SKIN licenses you are producing.",
@@ -1146736,7 +1146736,7 @@
         "fr": "Effusion de brutalité"
     },
     "727001": {
-        "en": "Annointed Dead",
+        "en": "Anointed Dead",
         "fr": "Onction mortelle"
     },
     "727002": {
@@ -1219092,8 +1219092,8 @@
         "fr": "missions accomplies"
     },
     "1042178": {
-        "en": "Epic Arc Completion",
-        "fr": "Achèvement de l'Intrigue épique"
+        "en": "Complete Epic Arcs",
+        "fr": "Terminez des intrigues épiques"
     },
     "1042179": {
         "en": "Complete Epic Arcs",
@@ -1248078,6 +1248078,14 @@
     "1063677": {
         "en": "bonus to overload effectiveness of Cryonic modules",
         "fr": "de bonus à l'efficacité de la surcharge des modules cryoniques"
+    },
+    "1064500": {
+        "en": "This market order will cost <b>{isk}</b> in broker's fees to set up. Are you sure you want to continue?",
+        "fr": "Cet ordre de marché coûtera <b>{isk}</b> en frais de courtage. Voulez-vous vraiment continuer ?"
+    },
+    "1064501": {
+        "en": "Confirm Order",
+        "fr": "Confirmer l'ordre"
     },
     "1064554": {
         "en": "Frost Thorn",

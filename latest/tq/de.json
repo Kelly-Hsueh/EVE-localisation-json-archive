@@ -1146620,24 +1146620,24 @@
         "de": "Eine Lizenz für die einmalige Verwendung einer grundlegenden Nanobeschichtung in der SKIN-Sequenzierung, sobald sie aktiviert und in Ihrer SKINR-Sammlung ist. Die digitale Sequenz dieser Nanobeschichtung wurde gebunden und obwohl sie nur einmal verwendet werden kann, sind keine Sequenz-Binder erforderlich, wenn sie bei der Sequenzierung einer SKIN-Lizenz verbraucht wird."
     },
     "726972": {
-        "en": "Brutal Splatter Pattern - Limited",
-        "de": "Brutal Splatter Pattern - Limited"
+        "en": "Brutal Splatter - Limited",
+        "de": "Brutal Splatter - Limited"
     },
     "726973": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "de": "Eine Lizenz für die einmalige Verwendung eines Musters in der SKIN-Sequenzierung, sobald sie aktiviert und in Ihrer SKINR-Sammlung ist. Die digitale Sequenz dieser Muster-Lizenz wurde gebunden und obwohl sie nur einmal verwendet werden kann, sind keine Sequenz-Binder erforderlich, wenn sie bei der Sequenzierung einer SKIN-Lizenz verbraucht wird."
     },
     "726974": {
-        "en": "Annointed Dead Pattern - Limited",
-        "de": "Annointed Dead Pattern - Limited"
+        "en": "Anointed Dead - Limited",
+        "de": "Anointed Dead - Limited"
     },
     "726975": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "de": "Eine Lizenz für die einmalige Verwendung eines Musters in der SKIN-Sequenzierung, sobald sie aktiviert und in Ihrer SKINR-Sammlung ist. Die digitale Sequenz dieser Muster-Lizenz wurde gebunden und obwohl sie nur einmal verwendet werden kann, sind keine Sequenz-Binder erforderlich, wenn sie bei der Sequenzierung einer SKIN-Lizenz verbraucht wird."
     },
     "726976": {
-        "en": "Annointed Dead Pattern - Unlimited",
-        "de": "Annointed Dead Pattern - Unlimited"
+        "en": "Anointed Dead - Unlimited",
+        "de": "Anointed Dead - Unlimited"
     },
     "726977": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide <a href=showinfo:81348>Alignment Sequencer</a> to bind the unique SKIN licenses you are producing.",
@@ -1146736,8 +1146736,8 @@
         "de": "Brutal Splatter"
     },
     "727001": {
-        "en": "Annointed Dead",
-        "de": "Annointed Dead"
+        "en": "Anointed Dead",
+        "de": "Anointed Dead"
     },
     "727002": {
         "en": "Haema Iron",
@@ -1219092,8 +1219092,8 @@
         "de": "Missionen abgeschlossen"
     },
     "1042178": {
-        "en": "Epic Arc Completion",
-        "de": "Epic Arc-Abschluss"
+        "en": "Complete Epic Arcs",
+        "de": "Schließen Sie Epic Arcs ab"
     },
     "1042179": {
         "en": "Complete Epic Arcs",
@@ -1248078,6 +1248078,14 @@
     "1063677": {
         "en": "bonus to overload effectiveness of Cryonic modules",
         "de": "Bonus auf die Wirksamkeit der Überlastung von Kryonik-Modulen"
+    },
+    "1064500": {
+        "en": "This market order will cost <b>{isk}</b> in broker's fees to set up. Are you sure you want to continue?",
+        "de": "Die Annahme dieses Marktauftrags wird Sie <b>{isk}</b> Maklergebühren kosten. Sind Sie sicher, dass Sie fortfahren möchten?"
+    },
+    "1064501": {
+        "en": "Confirm Order",
+        "de": "Auftrag bestätigen"
     },
     "1064554": {
         "en": "Frost Thorn",

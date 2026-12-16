@@ -1146620,24 +1146620,24 @@
         "zh": "一次性的基础纳米涂层许可证，用于涂装排序。激活后将直接添加至玩家SKINR收藏列表。该纳米涂层的数字序列已被绑定。尽管它只能单次使用，但在对涂装许可证进行排序时，无需使用额外的序列绑定器。"
     },
     "726972": {
-        "en": "Brutal Splatter Pattern - Limited",
-        "zh": "溅血重创图案 - 限量"
+        "en": "Brutal Splatter - Limited",
+        "zh": "溅血重创 - 限量"
     },
     "726973": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "zh": "一次性图案许可证，用于涂装排序。激活后将直接添加至玩家SKINR收藏列表。该图案许可证的数字序列已被绑定。尽管它只能单次使用，但在对涂装许可证进行排序时，无需使用额外的序列绑定器。"
     },
     "726974": {
-        "en": "Annointed Dead Pattern - Limited",
-        "zh": "受膏逝者图案 - 限量"
+        "en": "Anointed Dead - Limited",
+        "zh": "受膏逝者 - 限量"
     },
     "726975": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "zh": "一次性图案许可证，用于涂装排序。激活后将直接添加至玩家SKINR收藏列表。该图案许可证的数字序列已被绑定。尽管它只能单次使用，但在对涂装许可证进行排序时，无需使用额外的序列绑定器。"
     },
     "726976": {
-        "en": "Annointed Dead Pattern - Unlimited",
-        "zh": "受膏逝者图案 - 无限"
+        "en": "Anointed Dead - Unlimited",
+        "zh": "受膏逝者 - 无限"
     },
     "726977": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide <a href=showinfo:81348>Alignment Sequencer</a> to bind the unique SKIN licenses you are producing.",
@@ -1146736,7 +1146736,7 @@
         "zh": "溅血重创"
     },
     "727001": {
-        "en": "Annointed Dead",
+        "en": "Anointed Dead",
         "zh": "受膏逝者"
     },
     "727002": {
@@ -1219092,8 +1219092,8 @@
         "zh": "已完成任务"
     },
     "1042178": {
-        "en": "Epic Arc Completion",
-        "zh": "剧情任务完成"
+        "en": "Complete Epic Arcs",
+        "zh": "完成史诗剧情"
     },
     "1042179": {
         "en": "Complete Epic Arcs",
@@ -1248078,6 +1248078,14 @@
     "1063677": {
         "en": "bonus to overload effectiveness of Cryonic modules",
         "zh": "低温装备超载效果加成"
+    },
+    "1064500": {
+        "en": "This market order will cost <b>{isk}</b> in broker's fees to set up. Are you sure you want to continue?",
+        "zh": "下发这份市场订单需要缴纳<b>{isk}</b>的经纪人中介费。你确定要继续吗？"
+    },
+    "1064501": {
+        "en": "Confirm Order",
+        "zh": "订单确认"
     },
     "1064554": {
         "en": "Frost Thorn",

@@ -1146620,24 +1146620,24 @@
         "ja": "SKINシーケンシングで一度だけ使用できるベーシックナノコーティングライセンス。有効化するとSKINRコレクションに追加される。\r\n\r\nこのナノコーティングのデジタルシーケンスには制限がかかっており、一度しか使えないものの、SKINライセンスのシーケンシングで消費する際にシーケンスバインダーを必要としない。"
     },
     "726972": {
-        "en": "Brutal Splatter Pattern - Limited",
-        "ja": "ブルータル・スプラッター・パターン - 限定"
+        "en": "Brutal Splatter - Limited",
+        "ja": "ブルータル・スプラッター - 限定"
     },
     "726973": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "ja": "SKINシーケンシングで一度だけ使用できるパターンライセンス。有効化するとSKINRコレクションに追加される。\r\n\r\nこのパターンライセンスのデジタルシーケンスには制限がかかっており、一度しか使えないものの、SKINライセンスのシーケンシングで消費する際にシーケンスバインダーを必要としない。"
     },
     "726974": {
-        "en": "Annointed Dead Pattern - Limited",
-        "ja": "アノインテッド・デッド・パターン - 限定"
+        "en": "Anointed Dead - Limited",
+        "ja": "アノインテッド・デッド - 限定"
     },
     "726975": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "ja": "SKINシーケンシングで一度だけ使用できるパターンライセンス。有効化するとSKINRコレクションに追加される。\r\n\r\nこのパターンライセンスのデジタルシーケンスには制限がかかっており、一度しか使えないものの、SKINライセンスのシーケンシングで消費する際にシーケンスバインダーを必要としない。"
     },
     "726976": {
-        "en": "Annointed Dead Pattern - Unlimited",
-        "ja": "アノインテッド・デッド・パターン - 無制限"
+        "en": "Anointed Dead - Unlimited",
+        "ja": "アノインテッド・デッド - 無制限"
     },
     "726977": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide <a href=showinfo:81348>Alignment Sequencer</a> to bind the unique SKIN licenses you are producing.",
@@ -1146736,7 +1146736,7 @@
         "ja": "ブルータル・スプラッター"
     },
     "727001": {
-        "en": "Annointed Dead",
+        "en": "Anointed Dead",
         "ja": "アノインテッド・デッド"
     },
     "727002": {
@@ -1219092,8 +1219092,8 @@
         "ja": "完了したミッション"
     },
     "1042178": {
-        "en": "Epic Arc Completion",
-        "ja": "エピックアークの完了"
+        "en": "Complete Epic Arcs",
+        "ja": "エピックアークを完了する"
     },
     "1042179": {
         "en": "Complete Epic Arcs",
@@ -1248078,6 +1248078,14 @@
     "1063677": {
         "en": "bonus to overload effectiveness of Cryonic modules",
         "ja": "クライオニックモジュールのオーバーロード効果にボーナス"
+    },
+    "1064500": {
+        "en": "This market order will cost <b>{isk}</b> in broker's fees to set up. Are you sure you want to continue?",
+        "ja": "このマーケット注文には、<b>{isk}</b>のブローカー手数料がかかります。このまま続けてよろしいですか？"
+    },
+    "1064501": {
+        "en": "Confirm Order",
+        "ja": "注文を確定"
     },
     "1064554": {
         "en": "Frost Thorn",

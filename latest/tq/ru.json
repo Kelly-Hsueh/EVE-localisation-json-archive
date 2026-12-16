@@ -1146620,24 +1146620,24 @@
         "ru": "Однократная лицензия на базовое нанопокрытие для создания окраски. Нанопокрытие необходимо предварительно активировать и добавить в коллекцию окрасок-С. Оно обладает связанной цифровой последовательностью и может быть использовано только один раз, но при производстве окраски не требуются фиксаторы."
     },
     "726972": {
-        "en": "Brutal Splatter Pattern - Limited",
-        "ru": "Brutal Splatter Pattern (однораз.)"
+        "en": "Brutal Splatter - Limited",
+        "ru": "Brutal Splatter (однораз.)"
     },
     "726973": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "ru": "Однократная лицензия на узор для создания окраски. Узор необходимо предварительно активировать и добавить в коллекцию окрасок-С. Обладает связанной цифровой последовательностью и может быть использован только один раз, но при производстве окраски не требуются фиксаторы."
     },
     "726974": {
-        "en": "Annointed Dead Pattern - Limited",
-        "ru": "Annointed Dead Pattern (однораз.)"
+        "en": "Anointed Dead - Limited",
+        "ru": "Annointed Dead (однораз.)"
     },
     "726975": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "ru": "Однократная лицензия на узор для создания окраски. Узор необходимо предварительно активировать и добавить в коллекцию окрасок-С. Обладает связанной цифровой последовательностью и может быть использован только один раз, но при производстве окраски не требуются фиксаторы."
     },
     "726976": {
-        "en": "Annointed Dead Pattern - Unlimited",
-        "ru": "Annointed Dead Pattern (многораз.)"
+        "en": "Anointed Dead - Unlimited",
+        "ru": "Annointed Dead (многораз.)"
     },
     "726977": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide <a href=showinfo:81348>Alignment Sequencer</a> to bind the unique SKIN licenses you are producing.",
@@ -1146736,7 +1146736,7 @@
         "ru": "Brutal Splatter"
     },
     "727001": {
-        "en": "Annointed Dead",
+        "en": "Anointed Dead",
         "ru": "Annointed Dead"
     },
     "727002": {
@@ -1219092,8 +1219092,8 @@
         "ru": "задания выполнены"
     },
     "1042178": {
-        "en": "Epic Arc Completion",
-        "ru": "Прохождение особой сюжетной линии"
+        "en": "Complete Epic Arcs",
+        "ru": "Пройти сюжетные линии"
     },
     "1042179": {
         "en": "Complete Epic Arcs",
@@ -1248078,6 +1248078,14 @@
     "1063677": {
         "en": "bonus to overload effectiveness of Cryonic modules",
         "ru": "бонус к эффективности при перегрузке модулей «Крионик»"
+    },
+    "1064500": {
+        "en": "This market order will cost <b>{isk}</b> in broker's fees to set up. Are you sure you want to continue?",
+        "ru": "Гонорар брокера за размещение этого заказа составит <b>{isk}</b>. Продолжить оформление контракта?"
+    },
+    "1064501": {
+        "en": "Confirm Order",
+        "ru": "Подтвердить заказ"
     },
     "1064554": {
         "en": "Frost Thorn",

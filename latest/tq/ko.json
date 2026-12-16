@@ -1146620,24 +1146620,24 @@
         "ko": "SKIN 각인 생성 중 기본 나노코팅을 1회 사용할 수 있는 라이선스입니다. 활성화 시 SKINR 컬렉션에 등록됩니다.<br><br>나노코팅 배열이 각인된 상태이기 때문에 SKIN 각인 라이선스 절차 시 각인기가 없어도 사용할 수 있습니다."
     },
     "726972": {
-        "en": "Brutal Splatter Pattern - Limited",
-        "ko": "야만의 핏자국 패턴 - 한정"
+        "en": "Brutal Splatter - Limited",
+        "ko": "야만의 핏자국 - 한정"
     },
     "726973": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "ko": "SKIN 각인 생성 중 패턴을 1회 사용할 수 있는 라이선스입니다. 활성화 시 SKINR 컬렉션에 등록됩니다.<br><br>패턴이 각인된 상태이기 때문에 SKIN 각인 라이선스 절차 시 각인기가 없어도 사용할 수 있습니다."
     },
     "726974": {
-        "en": "Annointed Dead Pattern - Limited",
-        "ko": "세례받은 시체 패턴 - 한정"
+        "en": "Anointed Dead - Limited",
+        "ko": "세례받은 시체 - 한정"
     },
     "726975": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
         "ko": "SKIN 각인 생성 중 패턴을 1회 사용할 수 있는 라이선스입니다. 활성화 시 SKINR 컬렉션에 등록됩니다.<br><br>패턴이 각인된 상태이기 때문에 SKIN 각인 라이선스 절차 시 각인기가 없어도 사용할 수 있습니다."
     },
     "726976": {
-        "en": "Annointed Dead Pattern - Unlimited",
-        "ko": "세례받은 시체 패턴 - 무제한"
+        "en": "Anointed Dead - Unlimited",
+        "ko": "세례받은 시체 - 무제한"
     },
     "726977": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide <a href=showinfo:81348>Alignment Sequencer</a> to bind the unique SKIN licenses you are producing.",
@@ -1146736,7 +1146736,7 @@
         "ko": "야만의 핏자국"
     },
     "727001": {
-        "en": "Annointed Dead",
+        "en": "Anointed Dead",
         "ko": "세례받은 시체"
     },
     "727002": {
@@ -1219092,8 +1219092,8 @@
         "ko": "완료한 미션"
     },
     "1042178": {
-        "en": "Epic Arc Completion",
-        "ko": "에픽아크 완료"
+        "en": "Complete Epic Arcs",
+        "ko": "에픽아크 완료하기"
     },
     "1042179": {
         "en": "Complete Epic Arcs",
@@ -1248078,6 +1248078,14 @@
     "1063677": {
         "en": "bonus to overload effectiveness of Cryonic modules",
         "ko": "크라이오닉 모듈의 과부하 효과 상승"
+    },
+    "1064500": {
+        "en": "This market order will cost <b>{isk}</b> in broker's fees to set up. Are you sure you want to continue?",
+        "ko": "거래소 주문 등록 시 <b>{isk}</b>의 중개 수수료가 소모됩니다. 계속 진행하시겠습니까?"
+    },
+    "1064501": {
+        "en": "Confirm Order",
+        "ko": "주문 확인"
     },
     "1064554": {
         "en": "Frost Thorn",
