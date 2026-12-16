@@ -1241273,7 +1241273,7 @@
     },
     "1056127": {
         "en": "His Justice is Swift and Decisive. His Tolerance is Limited.",
-        "de": ""
+        "de": "Seine Vergeltung erfolgt schnell und bestimmt. Seine Toleranz ist begrenzt."
     },
     "1056128": {
         "en": "Herald",
@@ -1241281,7 +1241281,7 @@
     },
     "1056129": {
         "en": "The Scriptures, Book I, The Code of Demeanor",
-        "de": ""
+        "de": "Die Heiligen Schriften, Buch I, Verhaltenskodex"
     },
     "1056130": {
         "en": "Empress Catiz Tash-Murkon watched closely as the Caldari awarded vessels, surrounded by controversy and accusations of pirate connections for Alliance Tournament XXI. Wanting to send a clear message of Amarrian faith, solidarity, and strength, she therefore commissioned two powerful and significant designs from Khanid Innovations, in a symbolic gesture toward the kingdom she helped bring closer to the Empire through her trade agreements.\r\n\r\nIn an official statement introducing the Herald, the Empress states: \"The best pilots in New Eden should represent pure ideals, bravery, and justice. They shall be rewarded for their valor with this glorious vessel to herald the coming of a new age of piety, faith, and destined Amarr rule. It represents a ceremonial weapon, ready to defend friend and cleanse foe.\r\n\r\nThe faithful shall inherit the world, the scriptures say, and the faithless shall perish, for while the Empire is known to be merciful, God’s justice is swift and His tolerance is limited.\"",
@@ -1242601,7 +1242601,7 @@
     },
     "1056600": {
         "en": "Empress Catiz Tash-Murkon watched closely as the Caldari awarded vessels surrounded by controversy and accusations of pirate-connections for Alliance Tournament XXI. Wanting to send a clear message of Amarrian faith, solidarity, and strength, she therefore commissioned two powerful and significant designs from Khanid Innovations, in a symbolic gesture toward the kingdom she helped bring closer to the Empire through her trade agreements.\r\n\r\nIn an official statement introducing the Penintence, the Empress states: “The enemies of Amarr need to be reminded that the empire was destined by God to rule over the universe in His name. The Penitence is a symbolic spearhead ready to pierce the heart of blasphemers and harbingers of sin. By placing the most formidable pilots in New Eden in these exclusive hulls, we send a clear message.\r\n\r\nOnly the penitent will be spared, should they encounter the holy wrath of the Amarr empire.”",
-        "de": ""
+        "de": "Imperatorin Catiz Tash-Murkon verfolgte aufmerksam, wie die Caldari für das Allianzturnier XXI Schiffe verliehen, um die sich Kontroversen und Anschuldigungen wegen Verbindungen zu Piraten rankten. Um eine klare Botschaft des Glaubens, der Solidarität und Stärke der Amarr zu senden, gab sie daher bei Khanid Innovations zwei mächtige und bedeutende Entwürfe in Auftrag, als symbolische Geste gegenüber dem Königreich, das sie durch ihre Handelsabkommen näher an das Imperium herangeführt hatte.\r\n\r\nIn einer offiziellen Erklärung zur Einführung der Penitence erklärt die Imperatorin: „Die Feinde der Amarr müssen daran erinnert werden, dass das Imperium von Gott dazu bestimmt ist, in seinem Namen über das Universum zu herrschen. Die Penitence ist eine symbolische Speerspitze, die bereit steht, das Herz von Gotteslästerern und Vorboten der Sünde zu durchbohren. Indem wir die mächtigsten Piloten von New Eden in diese exklusiven Rümpfe setzen, senden wir eine klare Botschaft.\r\n\r\nNur die Reumütigen werden verschont, wenn sie dem heiligen Zorn des Imperiums der Amarr begegnen.“"
     },
     "1056622": {
         "en": "Raspite Offerings",
@@ -1242901,35 +1242901,35 @@
     },
     "1056706": {
         "en": "bonus to <a href=showinfo:3434>Weapon Disruptor</a> effectiveness",
-        "de": ""
+        "de": "Bonus auf die Effektivität von <a href=showinfo:3434>Waffendisruptoren</a>"
     },
     "1056707": {
         "en": "bonus to <a href=showinfo:3436>Drone</a> hitpoints and damage",
-        "de": ""
+        "de": "Bonus auf die HP von und den Schaden durch <a href=showinfo:3436>Drohnen</a>"
     },
     "1056708": {
         "en": "bonus to <a href=showinfo:28654>Warp Disruption Field Generator</a> range",
-        "de": ""
+        "de": "Bonus auf die Reichweite von <a href=showinfo:28654>Warpstörfeldgeneratoren</a>"
     },
     "1056709": {
         "en": "bonus to <a href=showinfo:3423>Energy Nosferatu</a> and <a href=showinfo:3423>Energy Neutralizer</a> optimal range",
-        "de": ""
+        "de": "Bonus auf die optimale Reichweite von <a href=showinfo:3423>Energie-Nosferatus</a> und <a href=showinfo:3423>Energieneutralisierern</a>"
     },
     "1056710": {
         "en": "bonus to <a href=showinfo:3423>Energy Nosferatu</a> and <a href=showinfo:3423>Energy Neutralizer</a> falloff range",
-        "de": ""
+        "de": "Bonus auf die Präzisionsabfall-Reichweite von <a href=showinfo:3423>Energie-Nosferatu</a> und <a href=showinfo:3423>Energieneutralisierer</a>"
     },
     "1056711": {
         "en": "bonus to <a href=showinfo:3423>Energy Nosferatu</a> and <a href=showinfo:3423>Energy Neutralizer</a> drain amount",
-        "de": ""
+        "de": "Bonus auf die Transfermenge von <a href=showinfo:3423>Nosferatu</a>- und <a href=showinfo:3423>Energieneutralisierer-Modulen</a>"
     },
     "1056712": {
         "en": "Cannot be detected by directional scanners",
-        "de": ""
+        "de": "Kann nicht von Richtungsscannern erfasst werden"
     },
     "1056713": {
         "en": "Can fit <a href=showinfo:28654>Warp Disruption Field Generator</a> and <a href=showinfo:21096>Cynosural Field Generator</a> modules",
-        "de": ""
+        "de": "Kann Module für <a href=showinfo:28654>Warpstörfeldgenerator</a> und <a href=showinfo:21096>Anziehungsfeldgenerator</a> ausrüsten"
     },
     "1056714": {
         "en": "Can fit <a href=showinfo:47254>Assault Damage Controls</a>",
@@ -1242937,23 +1242937,23 @@
     },
     "1056715": {
         "en": "increase in capacitor warfare resistance",
-        "de": ""
+        "de": "Erhöhung der Resistenz gegen Energiespeicherangriffe"
     },
     "1056716": {
         "en": "reduction in <a href=showinfo:3454>Microwarpdrive</a> signature radius penalty",
-        "de": ""
+        "de": "Reduktion der Erhöhung des Signaturradius durch <a href=showinfo:3454>Mikrowarpantrieb</a>"
     },
     "1056717": {
         "en": "Can fit <a href=showinfo:47254>Assault Damage Controls</a>",
-        "de": ""
+        "de": "Kann <a href=showinfo:47254>Angriffsschadensregulierer</a> ausrüsten"
     },
     "1056718": {
         "en": "bonus to <a href=showinfo:3434>Weapon Disruptor</a> effectiveness",
-        "de": ""
+        "de": "Bonus auf die Effektivität von <a href=showinfo:3434>Waffendisruptoren</a>"
     },
     "1056719": {
         "en": "bonus to <a href=showinfo:3303>Small Energy Turret</a> rate of fire",
-        "de": ""
+        "de": "Bonus auf die Feuerrate von <a href=showinfo:3303>kleinen Energiewaffentürmen</a>"
     },
     "1056720": {
         "en": "bonus to <a href=showinfo:3303>Small Energy Turret</a> optimal range",
@@ -1242969,35 +1242969,35 @@
     },
     "1056723": {
         "en": "reduction in ship capacitor recharge time",
-        "de": ""
+        "de": "Reduktion der Wiederaufladezeit des Energiespeichers von Schiffen"
     },
     "1056724": {
         "en": "bonus to <a href=showinfo:3303>Small Energy Turret</a> optimal range",
-        "de": ""
+        "de": "Bonus auf die optimale Reichweite von <a href=showinfo:3303>kleinen Energiegeschütztürmen</a>"
     },
     "1056725": {
         "en": "bonus to <a href=showinfo:3303>Small Energy Turret</a> damage",
-        "de": ""
+        "de": "Bonus auf den Schaden von <a href=showinfo:3303>kleinen Energiegeschütztürmen</a>"
     },
     "1056726": {
         "en": "bonus to all armor resistances",
-        "de": ""
+        "de": "Bonus auf alle Panzerungsresistenzen"
     },
     "1056727": {
         "en": "bonus to all armor resistances",
-        "de": ""
+        "de": "Bonus auf alle Panzerungsresistenzen"
     },
     "1056728": {
         "en": "bonus to <a href=showinfo:3436>Drone</a> microwarp velocity",
-        "de": ""
+        "de": "Bonus auf die Mikrowarp-Geschwindigkeit von <a href=showinfo:3436>Drohnen</a>"
     },
     "1056729": {
         "en": "reduction to signature radius penalty from <a href=showinfo:28654>Warp Disruption Field Generator</a>",
-        "de": ""
+        "de": "Reduktion des Signaturradius-Abzugs von <a href=showinfo:28654>Warpstörfeldgenerator</a>"
     },
     "1056730": {
         "en": "bonus to <a href=showinfo:3436>Drone</a> operation range",
-        "de": ""
+        "de": "Bonus auf die Einsatzreichweite von <a href=showinfo:3436>Drohnen</a>"
     },
     "1056733": {
         "en": "Rigging Implants",

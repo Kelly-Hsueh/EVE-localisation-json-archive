@@ -1241273,7 +1241273,7 @@
     },
     "1056127": {
         "en": "His Justice is Swift and Decisive. His Tolerance is Limited.",
-        "ja": ""
+        "ja": "「神の裁きは迅速かつ断固たるもの。神の寛容には限りがある」"
     },
     "1056128": {
         "en": "Herald",
@@ -1241281,7 +1241281,7 @@
     },
     "1056129": {
         "en": "The Scriptures, Book I, The Code of Demeanor",
-        "ja": ""
+        "ja": "聖典、第1の書、振る舞いの規範"
     },
     "1056130": {
         "en": "Empress Catiz Tash-Murkon watched closely as the Caldari awarded vessels, surrounded by controversy and accusations of pirate connections for Alliance Tournament XXI. Wanting to send a clear message of Amarrian faith, solidarity, and strength, she therefore commissioned two powerful and significant designs from Khanid Innovations, in a symbolic gesture toward the kingdom she helped bring closer to the Empire through her trade agreements.\r\n\r\nIn an official statement introducing the Herald, the Empress states: \"The best pilots in New Eden should represent pure ideals, bravery, and justice. They shall be rewarded for their valor with this glorious vessel to herald the coming of a new age of piety, faith, and destined Amarr rule. It represents a ceremonial weapon, ready to defend friend and cleanse foe.\r\n\r\nThe faithful shall inherit the world, the scriptures say, and the faithless shall perish, for while the Empire is known to be merciful, God’s justice is swift and His tolerance is limited.\"",
@@ -1242601,7 +1242601,7 @@
     },
     "1056600": {
         "en": "Empress Catiz Tash-Murkon watched closely as the Caldari awarded vessels surrounded by controversy and accusations of pirate-connections for Alliance Tournament XXI. Wanting to send a clear message of Amarrian faith, solidarity, and strength, she therefore commissioned two powerful and significant designs from Khanid Innovations, in a symbolic gesture toward the kingdom she helped bring closer to the Empire through her trade agreements.\r\n\r\nIn an official statement introducing the Penintence, the Empress states: “The enemies of Amarr need to be reminded that the empire was destined by God to rule over the universe in His name. The Penitence is a symbolic spearhead ready to pierce the heart of blasphemers and harbingers of sin. By placing the most formidable pilots in New Eden in these exclusive hulls, we send a clear message.\r\n\r\nOnly the penitent will be spared, should they encounter the holy wrath of the Amarr empire.”",
-        "ja": ""
+        "ja": "女帝カティズ・タシュムーコンは、アライアンス・トーナメントXXIでカルダリが授与した艦船が、論争や海賊との関係疑惑に包まれているのを注意深く見守っていた。そこで女帝は、アマーの信仰、団結、そして力を明確に示すため、自らの通商協定を通じて帝国に引き寄せてきた王国への象徴的な意思表示として、クーニッドイノベーションに、力強く意義深い2種類のデザインを依頼した。\r\n\r\nペニテンスを発表する公式声明で、女帝はこう述べている。「アマーの敵には、神の御名において宇宙を統べることこそ、帝国に与えられた使命であると思い知らせなければならない。ペニテンスは、冒涜者や罪をもたらす者の心臓を貫くべく用意された、象徴的な先鋒である。ニューエデン屈指の精鋭パイロットたちにこの特別な船体を与えることで、我々は明確なメッセージを発信する。\r\n\r\nアマー帝国の聖なる怒りに触れたとき、赦されるのは悔い改めた者のみである」"
     },
     "1056622": {
         "en": "Raspite Offerings",
@@ -1242901,35 +1242901,35 @@
     },
     "1056706": {
         "en": "bonus to <a href=showinfo:3434>Weapon Disruptor</a> effectiveness",
-        "ja": ""
+        "ja": "<a href=showinfo:3434>兵器妨害</a>の効果にボーナス"
     },
     "1056707": {
         "en": "bonus to <a href=showinfo:3436>Drone</a> hitpoints and damage",
-        "ja": ""
+        "ja": "<a href=showinfo:3436>ドローン</a>のHPとダメージにボーナス"
     },
     "1056708": {
         "en": "bonus to <a href=showinfo:28654>Warp Disruption Field Generator</a> range",
-        "ja": ""
+        "ja": "<a href=showinfo:28654>ワープ妨害フィールドジェネレーター</a>の範囲にボーナス"
     },
     "1056709": {
         "en": "bonus to <a href=showinfo:3423>Energy Nosferatu</a> and <a href=showinfo:3423>Energy Neutralizer</a> optimal range",
-        "ja": ""
+        "ja": "<a href=showinfo:3423>エネルギーノスフェラトゥ</a>と<a href=showinfo:3423>エネルギーニュートラライザー</a>の最適射程距離にボーナス"
     },
     "1056710": {
         "en": "bonus to <a href=showinfo:3423>Energy Nosferatu</a> and <a href=showinfo:3423>Energy Neutralizer</a> falloff range",
-        "ja": ""
+        "ja": "<a href=showinfo:3423>エネルギーノスフェラトゥ</a>と<a href=showinfo:3423>エネルギーニュートラライザー</a>の精度低下範囲にボーナス"
     },
     "1056711": {
         "en": "bonus to <a href=showinfo:3423>Energy Nosferatu</a> and <a href=showinfo:3423>Energy Neutralizer</a> drain amount",
-        "ja": ""
+        "ja": "<a href=showinfo:3423>エネルギーノスフェラトゥ</a>と<a href=showinfo:3423>エネルギーニュートラライザー</a>の吸収量にボーナス"
     },
     "1056712": {
         "en": "Cannot be detected by directional scanners",
-        "ja": ""
+        "ja": "指向性スキャナーでは検出できない"
     },
     "1056713": {
         "en": "Can fit <a href=showinfo:28654>Warp Disruption Field Generator</a> and <a href=showinfo:21096>Cynosural Field Generator</a> modules",
-        "ja": ""
+        "ja": "<a href=showinfo:28654>ワープ妨害フィールドジェネレーター</a>と<a href=showinfo:21096>サイノシュラルフィールドジェネレーター</a>モジュールを装備可能"
     },
     "1056714": {
         "en": "Can fit <a href=showinfo:47254>Assault Damage Controls</a>",
@@ -1242937,23 +1242937,23 @@
     },
     "1056715": {
         "en": "increase in capacitor warfare resistance",
-        "ja": ""
+        "ja": "キャパシタ戦に対するレジスタンスが増加"
     },
     "1056716": {
         "en": "reduction in <a href=showinfo:3454>Microwarpdrive</a> signature radius penalty",
-        "ja": ""
+        "ja": "<a href=showinfo:3454>マイクロワープドライブ</a>のシグネチャ半径ペナルティが減少"
     },
     "1056717": {
         "en": "Can fit <a href=showinfo:47254>Assault Damage Controls</a>",
-        "ja": ""
+        "ja": "<a href=showinfo:47254>アサルトダメージ制御</a>を装備可能"
     },
     "1056718": {
         "en": "bonus to <a href=showinfo:3434>Weapon Disruptor</a> effectiveness",
-        "ja": ""
+        "ja": "<a href=showinfo:3434>兵器妨害</a>の効果にボーナス"
     },
     "1056719": {
         "en": "bonus to <a href=showinfo:3303>Small Energy Turret</a> rate of fire",
-        "ja": ""
+        "ja": "<a href=showinfo:3303>小型エネルギータレット</a>の発射速度にボーナス"
     },
     "1056720": {
         "en": "bonus to <a href=showinfo:3303>Small Energy Turret</a> optimal range",
@@ -1242969,35 +1242969,35 @@
     },
     "1056723": {
         "en": "reduction in ship capacitor recharge time",
-        "ja": ""
+        "ja": "艦船のキャパシタリチャージ時間が短縮。"
     },
     "1056724": {
         "en": "bonus to <a href=showinfo:3303>Small Energy Turret</a> optimal range",
-        "ja": ""
+        "ja": "<a href=showinfo:3303>小型エネルギータレット</a>の最適射程距離にボーナス"
     },
     "1056725": {
         "en": "bonus to <a href=showinfo:3303>Small Energy Turret</a> damage",
-        "ja": ""
+        "ja": "<a href=showinfo:3303>小型エネルギータレット</a>のダメージにボーナス"
     },
     "1056726": {
         "en": "bonus to all armor resistances",
-        "ja": ""
+        "ja": "全てのアーマーレジスタンスが増加"
     },
     "1056727": {
         "en": "bonus to all armor resistances",
-        "ja": ""
+        "ja": "全てのアーマーレジスタンスが増加"
     },
     "1056728": {
         "en": "bonus to <a href=showinfo:3436>Drone</a> microwarp velocity",
-        "ja": ""
+        "ja": "<a href=showinfo:3436>ドローン</a>のマイクロワープ速度にボーナス"
     },
     "1056729": {
         "en": "reduction to signature radius penalty from <a href=showinfo:28654>Warp Disruption Field Generator</a>",
-        "ja": ""
+        "ja": "<a href=showinfo:28654>ワープ妨害フィールドジェネレーター</a>によるシグネチャ半径ペナルティが減少"
     },
     "1056730": {
         "en": "bonus to <a href=showinfo:3436>Drone</a> operation range",
-        "ja": ""
+        "ja": "<a href=showinfo:3436>ドローン</a>の操作範囲にボーナス"
     },
     "1056733": {
         "en": "Rigging Implants",

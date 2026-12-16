@@ -1241273,7 +1241273,7 @@
     },
     "1056127": {
         "en": "His Justice is Swift and Decisive. His Tolerance is Limited.",
-        "ru": ""
+        "ru": "Он карает быстро и решительно. Его терпение не безгранично."
     },
     "1056128": {
         "en": "Herald",
@@ -1241281,7 +1241281,7 @@
     },
     "1056129": {
         "en": "The Scriptures, Book I, The Code of Demeanor",
-        "ru": ""
+        "ru": "Священное Писание, Книга I, Правила поведения."
     },
     "1056130": {
         "en": "Empress Catiz Tash-Murkon watched closely as the Caldari awarded vessels, surrounded by controversy and accusations of pirate connections for Alliance Tournament XXI. Wanting to send a clear message of Amarrian faith, solidarity, and strength, she therefore commissioned two powerful and significant designs from Khanid Innovations, in a symbolic gesture toward the kingdom she helped bring closer to the Empire through her trade agreements.\r\n\r\nIn an official statement introducing the Herald, the Empress states: \"The best pilots in New Eden should represent pure ideals, bravery, and justice. They shall be rewarded for their valor with this glorious vessel to herald the coming of a new age of piety, faith, and destined Amarr rule. It represents a ceremonial weapon, ready to defend friend and cleanse foe.\r\n\r\nThe faithful shall inherit the world, the scriptures say, and the faithless shall perish, for while the Empire is known to be merciful, God’s justice is swift and His tolerance is limited.\"",
@@ -1242601,7 +1242601,7 @@
     },
     "1056600": {
         "en": "Empress Catiz Tash-Murkon watched closely as the Caldari awarded vessels surrounded by controversy and accusations of pirate-connections for Alliance Tournament XXI. Wanting to send a clear message of Amarrian faith, solidarity, and strength, she therefore commissioned two powerful and significant designs from Khanid Innovations, in a symbolic gesture toward the kingdom she helped bring closer to the Empire through her trade agreements.\r\n\r\nIn an official statement introducing the Penintence, the Empress states: “The enemies of Amarr need to be reminded that the empire was destined by God to rule over the universe in His name. The Penitence is a symbolic spearhead ready to pierce the heart of blasphemers and harbingers of sin. By placing the most formidable pilots in New Eden in these exclusive hulls, we send a clear message.\r\n\r\nOnly the penitent will be spared, should they encounter the holy wrath of the Amarr empire.”",
-        "ru": ""
+        "ru": "Императрица Катис Таш-Муркон внимательно следила за скандалом вокруг калдарских призовых судов 21-го Турнира альянсов, когда на Государство Калдари посыпались обвинения в связи с пиратами. Желая продемонстрировать силу, веру и единство амаррского народа, а также морально поддержать державу, имеющую крепкие торговые связи с Империей, она заказала у «Ханидской инновационной компании» два мощных символических корабля.\r\n\r\nВ официальном пресс-релизе, посвящённом выпуску модели Penitence, императрица заявляет: «Враги Империи не должны забывать, что амаррцы — правители вселенной, избранные самим Господом. Эксклюзивные корабли Penitence подобны копьям, готовым пронзить сердце всякого грешника и богохульника. Управлять ими будут самые грозные пилоты Нового Эдема, и этим мы стремимся донести следующее.\r\n\r\nПраведный гнев Амаррской Империи переживут лишь те, кто искренне покается»."
     },
     "1056622": {
         "en": "Raspite Offerings",
@@ -1242901,35 +1242901,35 @@
     },
     "1056706": {
         "en": "bonus to <a href=showinfo:3434>Weapon Disruptor</a> effectiveness",
-        "ru": ""
+        "ru": "бонус к эффективности <a href=showinfo:3434>подавителей орудий</a>"
     },
     "1056707": {
         "en": "bonus to <a href=showinfo:3436>Drone</a> hitpoints and damage",
-        "ru": ""
+        "ru": "бонус к урону и запасу прочности <a href=showinfo:3436>дронов</a>"
     },
     "1056708": {
         "en": "bonus to <a href=showinfo:28654>Warp Disruption Field Generator</a> range",
-        "ru": ""
+        "ru": "бонус к дальности действия <a href=showinfo:28654>бортового варп-заградителя</a>"
     },
     "1056709": {
         "en": "bonus to <a href=showinfo:3423>Energy Nosferatu</a> and <a href=showinfo:3423>Energy Neutralizer</a> optimal range",
-        "ru": ""
+        "ru": "бонус к оптимальной дальности <a href=showinfo:3423>энергопоглощения</a> и <a href=showinfo:3423>дистанционных нейтрализаторов заряда</a>"
     },
     "1056710": {
         "en": "bonus to <a href=showinfo:3423>Energy Nosferatu</a> and <a href=showinfo:3423>Energy Neutralizer</a> falloff range",
-        "ru": ""
+        "ru": "бонус к остаточной дальности <a href=showinfo:3423>модулей паразитной подзарядки</a> и <a href=showinfo:3423>энергонейтрализаторов</a>"
     },
     "1056711": {
         "en": "bonus to <a href=showinfo:3423>Energy Nosferatu</a> and <a href=showinfo:3423>Energy Neutralizer</a> drain amount",
-        "ru": ""
+        "ru": "бонус к эффективности <a href=showinfo:3423>энергопоглощения</a> и <a href=showinfo:3423>дистанционных нейтрализаторов заряда</a>"
     },
     "1056712": {
         "en": "Cannot be detected by directional scanners",
-        "ru": ""
+        "ru": "Нельзя обнаружить с помощью пеленгаторов"
     },
     "1056713": {
         "en": "Can fit <a href=showinfo:28654>Warp Disruption Field Generator</a> and <a href=showinfo:21096>Cynosural Field Generator</a> modules",
-        "ru": ""
+        "ru": "Возможно оснащение <a href=showinfo:28654>бортовым варп-заградителем</a> и <a href=showinfo:21096>приводным маяком</a>"
     },
     "1056714": {
         "en": "Can fit <a href=showinfo:47254>Assault Damage Controls</a>",
@@ -1242937,23 +1242937,23 @@
     },
     "1056715": {
         "en": "increase in capacitor warfare resistance",
-        "ru": ""
+        "ru": "улучшение сопротивляемости воздействию на накопитель"
     },
     "1056716": {
         "en": "reduction in <a href=showinfo:3454>Microwarpdrive</a> signature radius penalty",
-        "ru": ""
+        "ru": "уменьшение влияния <a href=showinfo:3454>микроварп-ускорителей</a> на размер сигнатуры корабля"
     },
     "1056717": {
         "en": "Can fit <a href=showinfo:47254>Assault Damage Controls</a>",
-        "ru": ""
+        "ru": "Позволяет установить <a href=showinfo:47254>ударные модули боевой живучести</a>"
     },
     "1056718": {
         "en": "bonus to <a href=showinfo:3434>Weapon Disruptor</a> effectiveness",
-        "ru": ""
+        "ru": "бонус к эффективности <a href=showinfo:3434>подавителей орудий</a>"
     },
     "1056719": {
         "en": "bonus to <a href=showinfo:3303>Small Energy Turret</a> rate of fire",
-        "ru": ""
+        "ru": "бонус к скорострельности <a href=showinfo:3303>малых энергетических орудий</a>"
     },
     "1056720": {
         "en": "bonus to <a href=showinfo:3303>Small Energy Turret</a> optimal range",
@@ -1242969,35 +1242969,35 @@
     },
     "1056723": {
         "en": "reduction in ship capacitor recharge time",
-        "ru": ""
+        "ru": "ускорение перезарядки накопителя корабля"
     },
     "1056724": {
         "en": "bonus to <a href=showinfo:3303>Small Energy Turret</a> optimal range",
-        "ru": ""
+        "ru": "бонус к оптимальной дальности <a href=showinfo:3303>малых лазерных орудий</a>"
     },
     "1056725": {
         "en": "bonus to <a href=showinfo:3303>Small Energy Turret</a> damage",
-        "ru": ""
+        "ru": "бонус к урону <a href=showinfo:3303>малых лазерных орудий</a>"
     },
     "1056726": {
         "en": "bonus to all armor resistances",
-        "ru": ""
+        "ru": "бонус к общей сопротивляемости брони"
     },
     "1056727": {
         "en": "bonus to all armor resistances",
-        "ru": ""
+        "ru": "бонус к общей сопротивляемости брони"
     },
     "1056728": {
         "en": "bonus to <a href=showinfo:3436>Drone</a> microwarp velocity",
-        "ru": ""
+        "ru": "бонус к скорости микроварп-ускорителей <a href=showinfo:3436>дронов</a>"
     },
     "1056729": {
         "en": "reduction to signature radius penalty from <a href=showinfo:28654>Warp Disruption Field Generator</a>",
-        "ru": ""
+        "ru": "уменьшение влияния <a href=showinfo:28654>бортового варп-заградителя</a> на радиус сигнатуры корабля"
     },
     "1056730": {
         "en": "bonus to <a href=showinfo:3436>Drone</a> operation range",
-        "ru": ""
+        "ru": "бонус к дальности действия <a href=showinfo:3436>дронов</a>"
     },
     "1056733": {
         "en": "Rigging Implants",
