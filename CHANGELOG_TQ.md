@@ -4,6 +4,7 @@ Full per-build details live under `changelog/tq/`. This file is a lightweight in
 
 | Date | Build | Added | Modified | Removed |
 |------|-------|-------|----------|---------|
+| 2026-12-17 | [3857798](changelog/tq/2026-Q4/3857798.md) | 18 | 147 | 0 |
 | 2026-12-16 | [3856952](changelog/tq/2026-Q4/3856952.md) | 2 | 5 | 0 |
 | 2026-12-16 | [3844434](changelog/tq/2026-Q4/3844434.md) | 0 | 633 | 0 |
 | 2026-12-12 | [3820848](changelog/tq/2026-Q4/3820848.md) | 0 | 200 | 0 |

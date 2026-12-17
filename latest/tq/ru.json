@@ -1145685,7 +1145685,7 @@
     },
     "726493": {
         "en": "Ryhad's Modified Medium Energy Neutralizer",
-        "ru": ""
+        "ru": "Ryhad's Modified Medium Energy Neutralizer"
     },
     "726494": {
         "en": "Neutralizes a portion of the energy in the target ship's capacitor.",
@@ -1145693,7 +1145693,7 @@
     },
     "726495": {
         "en": "Ryhad's Modified Medium Energy Nosferatu",
-        "ru": ""
+        "ru": "Ryhad's Modified Medium Energy Nosferatu"
     },
     "726496": {
         "en": "Drains energy from the target ship and adds it to your own. This is a more powerful version designed for cruiser class ships.\r\n\r\nNote: A Nosferatu module will not drain your target's capacitor below your own capacitor level.",
@@ -1219409,7 +1219409,7 @@
     },
     "1042314": {
         "en": "Omen Lavacore Imperial SKIN",
-        "ru": ""
+        "ru": "Omen Lavacore Imperial SKIN"
     },
     "1042315": {
         "en": "The Amarr Empire has been exploiting lava planets for the rich resources to be had from the constant churn of magma for ages past. The vast territories controlled by the Amarr contain hundreds of such planets and the expertise of their planetary extraction engineers in the field of lava planet mining is well known across New Eden.\r\n\r\nEmpress Catiz I's own family, House Tash-Murkon, has considerable interests in the mining industries and is noted for its extensive harvesting of resources from the many lava planets it directly controls through its regional fief. The \"Lavacore Imperial\" nanocoating is testament to the flaming riches of the Amarr Empire's lava planets and the vast wealth that the Empress herself has derived from such worlds.",
@@ -1222357,19 +1222357,19 @@
     },
     "1043523": {
         "en": "Mandate of Faith",
-        "ru": ""
+        "ru": "Mandate of Faith"
     },
     "1043524": {
         "en": "State Regulator",
-        "ru": ""
+        "ru": "State Regulator"
     },
     "1043525": {
         "en": "Presidential Agent",
-        "ru": ""
+        "ru": "Presidential Agent"
     },
     "1043526": {
         "en": "Stark Strategist",
-        "ru": ""
+        "ru": "Stark Strategist"
     },
     "1043527": {
         "en": "Gallente Occupied Stargate",
@@ -1222409,7 +1222409,7 @@
     },
     "1043537": {
         "en": "Vengeance Mandate of Faith SKIN",
-        "ru": ""
+        "ru": "Vengeance Mandate of Faith SKIN"
     },
     "1043539": {
         "en": "The State Regulators are made up of the best pilots from all eight megacorporations' security forces. Assembled during the Warpath conflict by the CEP, their task is to defend megacorp assets from Gallente assault and safeguard the infrastructure that holds the State together. These Regulators are the ultimate combination of State loyalty and corporate honor.",
@@ -1222421,7 +1222421,7 @@
     },
     "1043541": {
         "en": "Stork State Regulator SKIN",
-        "ru": ""
+        "ru": "Stork State Regulator SKIN"
     },
     "1043542": {
         "en": "The State Regulators are made up of the best pilots from all eight megacorporations' security forces. Assembled during the Warpath conflict by the CEP, their task is to defend megacorp assets from Gallente assault and safeguard the infrastructure that holds the State together. These Regulators are the ultimate combination of State loyalty and corporate honor.",
@@ -1222433,7 +1222433,7 @@
     },
     "1043544": {
         "en": "Harpy State Regulator SKIN",
-        "ru": ""
+        "ru": "Harpy State Regulator SKIN"
     },
     "1043545": {
         "en": "Formed by Presidential decree during the first days of the Warpath Conflict, the Special Presidential Agents are a unique military unit of independently operating special agents given total autonomy over their actions. They answer directly to the president, and their primary mission directive is to disrupt the Caldari operations by any means necessary.",
@@ -1222457,7 +1222457,7 @@
     },
     "1043550": {
         "en": "Maelstrom Stark Strategist SKIN",
-        "ru": ""
+        "ru": "Maelstrom Stark Strategist SKIN"
     },
     "1043551": {
         "en": "Campaigns",
@@ -1222721,7 +1222721,7 @@
     },
     "1043692": {
         "en": "Ishkur Presidential Agent SKIN",
-        "ru": ""
+        "ru": "Ishkur Presidential Agent SKIN"
     },
     "1043693": {
         "en": "Formed by Presidential decree during the first days of the Warpath Conflict, the Special Presidential Agents are a unique military unit of independently operating special agents given total autonomy over their actions. They answer directly to the president, and their primary mission directive is to disrupt the Caldari operations by any means necessary.",
@@ -1222733,7 +1222733,7 @@
     },
     "1043695": {
         "en": "Hyperion Presidential Agent SKIN",
-        "ru": ""
+        "ru": "Hyperion Presidential Agent SKIN"
     },
     "1043696": {
         "en": "Remove as default SKIN",
@@ -1222749,7 +1222749,7 @@
     },
     "1043699": {
         "en": "Pontifex Mandate of Faith SKIN",
-        "ru": ""
+        "ru": "Pontifex Mandate of Faith SKIN"
     },
     "1043700": {
         "en": "The smallest of the tribes by far, the Starkmanir are masters of ancient warfare strategies and battle wisdom all but lost by the other tribes. These strategies provide the basis for a Starkmanir Strategic wing, a small force of extremely effective Starkmanir pilots that came together in response to the Warpath Conflict. Famed for their ability to establish tactical superiority even against much larger enemy fleets, the Warpath Stark are often underestimated but never outclassed.",
@@ -1222761,7 +1222761,7 @@
     },
     "1043702": {
         "en": "Wolf Stark Strategist SKIN",
-        "ru": ""
+        "ru": "Wolf Stark Strategist SKIN"
     },
     "1043703": {
         "en": "The smallest of the tribes by far, the Starkmanir are masters of ancient warfare strategies and battle wisdom all but lost by the other tribes. These strategies provide the basis for a Starkmanir Strategic wing, a small force of extremely effective Starkmanir pilots that came together in response to the Warpath Conflict. Famed for their ability to establish tactical superiority even against much larger enemy fleets, the Warpath Stark are often underestimated but never outclassed.",
@@ -1222773,7 +1222773,7 @@
     },
     "1043705": {
         "en": "Vagabond Stark Strategist SKIN",
-        "ru": ""
+        "ru": "Vagabond Stark Strategist SKIN"
     },
     "1043710": {
         "en": "for {[numeric]numContributions, useGrouping, decimalPlaces=0} {[numeric]numContributions-> \"contribution\", \"contributions\"}",
@@ -1223521,7 +1223521,7 @@
     },
     "1043958": {
         "en": "Cradle of Faith - Unlimited",
-        "ru": ""
+        "ru": "Cradle of Faith (многораз.)"
     },
     "1043959": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide Alignment Sequencer to bind the unique SKIN licenses you are producing.",
@@ -1223529,7 +1223529,7 @@
     },
     "1043960": {
         "en": "Cradle of Faith - Limited",
-        "ru": ""
+        "ru": "Cradle of Faith (однораз.)"
     },
     "1043961": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
@@ -1223557,7 +1223557,7 @@
     },
     "1043982": {
         "en": "Cradle of Freedom - Limited",
-        "ru": ""
+        "ru": "Cradle of Freedom (однораз.)"
     },
     "1043983": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
@@ -1223569,7 +1223569,7 @@
     },
     "1043985": {
         "en": "Cradle of Honor - Unlimited",
-        "ru": ""
+        "ru": "Cradle of Honor (многораз.)"
     },
     "1043986": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide Alignment Sequencer to bind the unique SKIN licenses you are producing.",
@@ -1223577,7 +1223577,7 @@
     },
     "1043989": {
         "en": "Cradle of Honor - Limited",
-        "ru": ""
+        "ru": "Cradle of Honor (однораз.)"
     },
     "1043990": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
@@ -1223589,7 +1223589,7 @@
     },
     "1043992": {
         "en": "Cradle of Liberation - Unlimited",
-        "ru": ""
+        "ru": "Cradle of Liberation (многораз.)"
     },
     "1043993": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide Alignment Sequencer to bind the unique SKIN licenses you are producing.",
@@ -1223597,7 +1223597,7 @@
     },
     "1043994": {
         "en": "Cradle of Liberation - Limited",
-        "ru": ""
+        "ru": "Cradle of Liberation (однораз.)"
     },
     "1043995": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
@@ -1223873,7 +1223873,7 @@
     },
     "1044089": {
         "en": "Abaddon Mandate of Faith SKIN",
-        "ru": ""
+        "ru": "Abaddon Mandate of Faith SKIN"
     },
     "1044090": {
         "en": "As the Warpth Conflict consumes the Amarr Empire, Empress Catiz I has put out a call to all defenders of the faith. The Amattar Mandate answered that call, sending their most expert pilots to fight against the invaders. They adorned their vessels with scripture and pledged their lives to their holy mission. The peerless skill and unwavering dedication of these pilots earned the Mandate praise from across the Empire.",
@@ -1223885,7 +1223885,7 @@
     },
     "1044092": {
         "en": "Zealot Mandate of Faith SKIN",
-        "ru": ""
+        "ru": "Zealot Mandate of Faith SKIN"
     },
     "1044093": {
         "en": "As the Warpth Conflict consumes the Amarr Empire, Empress Catiz I has put out a call to all defenders of the faith. The Amattar Mandate answered that call, sending their most expert pilots to fight against the invaders. They adorned their vessels with scripture and pledged their lives to their holy mission. The peerless skill and unwavering dedication of these pilots earned the Mandate praise from across the Empire.",
@@ -1223897,7 +1223897,7 @@
     },
     "1044095": {
         "en": "Confessor Mandate of Faith SKIN",
-        "ru": ""
+        "ru": "Confessor Mandate of Faith SKIN"
     },
     "1044096": {
         "en": "The State Regulators are made up of the best pilots from all eight megacorporations' security forces. Assembled during the Warpath conflict by the CEP, their task is to defend megacorp assets from Gallente assault and safeguard the infrastructure that holds the State together. These Regulators are the ultimate combination of State loyalty and corporate honor.",
@@ -1223909,7 +1223909,7 @@
     },
     "1044098": {
         "en": "Cerberus State Regulator SKIN",
-        "ru": ""
+        "ru": "Cerberus State Regulator SKIN"
     },
     "1044099": {
         "en": "The State Regulators are made up of the best pilots from all eight megacorporations' security forces. Assembled during the Warpath conflict by the CEP, their task is to defend megacorp assets from Gallente assault and safeguard the infrastructure that holds the State together. These Regulators are the ultimate combination of State loyalty and corporate honor.",
@@ -1223921,7 +1223921,7 @@
     },
     "1044101": {
         "en": "Rokh State Regulator SKIN",
-        "ru": ""
+        "ru": "Rokh State Regulator SKIN"
     },
     "1044102": {
         "en": "The smallest of the tribes by far, the Starkmanir are masters of ancient warfare strategies and battle wisdom all but lost by the other tribes. These strategies provide the basis for a Starkmanir Strategic wing, a small force of extremely effective Starkmanir pilots that came together in response to the Warpath Conflict. Famed for their ability to establish tactical superiority even against much larger enemy fleets, the Warpath Stark are often underestimated but never outclassed.",
@@ -1223933,7 +1223933,7 @@
     },
     "1044104": {
         "en": "Bifrost Stark Strategist SKIN",
-        "ru": ""
+        "ru": "Bifrost Stark Strategist SKIN"
     },
     "1044105": {
         "en": "The smallest of the tribes by far, the Starkmanir are masters of ancient warfare strategies and battle wisdom all but lost by the other tribes. These strategies provide the basis for a Starkmanir Strategic wing, a small force of extremely effective Starkmanir pilots that came together in response to the Warpath Conflict. Famed for their ability to establish tactical superiority even against much larger enemy fleets, the Warpath Stark are often underestimated but never outclassed.",
@@ -1223945,7 +1223945,7 @@
     },
     "1044107": {
         "en": "Svipul Stark Strategist SKIN",
-        "ru": ""
+        "ru": "Svipul Stark Strategist SKIN"
     },
     "1044108": {
         "en": "The State Regulators are made up of the best pilots from all eight megacorporations' security forces. Assembled during the Warpath conflict by the CEP, their task is to defend megacorp assets from Gallente assault and safeguard the infrastructure that holds the State together. These Regulators are the ultimate combination of State loyalty and corporate honor.",
@@ -1223957,7 +1223957,7 @@
     },
     "1044110": {
         "en": "Jackdaw State Regulator SKIN",
-        "ru": ""
+        "ru": "Jackdaw State Regulator SKIN"
     },
     "1044111": {
         "en": "Formed by Presidential decree during the first days of the Warpath Conflict, the Special Presidential Agents are a unique military unit of independently operating special agents given total autonomy over their actions. They answer directly to the president, and their primary mission directive is to disrupt the Caldari operations by any means necessary.",
@@ -1223969,7 +1223969,7 @@
     },
     "1044113": {
         "en": "Magus Presidential Agent SKIN",
-        "ru": ""
+        "ru": "Magus Presidential Agent SKIN"
     },
     "1044116": {
         "en": "Achievement Points",
@@ -1226961,7 +1226961,7 @@
     },
     "1047383": {
         "en": "Shapash Alliance Emblem",
-        "ru": ""
+        "ru": "Shapash Alliance Emblem"
     },
     "1047384": {
         "en": "Emblems by Paragon bring new light to your ship personalization.\r\n\r\nBy accessing your registered identity data, these nanoholographic projections emblazon your favorite vessels with symbols that matter to you. And now, by utilizing the latest in cloud-based AI synchronization, emblems remain stable even during warp.\r\n\r\nVisit your nearest IRIS and take part in Paragon's latest initiatives to unlock new emblems today.\r\n\r\nParagon; be more.\r\n\r\nWARNING: Emblems are auto-injected on purchases and cannot be transferred or traded between capsuleers. The Paragon corporation accepts no liability for failed transfer attempts.",
@@ -1226969,7 +1226969,7 @@
     },
     "1047385": {
         "en": "Shapash Corporation Emblem",
-        "ru": ""
+        "ru": "Shapash Corporation Emblem"
     },
     "1047386": {
         "en": "Emblems by Paragon bring new light to your ship personalization.\r\n\r\nBy accessing your registered identity data, these nanoholographic projections emblazon your favorite vessels with symbols that matter to you. And now, by utilizing the latest in cloud-based AI synchronization, emblems remain stable even during warp.\r\n\r\nVisit your nearest IRIS and take part in Paragon's latest initiatives to unlock new emblems today.\r\n\r\nParagon; be more.\r\n\r\nWARNING: Emblems are auto-injected on purchases and cannot be transferred or traded between capsuleers. The Paragon corporation accepts no liability for failed transfer attempts.",
@@ -1226977,7 +1226977,7 @@
     },
     "1047389": {
         "en": "Cybele Alliance Emblem",
-        "ru": ""
+        "ru": "Cybele Alliance Emblem"
     },
     "1047390": {
         "en": "Emblems by Paragon bring new light to your ship personalization.\r\n\r\nBy accessing your registered identity data, these nanoholographic projections emblazon your favorite vessels with symbols that matter to you. And now, by utilizing the latest in cloud-based AI synchronization, emblems remain stable even during warp.\r\n\r\nVisit your nearest IRIS and take part in Paragon's latest initiatives to unlock new emblems today.\r\n\r\nParagon; be more.\r\n\r\nWARNING: Emblems are auto-injected on purchases and cannot be transferred or traded between capsuleers. The Paragon corporation accepts no liability for failed transfer attempts.",
@@ -1227233,7 +1227233,7 @@
     },
     "1047496": {
         "en": "Cybele Corporation Emblem",
-        "ru": ""
+        "ru": "Cybele Corporation Emblem"
     },
     "1047497": {
         "en": "Emblems by Paragon bring new light to your ship personalization.\r\n\r\nBy accessing your registered identity data, these nanoholographic projections emblazon your favorite vessels with symbols that matter to you. And now, by utilizing the latest in cloud-based AI synchronization, emblems remain stable even during warp.\r\n\r\nVisit your nearest IRIS and take part in Paragon's latest initiatives to unlock new emblems today.\r\n\r\nParagon; be more.\r\n\r\nWARNING: Emblems are auto-injected on purchases and cannot be transferred or traded between capsuleers. The Paragon corporation accepts no liability for failed transfer attempts.",
@@ -1228913,7 +1228913,7 @@
     },
     "1048895": {
         "en": "Fabricated 100 - Limited",
-        "ru": ""
+        "ru": "Fabricated 100 (однораз.)"
     },
     "1048896": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
@@ -1238133,7 +1238133,7 @@
     },
     "1054411": {
         "en": "Insurgent",
-        "ru": ""
+        "ru": "Insurgent"
     },
     "1054412": {
         "en": "<font size=\"14\"><b>Insurgent Expert System</b></font>\r\n\r\nThis Expert System makes available the skills a capsuleer needs to fly an effective battlecruiser in Insurgency complexes.\r\n\r\n<b>The temporary skills provided by this Expert System last for seven days.</b>\r\n\r\nAn Expert System is a remote, restricted artificial intelligence providing you with access to certain skills during the active rental period. As it is independent from your clone and your capsule, an active Expert System is not lost on pod death or clone jump.\r\n\r\n<font size=\"14\"><b>Activating an Expert System</b></font>\r\n\r\nActivation of an Expert System is automatic upon redemption of the item by the specific capsuleer intending to use the service.\r\n\r\n<i>Expert Systems are a product developed by the PKN Interstellar consortium, made available over the HyperNet FTL communications network, and marketed by PKN Interstellar member corporations. An Expert System is a restricted AI based on artificial gelbrain technology. As the Expert System uses neural pathways based on those created by skill training or skill injection, it is compatible with capsule-ship interface and control systems. Real-time command and control communication is achieved using dedicated FTL channels on PKN Interstellar's HyperNet.</i>",
@@ -1239565,7 +1239565,7 @@
     },
     "1055364": {
         "en": "Totality Day Celebration Crate",
-        "ru": ""
+        "ru": "Totality Day Celebration Crate"
     },
     "1055365": {
         "en": "This crate contains 10 PLEX, Glorified Ruby Gloss - Limited, Bujan Blue Steel - Limited, Kyber Conjunction - Limited, Background, Festival Launcher and a Scarlet Embrace Firework.",
@@ -1239577,7 +1239577,7 @@
     },
     "1055379": {
         "en": "Totality Day Celebration Crate",
-        "ru": ""
+        "ru": "Totality Day Celebration Crate "
     },
     "1055380": {
         "en": "This crate contains 10 PLEX, Glorified Ruby Gloss - Limited, Bujan Blue Steel - Limited, Kyber Conjunction - Limited, Background, Festival Launcher and a Scarlet Embrace Firework.",
@@ -1239649,7 +1239649,7 @@
     },
     "1055434": {
         "en": "Triglavian Pilot",
-        "ru": ""
+        "ru": "Triglavian Pilot"
     },
     "1055435": {
         "en": "<font size=\"14\"><b>Triglavian Pilot Expert System</b></font>\r\n\r\nThis Expert System makes available skills enabling a capsuleer to fly Triglavian Tech 1 frigate-type, destroyer-type, cruiser-type, battlecruiser-type and battleship-type ships along with Triglavian-focused supporting skills.\r\n\r\n<b>The temporary skills provided by this Expert System last for seven days.</b>\r\n\r\nAn Expert System is a remote, restricted artificial intelligence providing you with access to certain skills during the active rental period. As it is independent from your clone and your capsule, an active Expert System is not lost on pod death or clone jump.\r\n\r\n<font size=\"14\"><b>Activating an Expert System</b></font>\r\n\r\nActivation of an Expert System is automatic upon redemption of the item by the specific capsuleer intending to use the service.\r\n\r\n<i>Expert Systems are a product developed by the PKN Interstellar consortium, made available over the HyperNet FTL communications network, and marketed by PKN Interstellar member corporations. An Expert System is a restricted AI based on artificial gelbrain technology. As the Expert System uses neural pathways based on those created by skill training or skill injection, it is compatible with capsule-ship interface and control systems. Real time command and control communication is achieved using dedicated FTL channels on PKN Interstellar's HyperNet.</i>",
@@ -1242249,7 +1242249,7 @@
     },
     "1056503": {
         "en": "Bloody Sunset Background",
-        "ru": ""
+        "ru": "Bloody Sunset Background"
     },
     "1056504": {
         "en": "This can be consumed when updating your portrait if it is in an accessible inventory location.",
@@ -1242257,7 +1242257,7 @@
     },
     "1056505": {
         "en": "Pochven Stabalized Background",
-        "ru": ""
+        "ru": "Pochven Stabalized Background"
     },
     "1056506": {
         "en": "Rogue Fabricated Cache",
@@ -1244489,7 +1244489,7 @@
     },
     "1058251": {
         "en": "Herald Corporation Emblem",
-        "ru": ""
+        "ru": "Herald Corporation Emblem"
     },
     "1058252": {
         "en": "Emblems by Paragon bring new light to your ship personalization.\r\n\r\nBy accessing your registered identity data, these nanoholographic projections emblazon your favorite vessels with symbols that matter to you. And now, by utilizing the latest in cloud-based AI synchronization, emblems remain stable even during warp.\r\n\r\nVisit your nearest IRIS and take part in Paragon's latest initiatives to unlock new emblems today.\r\n\r\nParagon; be more.\r\n\r\nWARNING: Emblems are auto-injected on purchases and cannot be transferred or traded between capsuleers. The Paragon corporation accepts no liability for failed transfer attempts.",
@@ -1244497,7 +1244497,7 @@
     },
     "1058257": {
         "en": "Herald Alliance Emblem",
-        "ru": ""
+        "ru": "Herald Alliance Emblem"
     },
     "1058258": {
         "en": "Emblems by Paragon bring new light to your ship personalization.\r\n\r\nBy accessing your registered identity data, these nanoholographic projections emblazon your favorite vessels with symbols that matter to you. And now, by utilizing the latest in cloud-based AI synchronization, emblems remain stable even during warp.\r\n\r\nVisit your nearest IRIS and take part in Paragon's latest initiatives to unlock new emblems today.\r\n\r\nParagon; be more.\r\n\r\nWARNING: Emblems are auto-injected on purchases and cannot be transferred or traded between capsuleers. The Paragon corporation accepts no liability for failed transfer attempts.",
@@ -1244505,7 +1244505,7 @@
     },
     "1058259": {
         "en": "Penitence Corporation Emblem",
-        "ru": ""
+        "ru": "Penitence Corporation Emblem"
     },
     "1058260": {
         "en": "Paragon; be more.\r\n\r\nWARNING: Emblems are auto-injected on purchases and cannot be transferred or traded between capsuleers. The Paragon corporation accepts no liability for failed transfer attempts.",
@@ -1244513,7 +1244513,7 @@
     },
     "1058261": {
         "en": "Penitence Alliance Emblem",
-        "ru": ""
+        "ru": "Penitence Alliance Emblem"
     },
     "1058262": {
         "en": "Paragon; be more.\r\n\r\nWARNING: Emblems are auto-injected on purchases and cannot be transferred or traded between capsuleers. The Paragon corporation accepts no liability for failed transfer attempts.",
@@ -1244549,11 +1244549,11 @@
     },
     "1058407": {
         "en": "Blood Raider Blueprint Crate",
-        "ru": ""
+        "ru": "Blood Raider Blueprint Crate"
     },
     "1058408": {
         "en": "Blood Raider Blueprint Crate",
-        "ru": ""
+        "ru": "Blood Raider Blueprint Crate"
     },
     "1058409": {
         "en": "Includes a randomly selected Blood Raider ship blueprint copy with a single run.",
@@ -1244577,7 +1244577,7 @@
     },
     "1058431": {
         "en": "Crimson Totality Background",
-        "ru": ""
+        "ru": "Crimson Totality Background"
     },
     "1058458": {
         "en": "Add items listed in clipboard to filter",
@@ -1245617,7 +1245617,7 @@
     },
     "1059563": {
         "en": "Akoman Sanguinary Savant SKIN",
-        "ru": ""
+        "ru": "Akoman Sanguinary Savant SKIN"
     },
     "1059579": {
         "en": "This can be consumed when updating your portrait if it is in an accessible inventory location.",
@@ -1245625,7 +1245625,7 @@
     },
     "1059580": {
         "en": "CSM 21 Voter Background",
-        "ru": ""
+        "ru": "CSM 21 Voter Background"
     },
     "1059585": {
         "en": "Factional Warfare",
@@ -1246889,7 +1246889,7 @@
     },
     "1060471": {
         "en": "Amarr Victory SKIN",
-        "ru": ""
+        "ru": "Amarr Victory SKIN"
     },
     "1060472": {
         "en": "Super Kerr-Induced Nanocoatings (SKINs) are a technology that enables capsuleers to change the look of their ships at will. Individual ship SKINs are activated by integrating the special encoding into the pilot's neural interfaces, and are subsequently available to use on any suitable ship flown by the capsuleer. This rare SKIN was designed and manufactured by the Independent Gaming Commission exclusively as a prize for alliances that achieved victory over their opponents in Alliance Tournament XXII in YC128. This SKIN's design is in honor of the sponsorship of AT XXII by the Amarr Empire and uses prototype adapters to enable its application to a number of related ship hulls using the same instruction set.",
@@ -1246953,7 +1246953,7 @@
     },
     "1060632": {
         "en": "Alliance Tournament XXII Background",
-        "ru": ""
+        "ru": "Alliance Tournament XXII Background"
     },
     "1060633": {
         "en": "This can be consumed when updating your portrait if it is in an accessible inventory location.",
@@ -1246961,7 +1246961,7 @@
     },
     "1060634": {
         "en": "Alliance Tournament XXII Bronze Background",
-        "ru": ""
+        "ru": "Alliance Tournament XXII Bronze Background"
     },
     "1060635": {
         "en": "This can be consumed when updating your portrait if it is in an accessible inventory location.",
@@ -1246969,7 +1246969,7 @@
     },
     "1060636": {
         "en": "Alliance Tournament XXII Silver Background",
-        "ru": ""
+        "ru": "Alliance Tournament XXII Silver Background"
     },
     "1060637": {
         "en": "This can be consumed when updating your portrait if it is in an accessible inventory location.",
@@ -1246977,7 +1246977,7 @@
     },
     "1060638": {
         "en": "Alliance Tournament XXII Gold Background",
-        "ru": ""
+        "ru": "Alliance Tournament XXII Gold Background"
     },
     "1060639": {
         "en": "{skillLink} skill must be trained to overheat modules.",
@@ -1247133,7 +1247133,7 @@
     },
     "1061332": {
         "en": "Oracle Navy Issue Mandate of Faith SKIN",
-        "ru": ""
+        "ru": "Oracle Navy Issue Mandate of Faith SKIN"
     },
     "1061535": {
         "en": "The State Regulators are made up of the best pilots from all eight megacorporations' security forces. Assembled during the Warpath conflict by the CEP, their task is to defend megacorp assets from Gallente assault and safeguard the infrastructure that holds the State together. These Regulators are the ultimate combination of State loyalty and corporate honor.",
@@ -1247145,7 +1247145,7 @@
     },
     "1061537": {
         "en": "Naga Navy Issue State Regulator SKIN",
-        "ru": ""
+        "ru": "Naga Navy Issue State Regulator SKIN"
     },
     "1061540": {
         "en": "Formed by Presidential decree during the first days of the Warpath Conflict, the Special Presidential Agents are a unique military unit of independently operating special agents given total autonomy over their actions. They answer directly to the president, and their primary mission directive is to disrupt the Caldari operations by any means necessary.",
@@ -1247157,7 +1247157,7 @@
     },
     "1061542": {
         "en": "Talos Navy Issue Presidential Agent SKIN",
-        "ru": ""
+        "ru": "Talos Navy Issue Presidential Agent SKIN"
     },
     "1061544": {
         "en": "The smallest of the tribes by far, the Starkmanir are masters of ancient warfare strategies and battle wisdom all but lost by the other tribes. These strategies provide the basis for a Starkmanir Strategic wing, a small force of extremely effective Starkmanir pilots that came together in response to the Warpath Conflict. Famed for their ability to establish tactical superiority even against much larger enemy fleets, the Warpath Stark are often underestimated but never outclassed.",
@@ -1247169,7 +1247169,7 @@
     },
     "1061546": {
         "en": "Tornado Fleet Issue Stark Strategist SKIN",
-        "ru": ""
+        "ru": "Tornado Fleet Issue Stark Strategist SKIN"
     },
     "1061563": {
         "en": "Ice Breaker",
@@ -1247337,7 +1247337,7 @@
     },
     "1062198": {
         "en": "Non Interactable Wrecked Prospector Ship",
-        "ru": ""
+        "ru": "Non Interactable Wrecked Prospector Ship"
     },
     "1062283": {
         "en": "Winter Nexus",
@@ -1247697,7 +1247697,7 @@
     },
     "1062527": {
         "en": "The Reactive Shield Hardener features responsive projection technology that reacts to shield damage by shifting between resistances over time. This makes it able to align its defenses against whichever incoming damage types are prevalent.\r\n\r\nThe module spreads 60% resistance over the four damage types, starting at 15% in each.\r\n\r\nOnly one of this module type can be fitted at a time.",
-        "ru": ""
+        "ru": "Реактивный модулятор щитов оснащён технологией динамической проекции, которая настраивает сопротивляемость в зависимости от характера повреждений. Таким образом система защиты адаптируется под типы получаемого урона.\r\n\r\nМодуль «делит» 60% сопротивляемости между 4 типами урона, первоначально выделяя на каждый по 15%.\r\n\r\nНа корабле может быть только один такой модуль."
     },
     "1062530": {
         "en": "Reactive Shield Hardener",
@@ -1247789,7 +1247789,7 @@
     },
     "1062997": {
         "en": "Kattar’s Modified Tracking Disruptor",
-        "ru": ""
+        "ru": "Kattar’s Modified Tracking Disruptor"
     },
     "1062998": {
         "en": "Disrupts the turret range and tracking speed of the target ship. This module can be loaded with scripts to increase its effectiveness in certain areas. \r\n\r\nPenalty: Using more than one type of this module or similar modules that affect the same attribute on the ship will be penalized.",
@@ -1247853,11 +1247853,11 @@
     },
     "1063043": {
         "en": "Cryonic Component",
-        "ru": ""
+        "ru": "Cryonic Component"
     },
     "1063044": {
         "en": "True Cryonic Component",
-        "ru": ""
+        "ru": "True Cryonic Component"
     },
     "1063051": {
         "en": "Capacitor recharge rate bonus",
@@ -1248037,7 +1248037,7 @@
     },
     "1063651": {
         "en": "Kattar’s Modified Tracking Disruptor Blueprint",
-        "ru": ""
+        "ru": "Kattar’s Modified Tracking Disruptor Blueprint"
     },
     "1063666": {
         "en": "bonus to overload effectiveness per Cryonic module fitted",
@@ -1248497,43 +1248497,43 @@
     },
     "1065087": {
         "en": "True Chaos",
-        "ru": ""
+        "ru": "True Chaos"
     },
     "1065088": {
         "en": "True Chaos - Limited",
-        "ru": ""
+        "ru": "True Chaos (однораз.)"
     },
     "1065089": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
-        "ru": ""
+        "ru": "Однократная лицензия на узор для создания окраски. Узор необходимо предварительно активировать и добавить в коллекцию окрасок-С.\r\n\r\nОбладает связанной цифровой последовательностью и может быть использован только один раз, но при производстве окраски не требуются фиксаторы."
     },
     "1065090": {
         "en": "True Chaos - Unlimited",
-        "ru": ""
+        "ru": "True Chaos (многораз.)"
     },
     "1065091": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide <a href=showinfo:81348>Alignment Sequencer</a> to bind the unique SKIN licenses you are producing.",
-        "ru": ""
+        "ru": "Многократная лицензия на узор для создания окрасок. Узор необходимо предварительно активировать и добавить в коллекцию окрасок-С.\r\n\r\nНе обладает связанной цифровой последовательностью, что позволяет использовать его неограниченное количество раз. Однако каждый проект по производству окраски с этим узором требует применения <a href=showinfo:81348>выравнивающего секвенсора</a> (Alignment Sequencer) для генерации уникальных лицензий."
     },
     "1065092": {
         "en": "Cryo-Convergence",
-        "ru": ""
+        "ru": "Cryo-Convergence"
     },
     "1065093": {
         "en": "Cryo-Convergence - Limited",
-        "ru": ""
+        "ru": "Cryo-Convergence (однораз.)"
     },
     "1065094": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\n\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
-        "ru": ""
+        "ru": "Однократная лицензия на узор для создания окраски. Узор необходимо предварительно активировать и добавить в коллекцию окрасок-С.\r\n\r\nОбладает связанной цифровой последовательностью и может быть использован только один раз, но при производстве окраски не требуются фиксаторы."
     },
     "1065095": {
         "en": "Cryo-Convergence - Unlimited",
-        "ru": ""
+        "ru": "Cryo-Convergence (многораз.)"
     },
     "1065096": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide <a href=showinfo:81348>Alignment Sequencer</a> to bind the unique SKIN licenses you are producing.",
-        "ru": ""
+        "ru": "Многократная лицензия на узор для создания окрасок. Узор необходимо предварительно активировать и добавить в коллекцию окрасок-С.\r\n\r\nНе обладает связанной цифровой последовательностью, что позволяет использовать его неограниченное количество раз. Однако каждый проект по производству окраски с этим узором требует применения <a href=showinfo:81348>выравнивающего секвенсора</a> (Alignment Sequencer) для генерации уникальных лицензий."
     },
     "1065097": {
         "en": "Run special SARO Black Sites for extra campaign drops. Find them with the map's Activity filter.",
@@ -1248665,11 +1248665,11 @@
     },
     "1065415": {
         "en": "DarkCity Interference",
-        "ru": ""
+        "ru": "DarkCity Interference"
     },
     "1065416": {
         "en": "penalty to <a href=showinfo:30013>Core</a> and <a href=showinfo:30028>Combat Scanner Probe</a> strength",
-        "ru": ""
+        "ru": "штраф к чувствительности зондов <a href=showinfo:30013>навигационной</a> и <a href=showinfo:30028>боевой разведки</a>"
     },
     "1065448": {
         "en": "Dark City Infrastructure Hub [DO NOT TRANSLATE]",
@@ -1248685,43 +1248685,43 @@
     },
     "1065547": {
         "en": "This can be consumed when updating your portrait if it is in an accessible inventory location.",
-        "ru": ""
+        "ru": "Этот предмет используется при обновлении портрета, если находится в доступном хранилище."
     },
     "1065548": {
         "en": "LAD Foundry Background",
-        "ru": ""
+        "ru": "LAD Foundry Background"
     },
     "1065549": {
         "en": "This can be consumed when updating your portrait if it is in an accessible inventory location.",
-        "ru": ""
+        "ru": "Этот предмет используется при обновлении портрета, если находится в доступном хранилище."
     },
     "1065550": {
         "en": "Frozen Chaos Background",
-        "ru": ""
+        "ru": "Frozen Chaos Background"
     },
     "1065817": {
         "en": "A decentralized network that manages the exchange of items recovered from Volatile Ice Storms. It was founded by the anonymous EverMore whistleblower and expert hacker known only as “Yoiul Kattar”. \r\n\r\nThey are gathering Cryonic Components as evidence of EverMore activities. For this purpose, they have hacked a hidden frontend into Loyalty Point Stores inside DED and empire Navy stations to set up an exchange, where a variety of rewards are offered to anyone who has Cryonic Components to trade.",
-        "ru": ""
+        "ru": "Эта децентрализованная сеть для обмена предметов, добытых в нестабильных ледяных бурях, сформирована анонимным осведомителем из «ЭверМор» под псевдонимом Йоль Каттар. \r\n\r\nЭтот профессиональный хакер собирает компоненты «Крионик», чтобы предоставить их в качестве доказательств сомнительной деятельности «ЭверМор». Он внедрил скрытый интерфейс в наградные отделы на станциях СМЕР и флотов держав, с помощью которого любой желающий может обменять компоненты «Крионик» на различные награды."
     },
     "1065818": {
         "en": "Nexus FreeNet",
-        "ru": ""
+        "ru": "Свободная сеть Нексуса"
     },
     "1065838": {
         "en": "A piece of technology adapted for the harsh environment of volatile ice storms.\r\n\r\nTrade to the Nexus FreeNet for rewards, hidden inside the Loyalty Point Store in DED and empire Navy stations.",
-        "ru": ""
+        "ru": "Эта деталь адаптирована к работе в суровых условиях внутри нестабильных ледяных бурь.\r\n\r\nОбменяйте её на награды в «Свободной сети Нексуса» — скрытом интерфейсе наградных отделов на станциях СМЕР и флотов держав."
     },
     "1065839": {
         "en": "A piece of technology from the Wightstorm fleet adapted for the harsh environment of volatile ice storms. EverMore’s pursuit of these components has troubling implications.\r\n\r\nTrade to the Nexus FreeNet for rewards, hidden inside the Loyalty Point Store in DED and empire Navy stations.",
-        "ru": ""
+        "ru": "Эта деталь корабля из флота «Призрачный шторм» адаптирована к работе в суровых условиях внутри нестабильных ледяных бурь. Компания «ЭверМор» одержима такими деталями, что чревато серьёзными последствиями.\r\n\r\nОбменяйте её на награды в «Свободной сети Нексуса» — скрытом интерфейсе наградных отделов на станциях СМЕР и флотов держав."
     },
     "1066044": {
         "en": "Poki SW-600",
-        "ru": ""
+        "ru": "Poki SW-600"
     },
     "1066045": {
         "en": "A prototype medium webifying drone developed by Verity Enhancements to support GRYLA.",
-        "ru": ""
+        "ru": "Это прототип среднего дрона стазис-индукции, разработанный компанией «Подлинные улучшения» для продвижения технологии «Ассистент по демонтажу и праздничным перевозкам» (GRYLA)."
     },
     "1066100": {
         "en": "Gallente",
@@ -1248749,234 +1248749,306 @@
     },
     "1066752": {
         "en": "Module Spacing",
-        "ru": ""
+        "ru": "Расстояние между модулями"
     },
     "1066753": {
         "en": "<i>Issued to commemorate the opening of Manifest to capsuleers, the original guidelines were revised within the hour after Erdinhok submitted a request for clarification tagged with a wreck location.</i>",
-        "ru": ""
+        "ru": "<i>Его выпуск был приурочен к открытию торгового узла Manifest, а оригинальные инструкции были пересмотрены в течение часа после того, как пилот Erdinhok отправил просьбу разъяснить некоторые пункты, снабдив её координатами обломков.</i>"
     },
     "1066754": {
         "en": "Revised Exordium Safety Guidelines",
-        "ru": ""
+        "ru": "Revised Exordium Safety Guidelines"
     },
     "1066760": {
         "en": "Designed for a small, round-cheeked mammal with an enthusiastic work ethic, this generator wheel was recovered after Atioth’s record-breaking event. The wheel is warped, its bearings are fused, and its former operator was not available for comment.",
-        "ru": ""
+        "ru": "Это беговое колесо для пухлощёкого и очень трудолюбивого зверька служит напоминанием о вселенском рекорде, установленном в системе Atioth. Колесо сильно деформировано, подшипники сплавились, а связаться с его предыдущим пользователем не удалось."
     },
     "1066761": {
         "en": "Burnt-out Wheel Generator",
-        "ru": ""
+        "ru": "Burnt-out Wheel Generator"
     },
     "1066764": {
         "en": "Adjust the space between modules in the module tray.",
-        "ru": ""
+        "ru": "Меняйте расстояние между модулями на соответствующей панели."
     },
     "1066765": {
         "en": "During a holocast of the Alliance Tournament XXII preliminary rounds, Harbinger pilot Lost Touch became trapped in a freak micro-singularity. Trapped beyond this infinitesimal event horizon, the capsuleer appeared stuck in a state of final destruction, endlessly venting atmosphere and fire. \r\n\r\nA vigil was held for the unfortunate pilot using Harbinger-shaped candles, inscribed with his final words, <i>“Well, I guess I live here now”</i>",
-        "ru": ""
+        "ru": "В ходе голографической трансляции отборочных туров 22-го Турнира альянсов пилот Lost Touch угодил на своём Harbinger прямиком во внезапно образовавшуюся микросингулярность. Оказавшись за пределами этого бесконечно малого горизонта событий, капсулёр застрял в самом моменте гибели: его корабль бесконечно горит, а из пробоин вырывается воздух. \r\n\r\nВ память о незадачливом пилоте была проведена поминальная церемония. Присутствующие зажигали свечи в форме Harbinger, на которых были начертаны последние слова героя: <i>«Что ж, похоже, теперь я живу тут».</i>"
     },
     "1066766": {
         "en": "Harbinger Candle",
-        "ru": ""
+        "ru": "Harbinger Candle"
     },
     "1066768": {
         "en": "HUD Opacity",
-        "ru": ""
+        "ru": "Прозрачность интерфейса"
     },
     "1066771": {
         "en": "A slightly scorched souvenir commemorating a dispute that attracted several hundred interested parties. Everyone remembers the Dalamo, although accounts of the event differ.",
-        "ru": ""
+        "ru": "Этот слегка обгоревший сувенир остался на память о конфликте, привлёкшем сотни заинтересованных сторон. Все помнят битву в Dalamo, хотя показания об этом событии сильно разнятся."
     },
     "1066772": {
         "en": "“Remember the Dalamo” Commemorative Tapestry",
-        "ru": ""
+        "ru": "“Remember the Dalamo” Commemorative Tapestry"
     },
     "1066773": {
         "en": "A discarded script outlining a play-by-play of what should have happened in the Alliance Tournament XXII. It shows the alliance Deteriorated as the tournament winners, using their flagship Vindicator named “Flaginator”. \r\n\r\nIt has been covered in line notes from a producer that repeat such phrases as “Don’t Warp at Zero, Pretty Standard Bans, Beam Vigilant” and “needs more sleight-of-hand magic!”",
-        "ru": ""
+        "ru": "В этом выброшенном сценарии пошагово расписан ход 22-го Турнира альянсов. Согласно ему, победителем состязания становится альянс Deteriorated со своим «Флагминатором» — флагманским кораблём модели Vindicator. \r\n\r\nПоля исписаны заметками продюсера: фразами наподобие «не входить в варп на нулевом километре», «крайне предсказуемые дисквалификации», «лазерный Vigilant» и «нужно больше трюков!»"
     },
     "1066774": {
         "en": "Alliance Tournament XXII Script",
-        "ru": ""
+        "ru": "Alliance Tournament XXII Script"
     },
     "1066775": {
         "en": "<i>Having sampled vintages from across the cluster, I have come to consider myself something of a connoisseur. I am shocked and appalled at the over hyping of these mutated harvests by my fellow followers of the blood seed. \r\n\r\nWhile flashy, they cannot hold a candle to the oaky finish of traditional clone-bred crimson. This new Pochven-sourced variety lacks a clear nose and hits the palate with an acidic front that bemuses the senses. While full-bodied, it has an acrid finish that whispers of the dark abyss from whence it came.\r\n\r\nOne star.</i>",
-        "ru": ""
+        "ru": "<i>Я перепробовал вина со всех уголков освоенного космоса и, думаю, могу смело считать себя ценителем. Меня поражает и возмущает ажиотаж вокруг этих мутировавших урожаев, высказываемый такими же, как и я, последователями «кровавого семени». \r\n\r\nНесмотря на внешнюю эффектность, они и в подмётки не годятся традиционным красным сортам с плантаций клонов, славящихся своими характерными дубовыми нотами. Новинка из Почвени не только не имеет выраженного аромата, но и на вкус такая кислятина, что язык немеет. Хоть это и полнотелое вино, в его послевкусии ощущается какая-то едкость: словно шёпот из мрачной бездны, откуда оно, собственно, и явилось.\r\n\r\nОдна звезда.</i>"
     },
     "1066776": {
         "en": "One Star Raider Review",
-        "ru": ""
+        "ru": "One Star Raider Review"
     },
     "1066778": {
         "en": "Issued by the Gallente Federation Administration to commemorate being the first empire to complete a military campaign in YC128. Includes a small mounting bracket and absolutely no instructions on how to be modest about its placement.",
-        "ru": ""
+        "ru": "Власти Галлентской Федерации организовали выпуск таких подвесок в честь эпохального события: галленты завершили военную кампании 128 года от ю. с первыми среди больших народов. В комплект также входит кронштейн, но никаких инструкций по его использованию не прилагается."
     },
     "1066779": {
         "en": "Gallente ‘First!’ Pendant",
-        "ru": ""
+        "ru": "Gallente ‘First!’ Pendant"
     },
     "1066780": {
         "en": "A key to a secret supply room aboard a Rorqual containing a prototype hybrid control interface for New Eden’s least conventional capital pilot.\r\n\r\n<i>“With the right mootivation, anything is possible.”</i>",
-        "ru": ""
+        "ru": "Ключ от тайного складского отсека на борту Rorqual. Именно там хранится прототип гибридного интерфейса управления, предназначенный для самого оригинального пилота КБТ во всём Новом Эдеме.\r\n\r\n<i>«Если есть мотивация, возможно всё».</i>"
     },
     "1066781": {
         "en": "Rorqual Supply Key",
-        "ru": ""
+        "ru": "Rorqual Supply Key"
     },
     "1066782": {
         "en": "<i>Each bag of Cheevos™ cheese puffs comes with a sense of temporary accomplishment, followed by a burning need to consume every bag of Cheevos ever produced.</i>",
-        "ru": ""
+        "ru": "<i>Каждая съеденная пачка сырных снеков «Чивос»™ приносит лишь временное облегчение, которое сменяется жгучим желанием опустошить все пачки «Чивос» во вселенной.</i>"
     },
     "1066783": {
         "en": "Cheevos Snack Bag",
-        "ru": ""
+        "ru": "Cheevos Snack Bag"
     },
     "1066784": {
         "en": "A secure holographic datapad, used to access the CONCORD public information database.\r\n//archive_yulai9_ict -search\r\n>SEARCH INITIATED\r\n>SEARCH SEQUENCE… COMPLETE\r\n//archive_csm -search\r\n>ARCHIVE SEARCH… COMPLETE\r\n>LOADING… COMPLETE\r\nCouncil of Stellar Management 21 electees:\r\n\r\nZintage Enaka\r\nhyprviper1\r\nSopleb\r\nItaer\r\nPandoralica\r\nArhont Sibirskii\r\nDujek Oneye\r\nArrowspeed Bounty\r\nKshal Aideron\r\nMike Azariah\r\nLimited Liability\r\nSwitch 4",
-        "ru": ""
+        "ru": "Этот голографический планшет используется для получения доступа к общей базе данных КОНКОРДа.\r\n//archive_yulai9_ict -поиск\r\n>ПОИСК НАЧАТ\r\n>ПОСЛЕДОВАТЕЛЬНЫЙ ПОИСК… ЗАВЕРШЁН\r\n//archive_csm -поиск\r\n>ПОИСК ПО АРХИВУ… ЗАВЕРШЁН\r\n>ЗАГРУЗКА… ЗАВЕРШЕНА\r\nВыбранные члены Совета игроков 21-го созыва:\r\n\r\nZintage Enaka\r\nhyprviper1\r\nSopleb\r\nItaer\r\nPandoralica\r\nArhont Sibirskii\r\nDujek Oneye\r\nArrowspeed Bounty\r\nKshal Aideron\r\nMike Azariah\r\nLimited Liability\r\nSwitch 4"
     },
     "1066785": {
         "en": "CSM 21 Electee Archive Script",
-        "ru": ""
+        "ru": "CSM 21 Electee Archive Script"
     },
     "1066786": {
         "en": "A miniature Astrahus surrounded by the glittering fragments of a Skua destroyer. Shake gently to recreate a successful defensive operation.",
-        "ru": ""
+        "ru": "Перед вами — миниатюрная модель цитадели «Астрей» в окружении сверкающих обломков эсминца Skua. Слегка потрясите шар, чтобы воссоздать картину успешной оборонительной операции."
     },
     "1066787": {
         "en": "Astrahus Snow Globe",
-        "ru": ""
+        "ru": "Astrahus Snow Globe"
     },
     "1066788": {
         "en": "Snore in Heaven\r\n\r\nThe War on Waves\r\n\r\nJackdawpalooza\r\n\r\nMr. Kurush’s Wild Ride",
-        "ru": ""
+        "ru": "Храп на небесах\r\n\r\nВойна волн\r\n\r\nСлёт галок\r\n\r\nНевероятные приключения Куруша"
     },
     "1066789": {
         "en": "Rejected Anoikis War Names",
-        "ru": ""
+        "ru": "Rejected Anoikis War Names"
     },
     "1066790": {
         "en": "Just contains the word “Fabricator” written over and over again in all caps with an increasingly large font.",
-        "ru": ""
+        "ru": "Содержит лишь постоянно повторяющееся слово «фабрикатор», написанное заглавными буквами, которые с каждым разом становятся всё больше и больше."
     },
     "1066791": {
         "en": "Anoikis UN Meeting Minutes",
-        "ru": ""
+        "ru": "Anoikis UN Meeting Minutes"
     },
     "1066800": {
         "en": "A copy of a criminal report detailing the theft of assets in excess of 100b ISK from a capsuleer training program, which caused major disruptions to its educational curriculum. \r\n\r\nThe reporter, who is described in the document as a well-known “Cookie Service Manager”, withdrew their complaint after charitable outreach from across the cluster covered all losses. The closing statement reads, “Someone emptied our hangars. Unfortunately for them, they forgot to steal the community.”",
-        "ru": ""
+        "ru": "В этой копии заявления о преступлении подробно описывается кража активов программы обучения капсулёров общей стоимостью свыше 100 млрд ISK, что привело к серьёзным сбоям в образовательном процессе. \r\n\r\nЗаявитель, названный в документе известным «членом Совета хомяков», отозвал жалобу после того, как убытки были полностью возмещены благотворителями со всего Нового Эдема. Документ заканчивается фразой: «Кто-то опустошил наши ангары, но, к счастью, не додумался прихватить с собой и капсулёров»."
     },
     "1066801": {
         "en": "Crime Report Number 3V3R00K135",
-        "ru": ""
+        "ru": "Crime Report Number 3V3R00K135"
     },
     "1066802": {
         "en": "A pressurized spring recovered from one of 250 mobile warp disruptors found around the region of Pochven. Left behind by an industrious capsuleer, these caused severe disruptions to the regular flow of traffic at planets, suns, and stargates, leading to the glorification or mortification of commuters.",
-        "ru": ""
+        "ru": "Сжатая пружина, найденная в одном из 250 мобильных варп-подавителей сектора Почвень. Эти устройства, установленные неким изобретательным капсулёром, вызвали серьёзные проблемы с трафиком вблизи планет, звёзд и звёздных врат, что привело одних к триумфу, а других — к горькому поражению."
     },
     "1066803": {
         "en": "Span's Spring Trap",
-        "ru": ""
+        "ru": "Span's Spring Trap"
     },
     "1066804": {
         "en": "A massive container, now empty, that once carried a resupply shipment of Strontium Clathrates intended for the No Vacancies alliance. The container’s shipping manifest indicates this was the 99th out of 100 such shipments.",
-        "ru": ""
+        "ru": "В этом огромном пустом контейнере некогда находилась партия клатратов стронция для альянса No Vacancies. Согласно приложенной транспортной накладной, эта поставка оказалась 99-й из 100."
     },
     "1066805": {
         "en": "Strontium Resupply Container",
-        "ru": ""
+        "ru": "Strontium Resupply Container"
     },
     "1066807": {
         "en": "A broken piece from a once-proud statue of a man in gleaming plated armor. It was destroyed during the celebration of a fallen comrade. Legend says the statue’s creator wept both for the ruination of his masterpiece and for the honor his friend’s life received from its destruction. It bears the inscription “Even in death, I still serve.”",
-        "ru": ""
+        "ru": "Это кусок некогда величественной статуи воина в сверкающей броне, которая была уничтожена во время проводов павшего товарища. По легенде, создатель статуи в тот момент зарыдал: с одной стороны, он оплакивал свой шедевр, а с другой — радовался, что его друг удостоился такой чести. На обломке виднеется надпись: «Даже в посмертии я продолжаю служить»."
     },
     "1066808": {
         "en": "Shattered Model Piece",
-        "ru": ""
+        "ru": "Shattered Model Piece"
     },
     "1066809": {
         "en": "An extravagantly bound skillbook belonging to a self-proclaimed wizard. Every spell requires the same components: a cyno, a dreadnought named Harold, and a profound disregard for the odds.",
-        "ru": ""
+        "ru": "Этот роскошно оформленный учебник принадлежит некому самопровозглашённому волшебнику. Для каждого заклинания требуются одни и те же ингредиенты: приводной маяк, дредноут по имени Гарольд и полное игнорирование прогнозов."
     },
     "1066810": {
         "en": "Tome of Capital Conjuring",
-        "ru": ""
+        "ru": "Tome of Capital Conjuring"
     },
     "1066811": {
         "en": "<i>From the days of not so long ago comes the legend of Low-Sectron, defender of the cluster!\r\n\r\nFearless alliance-bots fly! Go Low-Sectron force Go!\r\n\r\nTogether they form LOW-SECTRON!\r\n\r\nCope sold separately; inter-alliance conflict may resume almost immediately after Low-Sectron forms.</i>",
-        "ru": ""
+        "ru": "<i>Из прошлого не столь отдалённого дошла до нас легенда о Лоу-Сектроне, защитнике вселенной.\r\n\r\nВперёд, бесстрашные боты! Вперёд, отряды Лоу-Сектрона!\r\n\r\nВместе мы ЛОУ-СЕКТРОН!\r\n\r\nНабор продаётся по частям. Внимание! Сразу после сборки Лоу-Сектрона конфликт между альянсами может возобновиться.</i>"
     },
     "1066812": {
         "en": "Low-Sectron Action Figure",
-        "ru": ""
+        "ru": "Low-Sectron Action Figure"
     },
     "1066814": {
         "en": "Each page contains one small request; however, the book's packaging has been stamped “Caution: Heavy Load”.",
-        "ru": ""
+        "ru": "На каждой странице содержится лишь по одной ма-аленькой просьбе, однако на обложке красуется надпись: «Осторожно! Тяжёлый груз!»"
     },
     "1066815": {
         "en": "Tome of Little Things",
-        "ru": ""
+        "ru": "Tome of Little Things"
     },
     "1066817": {
         "en": "A holoreel titled “The Podfather.” The packaging features a man in formal attire, his face half-hidden in shadow. The description on the back reads:\r\n\r\n<i>“New from Impetus comes the invitation of a lifetime.\r\n\r\nA trip to the wedding of New Eden’s most influential patriarch brings Benjamino, A'Lisa, Bjornjourno, Danotello, and Don Zelus together for a journey across the cluster. All have come to pay their respects, but when questionable shortcuts and missed connections derail their plans, a simple trip turns into an odyssey through the cluster’s least reputable establishments.\r\n\r\nGuest starring The Podfather himself, this gripping, entirely fictional crime drama follows five wedding guests determined to reach the big day with their friendships, limbs, and formalwear intact.”</i>\r\n\r\nA disclaimer beneath the credits states that the availability of an infinite supply of wine during production may have affected the final edit.",
-        "ru": ""
+        "ru": "Голофильм под названием «Звёздный отец». На обложке изображён мужчина в парадной форме, его лицо наполовину скрыто в тени. Описание на обратной стороне гласит:\r\n\r\n<i>«„Импетус” отправляет приглашение, от которого невозможно отказаться.\r\n\r\nБенджамино, А'Лисе, Бьорнжорно, Данотелло и Дону Зелосу предстоит перелёт через всё созвездие, чтобы попасть на свадьбу влиятельнейшего патриарха Нового Эдема. Все они спешат засвидетельствовать своё почтение, однако череда неудачных обстоятельств и отчаянные попытки срезать путь превращают простую поездку в настоящее путешествие по самым злачным уголкам вселенной.\r\n\r\nЭта захватывающая — и полностью вымышленная! — криминальная драма, где в качестве приглашённого гостя выступает сам Звёздный отец, повествует о пяти людях, полных решимости дожить до торжественного события, сохранив дружбу, костюмы и конечности».</i>\r\n\r\nПод титрами имеется предупреждающая надпись: «На финальный монтаж мог повлиять факт наличия бесконечного запаса вина во время съёмок»."
     },
     "1066818": {
         "en": "Holoreel: The Podfather",
-        "ru": ""
+        "ru": "Holoreel: The Podfather"
     },
     "1066821": {
         "en": "Acknowledgment of receipt of work between 09:00 and 17:00 Universal Time. Credit on the ticket has been denied, despite confirmation of service and devotion.",
-        "ru": ""
+        "ru": "Чек на оплату работ, проведённых с 9:00 до 17:00 UTC. В оплате, впрочем, было отказано, несмотря на подтверждение факта добросовестного выполнения задачи."
     },
     "1066822": {
         "en": "9-5 Receipt of Work",
-        "ru": ""
+        "ru": "9-5 Receipt of Work"
     },
     "1066823": {
         "en": "Designed to carry its occupant to the one place that its owner mistakenly thought had not yet been corrupted by capitalism. \r\n\r\n<i>“…SPACE!”</i>",
-        "ru": ""
+        "ru": "Эта капсула должна отправлять туда, куда, как ошибочно посчитал её владелец, ещё не добралась загребущая рука капитализма. \r\n\r\n<i>«…ПУСК!»</i>"
     },
     "1066824": {
         "en": "Premier’s Escape Capsule",
-        "ru": ""
+        "ru": "Premier’s Escape Capsule"
     },
     "1066825": {
         "en": "An unclaimed shipment from the Café des Artistes, one of the Federation’s most enterprising tea suppliers. The shipping note specifies that it is to be delivered hot.",
-        "ru": ""
+        "ru": "Невостребованный груз от Café des Artistes — одного из самых успешных поставщиков чая в Галлентской Федерации. В сопроводительных документах указано, что товар требуется доставить горячим."
     },
     "1066826": {
         "en": "Unclaimed Tea",
-        "ru": ""
+        "ru": "Unclaimed Tea"
     },
     "1066827": {
         "en": "This cargo container survived countless jumps before encountering a leaking bottle of cosmetic solvent. Its contents are now considerably easier for its owner to access.",
-        "ru": ""
+        "ru": "Этот грузовой контейнер пережил множество гиперпрыжков, пока внутри не протекла бутылка косметического растворителя. Теперь вскрыть его гораздо проще."
     },
     "1066828": {
         "en": "Melted Cargo Container",
-        "ru": ""
+        "ru": "Melted Cargo Container"
     },
     "1067007": {
         "en": "HUD Scale",
+        "ru": "Масштаб интерфейса"
+    },
+    "1067505": {
+        "en": "Arkombine Industrial Sabotage Crate",
+        "ru": ""
+    },
+    "1067506": {
+        "en": "This crate contains one random Arkombine Arisen SKIN for the Avalanche, Deluge, Torrent or Squall.",
+        "ru": ""
+    },
+    "1067507": {
+        "en": "Arkombine Industrial Sabotage Crate",
+        "ru": ""
+    },
+    "1067508": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.",
         "ru": ""
     },
     "1067535": {
         "en": "Health Display",
-        "ru": ""
+        "ru": "Отображение прочности"
     },
     "1067536": {
         "en": "Proportional",
-        "ru": ""
+        "ru": "Пропорционально"
     },
     "1067537": {
         "en": "Even",
-        "ru": ""
+        "ru": "Равномерно"
     },
     "1067538": {
         "en": "Stacked",
+        "ru": "Стопкой"
+    },
+    "1068950": {
+        "en": "Arkombine Arisen",
+        "ru": ""
+    },
+    "1068951": {
+        "en": "Arkombine Arisen",
+        "ru": ""
+    },
+    "1068952": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "ru": ""
+    },
+    "1068953": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "ru": ""
+    },
+    "1068954": {
+        "en": "Squall Arkombine Arisen SKIN",
+        "ru": ""
+    },
+    "1068955": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "ru": ""
+    },
+    "1068956": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "ru": ""
+    },
+    "1068957": {
+        "en": "Torrent Arkombine Arisen SKIN",
+        "ru": ""
+    },
+    "1068958": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "ru": ""
+    },
+    "1068959": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "ru": ""
+    },
+    "1068960": {
+        "en": "Deluge Arkombine Arisen SKIN",
+        "ru": ""
+    },
+    "1068961": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "ru": ""
+    },
+    "1068962": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "ru": ""
+    },
+    "1068963": {
+        "en": "Avalanche Arkombine Arisen SKIN",
         "ru": ""
     }
 }

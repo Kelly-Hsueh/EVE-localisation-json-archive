@@ -1247337,7 +1247337,7 @@
     },
     "1062198": {
         "en": "Non Interactable Wrecked Prospector Ship",
-        "de": ""
+        "de": "Non Interactable Wrecked Prospector Ship"
     },
     "1062283": {
         "en": "Winter Nexus",
@@ -1247697,7 +1247697,7 @@
     },
     "1062527": {
         "en": "The Reactive Shield Hardener features responsive projection technology that reacts to shield damage by shifting between resistances over time. This makes it able to align its defenses against whichever incoming damage types are prevalent.\r\n\r\nThe module spreads 60% resistance over the four damage types, starting at 15% in each.\r\n\r\nOnly one of this module type can be fitted at a time.",
-        "de": ""
+        "de": "Der Reaktive Schildhärter verfügt über responsive Projektionstechnologie, die auf Schaden an Schilden reagiert, indem sie im Laufe der Zeit zwischen Resistenzen wechselt. Dadurch kann er seine Verteidigung auf die jeweils vorherrschenden eingehenden Schadensarten ausrichten.\r\n\r\nDas Modul verteilt 60 % Resistenz auf die vier Schadensarten, beginnend mit jeweils 15 %.\r\n\r\nEs kann jeweils nur ein Modul dieses Typs ausgerüstet werden."
     },
     "1062530": {
         "en": "Reactive Shield Hardener",
@@ -1247789,7 +1247789,7 @@
     },
     "1062997": {
         "en": "Kattar’s Modified Tracking Disruptor",
-        "de": ""
+        "de": "Kattar’s Modified Tracking Disruptor"
     },
     "1062998": {
         "en": "Disrupts the turret range and tracking speed of the target ship. This module can be loaded with scripts to increase its effectiveness in certain areas. \r\n\r\nPenalty: Using more than one type of this module or similar modules that affect the same attribute on the ship will be penalized.",
@@ -1247853,11 +1247853,11 @@
     },
     "1063043": {
         "en": "Cryonic Component",
-        "de": ""
+        "de": "Cryonic Component"
     },
     "1063044": {
         "en": "True Cryonic Component",
-        "de": ""
+        "de": "True Cryonic Component"
     },
     "1063051": {
         "en": "Capacitor recharge rate bonus",
@@ -1248037,7 +1248037,7 @@
     },
     "1063651": {
         "en": "Kattar’s Modified Tracking Disruptor Blueprint",
-        "de": ""
+        "de": "Kattar’s Modified Tracking Disruptor Blueprint"
     },
     "1063666": {
         "en": "bonus to overload effectiveness per Cryonic module fitted",
@@ -1248497,43 +1248497,43 @@
     },
     "1065087": {
         "en": "True Chaos",
-        "de": ""
+        "de": "Wahres Chaos"
     },
     "1065088": {
         "en": "True Chaos - Limited",
-        "de": ""
+        "de": "True Chaos - Limited"
     },
     "1065089": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
-        "de": ""
+        "de": "Eine Lizenz für die einmalige Verwendung eines Musters in der SKIN-Sequenzierung, sobald sie aktiviert und in Ihrer SKINR-Sammlung ist.\r\n\r\nDie digitale Sequenz dieser Muster-Lizenz wurde gebunden und obwohl sie nur einmal verwendet werden kann, sind keine Sequenz-Binder erforderlich, wenn sie bei der Sequenzierung einer SKIN-Lizenz verbraucht wird."
     },
     "1065090": {
         "en": "True Chaos - Unlimited",
-        "de": ""
+        "de": "True Chaos - Unlimited"
     },
     "1065091": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide <a href=showinfo:81348>Alignment Sequencer</a> to bind the unique SKIN licenses you are producing.",
-        "de": ""
+        "de": "Eine Lizenz für die unbegrenzte Verwendung eines Musters in der SKIN-Sequenzierung, die einmal aktiviert und in Ihrer SKINR-Sammlung aufgenommen wurde.\r\n\r\nDie digitale Sequenz dieser Muster-Lizenz wurde nicht gebunden, was eine unbegrenzte Nutzung ermöglicht. Jedoch müssen Sie jedes Mal, wenn Sie ein Design mit dieses Musters sequenzieren, einen <a href=showinfo:81348>Ausrichtungssequenzer</a> bereitstellen, um die einzigartigen SKIN-Lizenzen, die Sie erzeugen, zu binden."
     },
     "1065092": {
         "en": "Cryo-Convergence",
-        "de": ""
+        "de": "Kryokonvergenz"
     },
     "1065093": {
         "en": "Cryo-Convergence - Limited",
-        "de": ""
+        "de": "Cryo-Convergence - Limited"
     },
     "1065094": {
         "en": "A license for the single use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\n\nThe digital sequence of this pattern license has been bound, and though it can only be used once no sequence binders are required when it is consumed in the sequencing of a SKIN license.",
-        "de": ""
+        "de": "Eine Lizenz für die einmalige Verwendung eines Musters in der SKIN-Sequenzierung, sobald sie aktiviert und in Ihrer SKINR-Sammlung ist.\r\n\r\nDie digitale Sequenz dieser Muster-Lizenz wurde gebunden und obwohl sie nur einmal verwendet werden kann, sind keine Sequenz-Binder erforderlich, wenn sie bei der Sequenzierung einer SKIN-Lizenz verbraucht wird."
     },
     "1065095": {
         "en": "Cryo-Convergence - Unlimited",
-        "de": ""
+        "de": "Cryo-Convergence - Unlimited"
     },
     "1065096": {
         "en": "A license for the unlimited use of a pattern in SKIN sequencing, once activated and inside your SKINR collection.\r\n\r\nThe digital sequence of this pattern license has not been bound, allowing for its unlimited use. However, every time you sequence a design using this pattern you must provide <a href=showinfo:81348>Alignment Sequencer</a> to bind the unique SKIN licenses you are producing.",
-        "de": ""
+        "de": "Eine Lizenz für die unbegrenzte Verwendung eines Musters in der SKIN-Sequenzierung, die einmal aktiviert und in Ihrer SKINR-Sammlung aufgenommen wurde.\r\n\r\nDie digitale Sequenz dieser Muster-Lizenz wurde nicht gebunden, was eine unbegrenzte Nutzung ermöglicht. Jedoch müssen Sie jedes Mal, wenn Sie ein Design mit dieses Musters sequenzieren, einen <a href=showinfo:81348>Ausrichtungssequenzer</a> bereitstellen, um die einzigartigen SKIN-Lizenzen, die Sie erzeugen, zu binden."
     },
     "1065097": {
         "en": "Run special SARO Black Sites for extra campaign drops. Find them with the map's Activity filter.",
@@ -1248665,11 +1248665,11 @@
     },
     "1065415": {
         "en": "DarkCity Interference",
-        "de": ""
+        "de": "DarkCity Interference"
     },
     "1065416": {
         "en": "penalty to <a href=showinfo:30013>Core</a> and <a href=showinfo:30028>Combat Scanner Probe</a> strength",
-        "de": ""
+        "de": "Abzug auf die Stärke von <a href=showinfo:30013>Kern-</a> und <a href=showinfo:30028>Gefechtsscansonden</a>"
     },
     "1065448": {
         "en": "Dark City Infrastructure Hub [DO NOT TRANSLATE]",
@@ -1248685,43 +1248685,43 @@
     },
     "1065547": {
         "en": "This can be consumed when updating your portrait if it is in an accessible inventory location.",
-        "de": ""
+        "de": "Dies kann beim Aktualisieren Ihres Porträts verbraucht werden, wenn es sich an einem zugänglichen Inventarort befindet."
     },
     "1065548": {
         "en": "LAD Foundry Background",
-        "de": ""
+        "de": "LAD Foundry Background"
     },
     "1065549": {
         "en": "This can be consumed when updating your portrait if it is in an accessible inventory location.",
-        "de": ""
+        "de": "Dies kann beim Aktualisieren Ihres Porträts verbraucht werden, wenn es sich an einem zugänglichen Inventarort befindet."
     },
     "1065550": {
         "en": "Frozen Chaos Background",
-        "de": ""
+        "de": "Frozen Chaos Background"
     },
     "1065817": {
         "en": "A decentralized network that manages the exchange of items recovered from Volatile Ice Storms. It was founded by the anonymous EverMore whistleblower and expert hacker known only as “Yoiul Kattar”. \r\n\r\nThey are gathering Cryonic Components as evidence of EverMore activities. For this purpose, they have hacked a hidden frontend into Loyalty Point Stores inside DED and empire Navy stations to set up an exchange, where a variety of rewards are offered to anyone who has Cryonic Components to trade.",
-        "de": ""
+        "de": "Ein dezentrales Netzwerk, das den Austausch von Gegenständen verwaltet, die aus unbeständigen Eisstürmen geborgen wurden. Es wurde von dem anonymen Evermore-Whistleblower und erfahrenen Hacker, der nur als „Yoiul Kattar“ bekannt ist, gegründet. \r\n\r\nSie sammeln Kryo-Komponenten als Beweise für Evermore-Aktivitäten. Zu diesem Zweck haben sie ein verborgenes Frontend in Loyalitätspunkteläden innerhalb von Stationen des DED und der Navy des Imperiums gehackt, um eine Tauschbörse einzurichten, in der allen, die Kryo-Komponenten zum Tausch anbieten, verschiedene Belohnungen angeboten werden."
     },
     "1065818": {
         "en": "Nexus FreeNet",
-        "de": ""
+        "de": "Nexus FreeNet"
     },
     "1065838": {
         "en": "A piece of technology adapted for the harsh environment of volatile ice storms.\r\n\r\nTrade to the Nexus FreeNet for rewards, hidden inside the Loyalty Point Store in DED and empire Navy stations.",
-        "de": ""
+        "de": "Ein an die raue Umgebung unbeständiger Eisstürme angepasstes Stück Technologie.\r\n\r\nTauscht es im Nexus FreeNet gegen Belohnungen, versteckt im Loyalitätspunkteladen von Stationen des DED und der Navy des Imperiums."
     },
     "1065839": {
         "en": "A piece of technology from the Wightstorm fleet adapted for the harsh environment of volatile ice storms. EverMore’s pursuit of these components has troubling implications.\r\n\r\nTrade to the Nexus FreeNet for rewards, hidden inside the Loyalty Point Store in DED and empire Navy stations.",
-        "de": ""
+        "de": "Ein an die raue Umgebung unbeständiger Eisstürme angepasstes Stück Technologie der Wightstorm-Flotte. Das Streben von Evermore nach diesen Komponenten hat besorgniserregende Auswirkungen.\r\n\r\nTauscht es im Nexus FreeNet gegen Belohnungen, versteckt im Loyalitätspunkteladen von Stationen des DED und der Navy des Imperiums."
     },
     "1066044": {
         "en": "Poki SW-600",
-        "de": ""
+        "de": "Poki SW-600"
     },
     "1066045": {
         "en": "A prototype medium webifying drone developed by Verity Enhancements to support GRYLA.",
-        "de": ""
+        "de": "Ein Prototyp einer mittelgroßen Stasisnetzdrohne, entwickelt von Verity Enhancements zur Unterstützung von GRYLA."
     },
     "1066100": {
         "en": "Gallente",
@@ -1248749,234 +1248749,306 @@
     },
     "1066752": {
         "en": "Module Spacing",
-        "de": ""
+        "de": "Modulabstand"
     },
     "1066753": {
         "en": "<i>Issued to commemorate the opening of Manifest to capsuleers, the original guidelines were revised within the hour after Erdinhok submitted a request for clarification tagged with a wreck location.</i>",
-        "de": ""
+        "de": "<i>Zur Erinnerung an die Öffnung von Manifest für Kapselpiloten wurden die ursprünglichen Richtlinien innerhalb einer Stunde überarbeitet, nachdem Erdinhok eine Bitte um Klarstellung eingereicht hatte, die mit der Position eines Wracks markiert war.</i>"
     },
     "1066754": {
         "en": "Revised Exordium Safety Guidelines",
-        "de": ""
+        "de": "Revised Exordium Safety Guidelines"
     },
     "1066760": {
         "en": "Designed for a small, round-cheeked mammal with an enthusiastic work ethic, this generator wheel was recovered after Atioth’s record-breaking event. The wheel is warped, its bearings are fused, and its former operator was not available for comment.",
-        "de": ""
+        "de": "Dieses Generatorrad wurde für ein kleines, rundwangiges Säugetier mit enthusiastischer Arbeitsmoral entwickelt und nach dem rekordbrechenden Event in Atioth geborgen. Das Rad ist verzogen, seine Lager sind verschmolzen, und sein ehemaliger Bediener war für eine Stellungnahme nicht verfügbar."
     },
     "1066761": {
         "en": "Burnt-out Wheel Generator",
-        "de": ""
+        "de": "Burnt-out Wheel Generator"
     },
     "1066764": {
         "en": "Adjust the space between modules in the module tray.",
-        "de": ""
+        "de": "Passt den Abstand zwischen Modulen in der Modulleiste an."
     },
     "1066765": {
         "en": "During a holocast of the Alliance Tournament XXII preliminary rounds, Harbinger pilot Lost Touch became trapped in a freak micro-singularity. Trapped beyond this infinitesimal event horizon, the capsuleer appeared stuck in a state of final destruction, endlessly venting atmosphere and fire. \r\n\r\nA vigil was held for the unfortunate pilot using Harbinger-shaped candles, inscribed with his final words, <i>“Well, I guess I live here now”</i>",
-        "de": ""
+        "de": "Während eines Holocasts der Vorrunden des Allianzturniers XXII geriet der Harbinger-Pilot Lost Touch in eine ungewöhnliche Mikro-Singularität. Jenseits dieses infinitesimalen Ereignishorizonts schien der Kapselpilot in einem Zustand endgültiger Zerstörung festzustecken und stieß unaufhörlich Atmosphäre und Feuer aus. \r\n\r\nFür den unglücklichen Piloten wurde eine Mahnwache abgehalten, mit Harbinger-förmigen Kerzen, die mit seinen letzten Worten beschriftet waren: <i>„Nun, ich schätze, ich lebe jetzt hier.“</i>"
     },
     "1066766": {
         "en": "Harbinger Candle",
-        "de": ""
+        "de": "Harbinger Candle"
     },
     "1066768": {
         "en": "HUD Opacity",
-        "de": ""
+        "de": "HUD-Deckkraft"
     },
     "1066771": {
         "en": "A slightly scorched souvenir commemorating a dispute that attracted several hundred interested parties. Everyone remembers the Dalamo, although accounts of the event differ.",
-        "de": ""
+        "de": "Ein leicht versengtes Souvenir zur Erinnerung an einen Streit, der mehrere hundert Interessierte anzog. Alle erinnern sich an die Dalamo, obwohl die Berichte über das Event unterschiedlich sind."
     },
     "1066772": {
         "en": "“Remember the Dalamo” Commemorative Tapestry",
-        "de": ""
+        "de": "“Remember the Dalamo” Commemorative Tapestry"
     },
     "1066773": {
         "en": "A discarded script outlining a play-by-play of what should have happened in the Alliance Tournament XXII. It shows the alliance Deteriorated as the tournament winners, using their flagship Vindicator named “Flaginator”. \r\n\r\nIt has been covered in line notes from a producer that repeat such phrases as “Don’t Warp at Zero, Pretty Standard Bans, Beam Vigilant” and “needs more sleight-of-hand magic!”",
-        "de": ""
+        "de": "Ein verworfenes Skript mit einer Zug-für-Zug-Ausführung dessen, was im Allianzturnier XXII hätte passieren sollen. Es zeigt die Allianz Deteriorated als Turniersieger, die ihr Flaggschiff Vindicator namens „Flaginator“ einsetzt. \r\n\r\nEs ist mit Randnotizen eines Produzenten versehen, die Formulierungen wie „Nicht auf Null warpen, ziemlich normale Bans, Vigilant beamen“ und „Braucht mehr Taschenspielmagie!“ wiederholen."
     },
     "1066774": {
         "en": "Alliance Tournament XXII Script",
-        "de": ""
+        "de": "Alliance Tournament XXII Script"
     },
     "1066775": {
         "en": "<i>Having sampled vintages from across the cluster, I have come to consider myself something of a connoisseur. I am shocked and appalled at the over hyping of these mutated harvests by my fellow followers of the blood seed. \r\n\r\nWhile flashy, they cannot hold a candle to the oaky finish of traditional clone-bred crimson. This new Pochven-sourced variety lacks a clear nose and hits the palate with an acidic front that bemuses the senses. While full-bodied, it has an acrid finish that whispers of the dark abyss from whence it came.\r\n\r\nOne star.</i>",
-        "de": ""
+        "de": "<i>Nachdem ich Jahrgänge aus dem gesamten Cluster verkostet habe, betrachte ich mich als eine Art Connaisseur. Ich bin schockiert und empört über die Überbewertung dieser mutierten Ernten durch meine Mitanhänger der Blutsaat. \r\n\r\nSo auffällig sie auch sein mögen, können sie dem eichigen Abgang des traditionell klongezüchteten Roten nicht das Wasser reichen. Dieser neue, aus Pochven stammende Jahrgang hat kein klares Bouquet und trifft den Gaumen mit einer säuerlichen Spitze, die die Sinne irritiert. Obwohl vollmundig, hat er einen herben Abgang, der vom dunklen Abgrund flüstert, aus dem er stammt.\r\n\r\nEin Stern.</i>"
     },
     "1066776": {
         "en": "One Star Raider Review",
-        "de": ""
+        "de": "One Star Raider Review"
     },
     "1066778": {
         "en": "Issued by the Gallente Federation Administration to commemorate being the first empire to complete a military campaign in YC128. Includes a small mounting bracket and absolutely no instructions on how to be modest about its placement.",
-        "de": ""
+        "de": "Von der Verwaltung der Föderation der Gallente ausgegeben, um daran zu erinnern, dass sie als erstes Imperium im YC128 eine militärische Kampagne abgeschlossen hat. Enthält eine kleine Halterung und absolut keine Anweisungen, wie Sie bei der Platzierung bescheiden bleiben."
     },
     "1066779": {
         "en": "Gallente ‘First!’ Pendant",
-        "de": ""
+        "de": "Gallente ‘First!’ Pendant"
     },
     "1066780": {
         "en": "A key to a secret supply room aboard a Rorqual containing a prototype hybrid control interface for New Eden’s least conventional capital pilot.\r\n\r\n<i>“With the right mootivation, anything is possible.”</i>",
-        "de": ""
+        "de": "Ein Schlüssel zu einem geheimen Versorgungsraum an Bord einer Rorqual mit einem Prototyp-Interface für hybride Steuerung für New Edens unkonventionellsten Capital-Piloten.\r\n\r\n<i>„Mit der richtigen Motivation ist alles möglich.“</i>"
     },
     "1066781": {
         "en": "Rorqual Supply Key",
-        "de": ""
+        "de": "Rorqual Supply Key"
     },
     "1066782": {
         "en": "<i>Each bag of Cheevos™ cheese puffs comes with a sense of temporary accomplishment, followed by a burning need to consume every bag of Cheevos ever produced.</i>",
-        "de": ""
+        "de": "<i>Jede Tüte Cheevos™-Käsebällchen vermittelt ein Gefühl vorübergehender Erfüllung, gefolgt von dem brennenden Bedürfnis, jede jemals produzierte Tüte Cheevos zu verzehren.</i>"
     },
     "1066783": {
         "en": "Cheevos Snack Bag",
-        "de": ""
+        "de": "Cheevos Snack Bag"
     },
     "1066784": {
         "en": "A secure holographic datapad, used to access the CONCORD public information database.\r\n//archive_yulai9_ict -search\r\n>SEARCH INITIATED\r\n>SEARCH SEQUENCE… COMPLETE\r\n//archive_csm -search\r\n>ARCHIVE SEARCH… COMPLETE\r\n>LOADING… COMPLETE\r\nCouncil of Stellar Management 21 electees:\r\n\r\nZintage Enaka\r\nhyprviper1\r\nSopleb\r\nItaer\r\nPandoralica\r\nArhont Sibirskii\r\nDujek Oneye\r\nArrowspeed Bounty\r\nKshal Aideron\r\nMike Azariah\r\nLimited Liability\r\nSwitch 4",
-        "de": ""
+        "de": "Ein abgesichertes holografisches Datenpad für den Zugriff auf die öffentliche CONCORD-Informationsdatenbank.\r\n//archive_yulai9_ict -search\r\n>SUCHE BEGONNEN\r\n>SUCHSEQUENZ … ABGESCHLOSSEN\r\n//archive_csm -search\r\n>ARCHIVSUCHE … ABGESCHLOSSEN\r\n>LADEN … ABGESCHLOSSEN\r\nGewählte Mitglieder des Council of Stellar Management 21:\r\n\r\nZintage Enaka\r\nhyprviper1\r\nSopleb\r\nItaer\r\nPandoralica\r\nArhont Sibirskii\r\nDujek Oneye\r\nArrowspeed Bounty\r\nKshal Aideron\r\nMike Azariah\r\nLimited Liability\r\nSwitch 4"
     },
     "1066785": {
         "en": "CSM 21 Electee Archive Script",
-        "de": ""
+        "de": "CSM 21 Electee Archive Script"
     },
     "1066786": {
         "en": "A miniature Astrahus surrounded by the glittering fragments of a Skua destroyer. Shake gently to recreate a successful defensive operation.",
-        "de": ""
+        "de": "Eine Miniatur-Astrahus, umgeben von glitzernden Fragmenten eines Skua-Zerstörers. Sanft schütteln, um eine erfolgreiche Verteidigungsoperation nachzubilden."
     },
     "1066787": {
         "en": "Astrahus Snow Globe",
-        "de": ""
+        "de": "Astrahus Snow Globe"
     },
     "1066788": {
         "en": "Snore in Heaven\r\n\r\nThe War on Waves\r\n\r\nJackdawpalooza\r\n\r\nMr. Kurush’s Wild Ride",
-        "de": ""
+        "de": "Schnarch im Himmel\r\n\r\nDer Wellenkrieg\r\n\r\nJackdawpalooza\r\n\r\nMr. Kurushs wilde Fahrt"
     },
     "1066789": {
         "en": "Rejected Anoikis War Names",
-        "de": ""
+        "de": "Rejected Anoikis War Names"
     },
     "1066790": {
         "en": "Just contains the word “Fabricator” written over and over again in all caps with an increasingly large font.",
-        "de": ""
+        "de": "Enthält lediglich das Wort „Fabrikator“, das wieder und wieder in Großbuchstaben in zunehmend größerer Schrift erscheint."
     },
     "1066791": {
         "en": "Anoikis UN Meeting Minutes",
-        "de": ""
+        "de": "Anoikis UN Meeting Minutes"
     },
     "1066800": {
         "en": "A copy of a criminal report detailing the theft of assets in excess of 100b ISK from a capsuleer training program, which caused major disruptions to its educational curriculum. \r\n\r\nThe reporter, who is described in the document as a well-known “Cookie Service Manager”, withdrew their complaint after charitable outreach from across the cluster covered all losses. The closing statement reads, “Someone emptied our hangars. Unfortunately for them, they forgot to steal the community.”",
-        "de": ""
+        "de": "Eine Kopie einer Strafanzeige, der den Diebstahl von Besitz im Wert von mehr als 100 Mrd. ISK aus einem Trainingsprogramm für Kapselpiloten beschreibt, wodurch dessen Lehrplan erheblich beeinträchtigt wurde. \r\n\r\nDie meldende Person, die in dem Dokument als bekannter „Cookie Service Manager“ beschrieben wird, zog die Beschwerde zurück, nachdem wohltätige Unterstützung aus dem gesamten Cluster alle Verluste gedeckt hatte. Die abschließende Aussage lautet: „Jemand hat unsere Hangars geleert. Aber sie haben vergessen, die Gemeinschaft zu stehlen.“"
     },
     "1066801": {
         "en": "Crime Report Number 3V3R00K135",
-        "de": ""
+        "de": "Crime Report Number 3V3R00K135"
     },
     "1066802": {
         "en": "A pressurized spring recovered from one of 250 mobile warp disruptors found around the region of Pochven. Left behind by an industrious capsuleer, these caused severe disruptions to the regular flow of traffic at planets, suns, and stargates, leading to the glorification or mortification of commuters.",
-        "de": ""
+        "de": "Eine Druckfeder, die aus einem von 250 mobilen Warpstörern geborgen wurde, die überall in der Region Pochven gefunden wurden. Diese wurden von einem fleißigen Kapselpiloten zurückgelassen und verursachten schwere Störungen im Verkehrsfluss bei Planeten, Sonnen und Sprungtoren, was zahllose Pendler in den Wahnsinn trieb."
     },
     "1066803": {
         "en": "Span's Spring Trap",
-        "de": ""
+        "de": "Span's Spring Trap"
     },
     "1066804": {
         "en": "A massive container, now empty, that once carried a resupply shipment of Strontium Clathrates intended for the No Vacancies alliance. The container’s shipping manifest indicates this was the 99th out of 100 such shipments.",
-        "de": ""
+        "de": "Ein riesiger, jetzt leerer Container, der einst eine Nachschublieferung Strontiumclathrat für die Allianz No Vacancies transportierte. Das Frachtmanifest des Containers weist darauf hin, dass dies die 99. von 100 solchen Lieferungen war."
     },
     "1066805": {
         "en": "Strontium Resupply Container",
-        "de": ""
+        "de": "Strontium Resupply Container"
     },
     "1066807": {
         "en": "A broken piece from a once-proud statue of a man in gleaming plated armor. It was destroyed during the celebration of a fallen comrade. Legend says the statue’s creator wept both for the ruination of his masterpiece and for the honor his friend’s life received from its destruction. It bears the inscription “Even in death, I still serve.”",
-        "de": ""
+        "de": "Ein abgebrochenes Stück einer einst stolzen Statue eines Mannes in glänzender Plattenpanzerung. Sie wurde während der Feier für einen gefallenen Kameraden zerstört. Der Legende nach weinte der Schöpfer der Statue sowohl über die Zerstörung seines Meisterwerks als auch über die Ehre, die das Leben seines Freundes durch ihre Zerstörung erfuhr. Sie trägt die Inschrift „Selbst im Tod diene ich.“"
     },
     "1066808": {
         "en": "Shattered Model Piece",
-        "de": ""
+        "de": "Shattered Model Piece"
     },
     "1066809": {
         "en": "An extravagantly bound skillbook belonging to a self-proclaimed wizard. Every spell requires the same components: a cyno, a dreadnought named Harold, and a profound disregard for the odds.",
-        "de": ""
+        "de": "Ein extravagant gebundenes Skillbuch eines selbsternannten Zauberers. Jeder Zauber benötigt dieselben Komponenten: ein Anziehungsfeld, eine Dreadnought namens Harold und eine eklatante Missachtung der Wahrscheinlichkeiten."
     },
     "1066810": {
         "en": "Tome of Capital Conjuring",
-        "de": ""
+        "de": "Tome of Capital Conjuring"
     },
     "1066811": {
         "en": "<i>From the days of not so long ago comes the legend of Low-Sectron, defender of the cluster!\r\n\r\nFearless alliance-bots fly! Go Low-Sectron force Go!\r\n\r\nTogether they form LOW-SECTRON!\r\n\r\nCope sold separately; inter-alliance conflict may resume almost immediately after Low-Sectron forms.</i>",
-        "de": ""
+        "de": "<i>Aus gar nicht so ferner Vergangenheit stammt die Legende von Low-Sectron, Verteidiger des Clusters!\r\n\r\nFurchtlose Allianz-Bots, fliegt! Los, Low-Sectron-Kräfte, los!\r\n\r\nGemeinsam bilden sie LOW-SECTRON!\r\n\r\nBewältigung separat erhältlich; Konflikte zwischen Allianzen können fast unmittelbar nach der Bildung von Low-Sectron ausbrechen.</i>"
     },
     "1066812": {
         "en": "Low-Sectron Action Figure",
-        "de": ""
+        "de": "Low-Sectron Action Figure"
     },
     "1066814": {
         "en": "Each page contains one small request; however, the book's packaging has been stamped “Caution: Heavy Load”.",
-        "de": ""
+        "de": "Jede Seite enthält eine kleine Bitte; die Verpackung des Buches ist jedoch mit „Vorsicht: Schwere Last“ gestempelt."
     },
     "1066815": {
         "en": "Tome of Little Things",
-        "de": ""
+        "de": "Tome of Little Things"
     },
     "1066817": {
         "en": "A holoreel titled “The Podfather.” The packaging features a man in formal attire, his face half-hidden in shadow. The description on the back reads:\r\n\r\n<i>“New from Impetus comes the invitation of a lifetime.\r\n\r\nA trip to the wedding of New Eden’s most influential patriarch brings Benjamino, A'Lisa, Bjornjourno, Danotello, and Don Zelus together for a journey across the cluster. All have come to pay their respects, but when questionable shortcuts and missed connections derail their plans, a simple trip turns into an odyssey through the cluster’s least reputable establishments.\r\n\r\nGuest starring The Podfather himself, this gripping, entirely fictional crime drama follows five wedding guests determined to reach the big day with their friendships, limbs, and formalwear intact.”</i>\r\n\r\nA disclaimer beneath the credits states that the availability of an infinite supply of wine during production may have affected the final edit.",
-        "de": ""
+        "de": "Ein Holoreel mit dem Titel „Der Podfather“. Die Verpackung zeigt einen Mann in formeller Kleidung, dessen Gesicht halb im Schatten verborgen ist. Die Beschreibung auf der Rückseite lautet:\r\n\r\n<i>„Neu von Impetus: die Einladung ihres Lebens.\r\n\r\nEine Einladung zur Hochzeit des einflussreichsten Patriarchen von New Eden führt Benjamino, A’Lisa, Bjornjourno, Danotello und Don Zelus auf eine gemeinsame Reise durch den Cluster. Alle sind gekommen, um ihre Aufwartung zu machen, doch als fragwürdige Abkürzungen und verpasste Anschlüsse ihre Pläne durcheinanderbringen, wird aus einer einfachen Reise eine Odyssee durch die verruchtesten Etablissements des Clusters.\r\n\r\nMit dem Podfather höchstpersönlich als Gaststar folgt dieses packende, rein fiktive Krimidrama fünf Hochzeitsgästen, die entschlossen sind, den großen Tag zu erreichen, ohne Freundschaften, Gliedmaßen oder Festkleidung zu verlieren.“</i>\r\n\r\nEin Hinweis unter den Credits besagt, dass die Verfügbarkeit eines unendlichen Weinvorrats während der Produktion den finalen Schnitt beeinflusst haben könnte."
     },
     "1066818": {
         "en": "Holoreel: The Podfather",
-        "de": ""
+        "de": "Holoreel: The Podfather"
     },
     "1066821": {
         "en": "Acknowledgment of receipt of work between 09:00 and 17:00 Universal Time. Credit on the ticket has been denied, despite confirmation of service and devotion.",
-        "de": ""
+        "de": "Bestätigung für geleistete Arbeit zwischen 9:00 und 17:00 Uhr Universalzeit. Die Anerkennung des Tickets wurde trotz Bestätigung von Dienst und Einsatz abgelehnt."
     },
     "1066822": {
         "en": "9-5 Receipt of Work",
-        "de": ""
+        "de": "9-5 Receipt of Work"
     },
     "1066823": {
         "en": "Designed to carry its occupant to the one place that its owner mistakenly thought had not yet been corrupted by capitalism. \r\n\r\n<i>“…SPACE!”</i>",
-        "de": ""
+        "de": "Entworfen, um ihren Insassen an den einen Ort zu bringen, von dem sein Besitzer irrtümlich glaubte, er sei noch nicht vom Kapitalismus verdorben worden. \r\n\r\n<i>„… WELTRAUM!“</i>"
     },
     "1066824": {
         "en": "Premier’s Escape Capsule",
-        "de": ""
+        "de": "Premier’s Escape Capsule"
     },
     "1066825": {
         "en": "An unclaimed shipment from the Café des Artistes, one of the Federation’s most enterprising tea suppliers. The shipping note specifies that it is to be delivered hot.",
-        "de": ""
+        "de": "Eine nicht abgeholte Lieferung vom Café des Artistes, einem der unternehmungslustigsten Teelieferanten der Föderation. Der Lieferschein gibt an, dass sie heiß geliefert werden soll."
     },
     "1066826": {
         "en": "Unclaimed Tea",
-        "de": ""
+        "de": "Unclaimed Tea"
     },
     "1066827": {
         "en": "This cargo container survived countless jumps before encountering a leaking bottle of cosmetic solvent. Its contents are now considerably easier for its owner to access.",
-        "de": ""
+        "de": "Dieser Frachtcontainer hat zahllose Sprünge überstanden, bevor er auf eine auslaufende Flasche Kosmetik-Lösungsmittel traf. Sein Inhalt ist nun für seine Besitzperson deutlich leichter zugänglich."
     },
     "1066828": {
         "en": "Melted Cargo Container",
-        "de": ""
+        "de": "Melted Cargo Container"
     },
     "1067007": {
         "en": "HUD Scale",
+        "de": "HUD-Skalierung"
+    },
+    "1067505": {
+        "en": "Arkombine Industrial Sabotage Crate",
+        "de": ""
+    },
+    "1067506": {
+        "en": "This crate contains one random Arkombine Arisen SKIN for the Avalanche, Deluge, Torrent or Squall.",
+        "de": ""
+    },
+    "1067507": {
+        "en": "Arkombine Industrial Sabotage Crate",
+        "de": ""
+    },
+    "1067508": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.",
         "de": ""
     },
     "1067535": {
         "en": "Health Display",
-        "de": ""
+        "de": "Lebensanzeige"
     },
     "1067536": {
         "en": "Proportional",
-        "de": ""
+        "de": "Proportional"
     },
     "1067537": {
         "en": "Even",
-        "de": ""
+        "de": "Gleich"
     },
     "1067538": {
         "en": "Stacked",
+        "de": "Gestapelt"
+    },
+    "1068950": {
+        "en": "Arkombine Arisen",
+        "de": ""
+    },
+    "1068951": {
+        "en": "Arkombine Arisen",
+        "de": ""
+    },
+    "1068952": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "de": ""
+    },
+    "1068953": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "de": ""
+    },
+    "1068954": {
+        "en": "Squall Arkombine Arisen SKIN",
+        "de": ""
+    },
+    "1068955": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "de": ""
+    },
+    "1068956": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "de": ""
+    },
+    "1068957": {
+        "en": "Torrent Arkombine Arisen SKIN",
+        "de": ""
+    },
+    "1068958": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "de": ""
+    },
+    "1068959": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "de": ""
+    },
+    "1068960": {
+        "en": "Deluge Arkombine Arisen SKIN",
+        "de": ""
+    },
+    "1068961": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "de": ""
+    },
+    "1068962": {
+        "en": "The Arkombine is a splinter group of disillusioned clone soldiers. Betrayed by the nations they swore to serve they now seek independence and the means to undo what has been done to them. Their ranks are comprised of clone soldiers from all four of the major empires.\r\n\r\nWith the rise of the Deathless Circle and new cloning technology holding out the hope of healing the deepest psychological scars of the old warclones, and catapulting them to new heights, the Arkombine have gathered many old soldiers of the first and second generations of mercenary clones to their ranks. The Arkombine Arisen nanocoating is a dramatic and proud statement of the determination of all warclones to survive, prosper, and rise beyond the persecution and conflict inflicted on them by the imperialist ambitions and militarist adventurism of New Eden's empires and factions.",
+        "de": ""
+    },
+    "1068963": {
+        "en": "Avalanche Arkombine Arisen SKIN",
         "de": ""
     }
 }
