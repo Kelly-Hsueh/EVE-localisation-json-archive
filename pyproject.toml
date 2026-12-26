@@ -1,3 +1,10 @@
 [project]
 name = "eve-localisation-archive"
 requires-python = ">=3.11"
+
+[tool.ruff]
+# The top-level changelog/ data directory would otherwise shadow changelog.py
+src = ["scripts"]
+
+[tool.ruff.lint]
+extend-select = ["E", "W", "I", "UP", "B", "SIM"]

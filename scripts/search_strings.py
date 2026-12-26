@@ -1,5 +1,5 @@
 """
-search_strings.py – Search EVE localisation JSON for a keyword and export matches to TSV.
+search_strings.py – Search EVE localisation JSON by keyword and export matches to TSV.
 
 Scans latest/{server}/{lang}.json files and finds entries whose text (in any
 selected language, or a specific one) matches the given keyword.  Matches are
@@ -149,11 +149,10 @@ def write_tsv(path: Path, langs: list[str], rows: list[dict]) -> None:
     fieldnames = ["messageID"] + langs
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write("\t".join(fieldnames) + "\n")
-        for row in rows:
-            f.write(
-                "\t".join(_tsv_safe(str(row.get(field, ""))) for field in fieldnames)
-                + "\n"
-            )
+        f.writelines(
+            "\t".join(_tsv_safe(str(row.get(field, ""))) for field in fieldnames) + "\n"
+            for row in rows
+        )
 
 
 def main() -> None:

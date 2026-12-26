@@ -26,18 +26,14 @@ import sys
 import tempfile
 from collections.abc import Iterator
 from contextlib import contextmanager
-from datetime import date
+from datetime import UTC, datetime
 from pathlib import Path
 
-# Make sure sibling scripts are importable regardless of cwd
-SCRIPTS_DIR = Path(__file__).resolve().parent
-sys.path.insert(0, str(SCRIPTS_DIR))
-
+import changelog as changelog_module
 import fetch as fetch_module
 import merge as merge_module
-import changelog as changelog_module
 
-ROOT = SCRIPTS_DIR.parent
+ROOT = Path(__file__).resolve().parent.parent
 LATEST_DIR = ROOT / "latest"
 
 
@@ -83,9 +79,10 @@ def update_archive(server: str, build: int, changed: dict, old_json_dir: Path) -
     # whose own pickle didn't change this run - otherwise English drift
     # piles up silently until that language's pickle finally changes, and
     # the whole backlog shows up as that language's build.
-    if "en" in exported:
-        if synced := merge_module.sync_stale_en_fields(server, set(exported)):
-            print(f"[{server}] Synced stale 'en' fields for: {synced}")
+    if "en" in exported and (
+        synced := merge_module.sync_stale_en_fields(server, set(exported))
+    ):
+        print(f"[{server}] Synced stale 'en' fields for: {synced}")
 
     _, md, diffs = changelog_module.generate_changelog(
         server, build, list(changed), old_json_dir=old_json_dir
@@ -95,7 +92,7 @@ def update_archive(server: str, build: int, changed: dict, old_json_dir: Path) -
         return
 
     archive_path = changelog_module.archive_build_changelog(
-        server, build, date.today(), md, diffs
+        server, build, datetime.now(UTC).date(), md, diffs
     )
     print(f"[{server}] Archived changelog → {archive_path}")
 

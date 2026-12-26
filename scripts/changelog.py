@@ -7,7 +7,7 @@ together, with EN shown once.  Smart diff collapses unchanged lines with […].
 
 import difflib
 import json
-from datetime import date
+from datetime import UTC, date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -63,7 +63,7 @@ def _single_line_diff(old: str, new: str) -> str:
     Uses [...] to elide long unchanged prefix/suffix.
     """
     pfx_len = 0
-    for a, b in zip(old, new):
+    for a, b in zip(old, new, strict=False):
         if a == b:
             pfx_len += 1
         else:
@@ -538,7 +538,7 @@ if __name__ == "__main__":
         out_path.write_text(md, encoding="utf-8")
         print(f"Wrote {out_path}")
         archive_path = archive_build_changelog(
-            args.server.upper(), args.build, date.today(), md, diffs
+            args.server.upper(), args.build, datetime.now(UTC).date(), md, diffs
         )
         print(f"Archived → {archive_path}")
     else:

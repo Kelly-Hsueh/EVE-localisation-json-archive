@@ -1,0 +1,29 @@
+name: Lint
+
+on:
+  push:
+    paths: &paths
+      - "scripts/**"
+      - "pyproject.toml"
+      - ".github/workflows/lint.yml"
+  pull_request:
+    paths: *paths
+
+permissions:
+  contents: read
+
+jobs:
+  ruff:
+    name: Ruff
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts
+
+      - name: Check lint
+        run: pipx run ruff==0.16.9 check --output-format=github .
+
+      - name: Check formatting
+        run: pipx run ruff==0.16.9 format --check .
