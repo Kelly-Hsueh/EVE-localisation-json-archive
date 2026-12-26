@@ -96,6 +96,8 @@ GitHub Releases are tagged `tq-{build}` or `sisi-{build}` and contain:
 - `{lang}_{build}.json`: one file for each language that changed in that build
 - `changes_{build}.md`: the detailed diff
 
+If publishing fails, the next workflow run retries it, as long as no newer build has replaced it.
+
 A release does not necessarily include every language. For a complete current set, use `latest/`.
 
 ## Searching strings
@@ -125,11 +127,12 @@ pip install -r requirements.txt
 python scripts/run.py TQ               # one server
 python scripts/run.py TQ SISI          # both servers
 python scripts/run.py TQ SISI --force  # re-download all languages
+python scripts/release.py TQ           # publish the newest build if missing
 ```
 
-The pipeline modifies `latest/`, `state/` and the changelogs in your working copy. It creates a GitHub Release only if both `GITHUB_TOKEN` and `GITHUB_REPO` are set, so leave them unset for local testing.
+The pipeline modifies `latest/`, `state/` and the changelogs in your working copy. `run.py` does not publish anything. `release.py` needs `GITHUB_TOKEN` and `GITHUB_REPO`; run it only after the changes are pushed.
 
-If a run fails after downloading, run it again with `--force`: the build state may already have been updated.
+`state/` is updated only after a server is processed successfully. If a run fails, `latest/` and the changelog index are restored, so you can simply run it again.
 
 ## Repository layout
 
@@ -138,12 +141,11 @@ latest/{tq,sisi}/     current JSON files
 changelog/{tq,sisi}/  per-build changelogs, grouped by quarter
 state/                last processed build numbers and file hashes
 scripts/
-├── run.py              orchestrates fetch → merge → changelog → release
+├── run.py              orchestrates fetch → merge → changelog
 ├── fetch.py            downloads changed pickles from the EVE CDN
 ├── merge.py            exports merged language JSON
 ├── changelog.py        generates Markdown changelogs
-├── release.py          creates GitHub Releases and uploads assets
-├── create_release.py   creates the deferred release after push
+├── release.py          publishes the GitHub Release after push
 └── search_strings.py   searches strings and exports TSV
 .github/workflows/localisation.yml   daily GitHub Actions workflow
 ```

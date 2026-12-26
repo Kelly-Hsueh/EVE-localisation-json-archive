@@ -20,5 +20,4 @@ wheels/
 # Temporary files
 tempCodeRunnerFile.py
 pickles/
-state/*-pending-release.json
 changes_*.md

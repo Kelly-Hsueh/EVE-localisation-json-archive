@@ -8,6 +8,9 @@ Flow per server:
   4. Compare hashes against state/{server}-hashes.json
   5. Download only languages whose hash changed
   6. Return metadata for downstream steps
+
+fetch_server() never writes state.  The caller must call save_state() once
+it has successfully processed the result.
 """
 
 import json
@@ -24,8 +27,6 @@ import requests
 BASE_BINARY = "https://binaries.eveonline.com"
 BASE_RESOURCE = "https://resources.eveonline.com"
 
-LANGUAGES = ["de", "en-us", "fr", "ja", "ko", "ru", "zh", "es", "it"]
-
 ROOT = Path(__file__).resolve().parent.parent
 STATE_DIR = ROOT / "state"
 PICKLES_DIR = ROOT / "pickles"
@@ -38,30 +39,18 @@ SESSION.headers["User-Agent"] = "eve-localization-archive/1.0"
 # ---------------------------------------------------------------------------
 
 
-def get_json(url: str) -> dict:
-    r = SESSION.get(url, timeout=30)
+def _get(url: str, timeout: int = 30) -> requests.Response:
+    r = SESSION.get(url, timeout=timeout)
     r.raise_for_status()
-    return r.json()
-
-
-def get_text(url: str) -> str:
-    r = SESSION.get(url, timeout=30)
-    r.raise_for_status()
-    return r.text
-
-
-def get_bytes(url: str) -> bytes:
-    r = SESSION.get(url, timeout=60, stream=True)
-    r.raise_for_status()
-    return r.content
+    return r
 
 
 def _download_pickle(server: str, lang: str, info: dict) -> Path:
-    """Download one language's pickle to pickles/{server}/ and return its path."""
+    """Download one language's pickle to pickles/{server}/ and return path."""
     download_url = f"{BASE_RESOURCE}/{info['download_path']}"
-    data = get_bytes(download_url)
-    filename = info["resource_path"].split("/")[
-        -1]  # localization_fsd_{lang}.pickle
+    data = _get(download_url, timeout=60).content
+    # localization_fsd_{lang}.pickle
+    filename = info["resource_path"].split("/")[-1]
 
     out_dir = PICKLES_DIR / server.lower()
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -78,7 +67,7 @@ def _download_pickle(server: str, lang: str, info: dict) -> Path:
 
 
 def get_build(server: str) -> int:
-    data = get_json(f"{BASE_BINARY}/eveclient_{server}.json")
+    data = _get(f"{BASE_BINARY}/eveclient_{server}.json").json()
     return int(data["build"])
 
 
@@ -88,12 +77,11 @@ def get_build(server: str) -> int:
 
 
 def get_resfileindex_url(build: int) -> str:
-    """Parse eveonline_{build}.txt and return the resfileindex download URL."""
-    manifest_url = f"{BASE_BINARY}/eveonline_{build}.txt"
-    text = get_text(manifest_url)
+    """Parse eveonline_{build}.txt and return the resfileindex URL."""
+    text = _get(f"{BASE_BINARY}/eveonline_{build}.txt").text
     for line in text.splitlines():
         if line.startswith("app:/resfileindex.txt"):
-            # format: app:/resfileindex.txt,<download_path>,<hash>,<size1>,<size2>
+            # app:/resfileindex.txt,<download_path>,<hash>,<size1>,<size2>
             parts = line.strip().split(",")
             if len(parts) >= 2:
                 return f"{BASE_BINARY}/{parts[1]}"
@@ -101,8 +89,9 @@ def get_resfileindex_url(build: int) -> str:
         f"app:/resfileindex.txt entry not found in build manifest {build}")
 
 
-# Language codes that appear in the resfileindex but are NOT real localisations.
-# "main" is a known internal entry; add others here if they appear in future builds.
+# Language codes that appear in the resfileindex but are NOT real
+# localisations.  "main" is a known internal entry; add others here if they
+# appear in future builds.
 _NON_LANGUAGE_ENTRIES = frozenset({"main"})
 
 
@@ -111,9 +100,9 @@ def parse_resfileindex(content: str) -> dict[str, dict]:
     Return a dict keyed by language code, e.g. "zh", with values:
       { "resource_path": str, "download_path": str, "hash": str }
 
-    Entries whose language code is in _NON_LANGUAGE_ENTRIES are silently skipped.
-    Any other unrecognised code is warned about but still included so new CCP
-    languages are not silently dropped.
+    Entries whose language code is in _NON_LANGUAGE_ENTRIES are skipped with
+    a warning.  Any other code is included, so new CCP languages are not
+    silently dropped.
     """
     entries = {}
     pattern = re.compile(
@@ -126,16 +115,15 @@ def parse_resfileindex(content: str) -> dict[str, dict]:
             lang = m[1].lower()
             if lang in _NON_LANGUAGE_ENTRIES:
                 print(
-                    f"\033[31m[WARNING] Skipping non-language entry: {lang}\033[0m",
+                    "\033[31m[WARNING] Skipping non-language entry: "
+                    f"{lang}\033[0m",
                     file=sys.stderr)
                 continue
-            download_path = m[2]
-            content_hash = m[3]
-            resource_path = f"res:/localizationfsd/localization_fsd_{lang}.pickle"
             entries[lang] = {
-                "resource_path": resource_path,
-                "download_path": download_path,
-                "hash": content_hash,
+                "resource_path":
+                f"res:/localizationfsd/localization_fsd_{lang}.pickle",
+                "download_path": m[2],
+                "hash": m[3],
             }
     return entries
 
@@ -145,26 +133,29 @@ def parse_resfileindex(content: str) -> dict[str, dict]:
 # ---------------------------------------------------------------------------
 
 
+def _hashes_path(server: str) -> Path:
+    return STATE_DIR / f"{server.lower()}-hashes.json"
+
+
+def _build_path(server: str) -> Path:
+    return STATE_DIR / f"{server.lower()}-build.txt"
+
+
 def load_state_hashes(server: str) -> dict[str, str]:
-    path = STATE_DIR / f"{server.lower()}-hashes.json"
+    path = _hashes_path(server)
     return json.loads(path.read_text()) if path.exists() else {}
 
 
 def load_state_build(server: str) -> int | None:
-    path = STATE_DIR / f"{server.lower()}-build.txt"
+    path = _build_path(server)
     return int(path.read_text().strip()) if path.exists() else None
 
 
-def save_state_hashes(server: str, hashes: dict[str, str]) -> None:
+def save_state(server: str, build: int, hashes: dict[str, str]) -> None:
+    """Record *build* and *hashes* as successfully processed."""
     STATE_DIR.mkdir(parents=True, exist_ok=True)
-    path = STATE_DIR / f"{server.lower()}-hashes.json"
-    path.write_text(json.dumps(hashes, indent=2))
-
-
-def save_state_build(server: str, build: int) -> None:
-    STATE_DIR.mkdir(parents=True, exist_ok=True)
-    path = STATE_DIR / f"{server.lower()}-build.txt"
-    path.write_text(str(build))
+    _hashes_path(server).write_text(json.dumps(hashes, indent=2))
+    _build_path(server).write_text(str(build))
 
 
 # ---------------------------------------------------------------------------
@@ -189,28 +180,23 @@ def fetch_server(server: str, force: bool = False) -> dict:
     build = get_build(server)
     print(f"[{server}] Build: {build}")
 
-    prev_build = load_state_build(server)
     prev_hashes = load_state_hashes(server)
 
-    if not force and prev_build == build:
+    if not force and load_state_build(server) == build:
         print(f"[{server}] Build {build} unchanged, skipping.")
         return {
             "server": server,
             "build": build,
             "changed": {},
-            "all_hashes": prev_hashes
+            "all_hashes": prev_hashes,
         }
 
     print(f"[{server}] Fetching resfileindex for build {build}...")
-    resfileindex_url = get_resfileindex_url(build)
-    resfileindex_content = get_text(resfileindex_url)
-    entries = parse_resfileindex(resfileindex_content)
+    entries = parse_resfileindex(_get(get_resfileindex_url(build)).text)
 
     print(f"[{server}] Found {len(entries)} localisation entries.")
 
     changed = {}
-    new_hashes = {lang: info["hash"] for lang, info in entries.items()}
-
     for lang, info in entries.items():
         new_hash = info["hash"]
         old_hash = prev_hashes.get(lang)
@@ -219,34 +205,26 @@ def fetch_server(server: str, force: bool = False) -> dict:
             print(f"[{server}] {lang}: hash unchanged, skipping.")
             continue
 
-        print(
-            f"[{server}] {lang}: hash changed ({old_hash} → {new_hash}), downloading..."
-        )
+        print(f"[{server}] {lang}: hash changed "
+              f"({old_hash} → {new_hash}), downloading...")
         pickle_path = _download_pickle(server, lang, info)
         changed[lang] = {"pickle_path": pickle_path, "hash": new_hash}
 
-# merge.py needs the en-us pickle on disk as the base text for every
-# other language's merge, even when en-us's own hash is unchanged.
-# Pickles aren't persisted between runner runs (pickles/ is gitignored,
-# each run starts from a clean checkout), so if en-us wasn't already
-# downloaded above this run, fetch it now purely as a merge dependency.
-# It's deliberately kept out of `changed` so it isn't reported as a
-# real content change or picked up by the changelog/release steps.
-
+    # merge.py needs the en-us pickle on disk as the base text for every
+    # other language, even when en-us itself is unchanged.  pickles/ is not
+    # persisted between runner runs, so fetch it as a merge dependency.  It
+    # is deliberately kept out of `changed` so it isn't reported as a change.
     if changed and "en-us" not in changed and "en-us" in entries:
         print(f"[{server}] en-us: hash unchanged, but downloading anyway "
               "(required as merge base for other changed languages)...")
         _download_pickle(server, "en-us", entries["en-us"])
 
-    # Persist state
-    save_state_build(server, build)
-    save_state_hashes(server, new_hashes)
-
     return {
         "server": server,
         "build": build,
         "changed": changed,
-        "all_hashes": new_hashes,
+        "all_hashes": {lang: info["hash"]
+                       for lang, info in entries.items()},
     }
 
 
@@ -258,7 +236,8 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser(
-        description="Fetch EVE localisation pickles.")
+        description="Download changed EVE localisation pickles "
+        "(does not update state/).")
     parser.add_argument("server", choices=["TQ", "SISI", "tq", "sisi"])
     parser.add_argument("--force",
                         action="store_true",
@@ -268,14 +247,14 @@ if __name__ == "__main__":
     result = fetch_server(args.server.upper(), force=args.force)
     print(
         json.dumps(
-            {
-                k: (str(v) if isinstance(v, Path) else v)
-                for k, v in result.items() if k != "changed"
-            },
+            {k: v
+             for k, v in result.items() if k != "changed"},
             indent=2,
         ))
     if result["changed"]:
-        msg = f"\033[32m[SUCCESS] Changed languages: {list(result['changed'].keys())}\033[0m"
-        print(msg, file=sys.stderr)
+        print(
+            "\033[32m[SUCCESS] Changed languages: "
+            f"{list(result['changed'])}\033[0m",
+            file=sys.stderr)
     else:
         print("\033[33m[NOTICE] No languages changed.\033[0m", file=sys.stderr)

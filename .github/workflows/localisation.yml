@@ -61,6 +61,14 @@ jobs:
             scripts
             state
 
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+
+      - name: Install dependencies
+        run: pip install requests
+
       - name: Check build
         id: build
         run: |
@@ -71,21 +79,29 @@ jobs:
             echo "needed=true" >> "$GITHUB_OUTPUT"
           fi
 
+      # Detects a release that failed on an earlier run
+      - name: Check release
+        id: release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPO: ${{ github.repository }}
+        run: python scripts/release.py "${{ matrix.server }}" --check >> "$GITHUB_OUTPUT"
+
       - name: Checkout server data
-        if: steps.build.outputs.needed == 'true'
+        if: steps.build.outputs.needed == 'true' || steps.release.outputs.missing == 'true'
         run: |
           SERVER_LOWER=$(echo "${{ matrix.server }}" | tr '[:upper:]' '[:lower:]')
           git sparse-checkout add "latest/${SERVER_LOWER}" "changelog/${SERVER_LOWER}"
 
-      - name: Set up Python
-        uses: actions/setup-python@v6
-        if: steps.build.outputs.needed == 'true'
-        with:
-          python-version: "3.14"
-
-      - name: Install dependencies
-        if: steps.build.outputs.needed == 'true'
-        run: pip install requests
+      # Must run before the pipeline overwrites latest/
+      - name: Create missing release
+        id: backfill
+        if: steps.release.outputs.missing == 'true'
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPO: ${{ github.repository }}
+        run: python scripts/release.py "${{ matrix.server }}"
 
       - name: Run localisation pipeline
         if: steps.build.outputs.needed == 'true'
@@ -94,21 +110,22 @@ jobs:
           if [ "${{ github.event.inputs.force }}" = "true" ]; then
             FORCE_FLAG="--force"
           fi
-          # --no-release: defer release creation until after commit+push
-          python scripts/run.py "${{ matrix.server }}" --no-release $FORCE_FLAG
+          python scripts/run.py "${{ matrix.server }}" $FORCE_FLAG
 
       - name: Check for changes
         id: changes
         if: steps.build.outputs.needed == 'true'
         run: |
           SERVER_LOWER=$(echo "${{ matrix.server }}" | tr '[:upper:]' '[:lower:]')
-          git add \
-            "latest/${SERVER_LOWER}/" \
+          # One at a time: a single missing path would make git add stage nothing
+          for path in \
+            "latest/${SERVER_LOWER}" \
             "state/${SERVER_LOWER}-build.txt" \
             "state/${SERVER_LOWER}-hashes.json" \
             "CHANGELOG_${{ matrix.server }}.md" \
-            "changelog/${SERVER_LOWER}/" \
-            2>/dev/null || true
+            "changelog/${SERVER_LOWER}"; do
+            if [ -e "$path" ]; then git add "$path"; fi
+          done
           if git diff --cached --quiet; then
             echo "has_changes=false" >> "$GITHUB_OUTPUT"
             echo "No changes detected."
@@ -155,11 +172,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPO: ${{ github.repository }}
-        run: |
-          SERVER_LOWER=$(echo "${{ matrix.server }}" | tr '[:upper:]' '[:lower:]')
-          META="state/${SERVER_LOWER}-pending-release.json"
-          if [ -f "$META" ]; then
-            python scripts/create_release.py "$META"
-          else
-            echo "No pending release metadata found (no localisation changes)."
-          fi
+        run: python scripts/release.py "${{ matrix.server }}"
+
+      - name: Report failed backfill
+        if: steps.backfill.outcome == 'failure'
+        run: exit 1
