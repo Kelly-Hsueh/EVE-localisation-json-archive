@@ -2,50 +2,76 @@
 
 # EVE Localisation Archive
 
-Automated archive of EVE Online localisation data for Tranquility (TQ) and Singularity (SISI).
+Automated daily archive of EVE Online localisation data for Tranquility (TQ) and Singularity (SISI), published as per-language JSON with per-build changelogs.
 
-## Structure
+Languages: `de`, `en`, `es`, `fr`, `it`, `ja`, `ko`, `ru`, `zh`.
 
-```
-latest/
-├── tq/          ← current JSON files for TQ (zh.json, ja.json, …)
-└── sisi/        ← current JSON files for SISI
+## Getting the data
 
-state/
-├── tq-build.txt        ← last processed TQ build number
-├── sisi-build.txt      ← last processed SISI build number
-├── tq-hashes.json      ← last known localisation hashes for TQ
-└── sisi-hashes.json    ← last known localisation hashes for SISI
+The current files are large (about 70 MB per language file on average), and the history is much larger. A full clone downloaded about 1.3 GiB as of December 2026, so pick the option that matches what you need.
 
-changelog/
-├── tq/
-│   └── {year}-Q{quarter}/
-│       └── {build}.md  ← full summary + Details for that build
-└── sisi/
-    └── {year}-Q{quarter}/
-        └── {build}.md
+| You need | Use |
+|----------|-----|
+| One or two language files | [Direct download](#direct-download) |
+| The latest data, no history | [Shallow clone](#shallow-clone) |
+| To change code or browse history | [Partial clone](#partial-clone) |
 
-scripts/
-├── fetch.py            ← download pickles from EVE CDN
-├── merge.py            ← export merged language JSON files
-├── changelog.py        ← generate Markdown changelogs
-├── release.py          ← create GitHub Releases with assets
-├── create_release.py   ← create release from deferred metadata (post-push)
-├── run.py              ← orchestrator (fetch → merge → changelog → release)
-└── search_strings.py   ← search localisation strings by keyword, export to CSV
+### Direct download
 
-.github/workflows/
-└── localisation.yml    ← daily GitHub Actions workflow
+No Git required. Replace `tq` and `zh` with the server and language you want:
 
-CHANGELOG_TQ.md        ← TQ changelog index (one row per build, links into changelog/tq/)
-CHANGELOG_SISI.md      ← SISI changelog index (one row per build, links into changelog/sisi/)
+```bash
+curl --compressed -fLO https://raw.githubusercontent.com/Kelly-Hsueh/EVE-localisation-json-archive/main/latest/tq/zh.json
 ```
 
-Each build's full changelog (Summary table + per-MessageID Details) is archived to its own file under `changelog/{server}/{year}-Q{quarter}/{build}.md`, bucketed by quarter so no single directory accumulates too many files. `CHANGELOG_TQ.md` / `CHANGELOG_SISI.md` stay a lightweight index — one table row per build linking out to the full file — so they load quickly regardless of how much history accumulates. Full details remain plain text under `changelog/`, so any editor's workspace search finds them directly.
+Run the same command again to update.
 
-## JSON Format
+### Shallow clone
 
-Each `latest/{server}/{lang}.json` file contains entries keyed by MessageID:
+```bash
+git clone --depth=1 https://github.com/Kelly-Hsueh/EVE-localisation-json-archive.git
+```
+
+To update, fetch and reset instead of pulling:
+
+```bash
+git fetch --depth=1 origin main
+git reset --hard origin/main
+```
+
+> [!WARNING]
+> `git reset --hard` discards local commits and changes to tracked files. Use this only for a read-only copy.
+
+Old objects are not removed immediately. To reclaim disk space:
+
+```bash
+git reflog expire --expire=now --all
+git gc --prune=now
+```
+
+### Partial clone
+
+Keeps the full commit history, but downloads old file contents only when needed:
+
+```bash
+git clone --filter=blob:none https://github.com/Kelly-Hsueh/EVE-localisation-json-archive.git
+```
+
+Update with `git pull` as usual. Commands that read old file contents, such as `git log -p` or `git blame`, need a network connection the first time.
+
+### One server only
+
+Add `--sparse` to either clone command, then choose the directories. Root files are always included.
+
+```bash
+git clone --depth=1 --filter=blob:none --sparse https://github.com/Kelly-Hsueh/EVE-localisation-json-archive.git
+cd EVE-localisation-json-archive
+git sparse-checkout set scripts latest/tq changelog/tq
+```
+
+## JSON format
+
+Each `latest/{server}/{lang}.json` file is keyed by MessageID, with the English source next to the translation:
 
 ```json
 {
@@ -56,57 +82,71 @@ Each `latest/{server}/{lang}.json` file contains entries keyed by MessageID:
 }
 ```
 
-English-only (`en.json`) uses a single field:
+`en.json` has the `en` field only.
 
-```json
-{
-    "123456": {
-        "en": "Warp to selected location"
-    }
-}
-```
+## Changelogs
 
-## Release Assets
+- `CHANGELOG_TQ.md` and `CHANGELOG_SISI.md` are indexes with one row per build.
+- Full details for each build are in `changelog/{server}/{year}-Q{quarter}/{build}.md`.
+
+## Releases
 
 GitHub Releases are tagged `tq-{build}` or `sisi-{build}` and contain:
 
-- `{lang}_{build}.json` – one file per changed language
-- `changes_{build}.md` – detailed diff for that build
+- `{lang}_{build}.json`: one file for each language that changed in that build
+- `changes_{build}.md`: the detailed diff
 
-## Local Usage
+A release does not necessarily include every language. For a complete current set, use `latest/`.
 
-> [!IMPORTANT]
-> Requires Python 3.11 or later.
+## Searching strings
+
+`search_strings.py` searches the local JSON files and exports matches to TSV. It needs only the Python standard library.
+
+```bash
+# Case-insensitive substring match in all languages
+python scripts/search_strings.py TQ "warp"
+
+# Regex match in Chinese text only
+python scripts/search_strings.py TQ "跃迁.*启动" --regex --lang zh
+
+# Case-sensitive match with a custom output path
+python scripts/search_strings.py SISI "Warp" --case-sensitive -o warp_strings.tsv
+```
+
+The output has a `messageID` column followed by one column per language. Tabs and line breaks inside game text are written as `\t`, `\n` and `\r`.
+
+## Running the pipeline
+
+Requires Python 3.11 or later.
 
 ```bash
 pip install -r requirements.txt
 
-# Check and archive TQ
-python scripts/run.py TQ
-
-# Check and archive SISI
-python scripts/run.py SISI
-
-# Force re-download everything
-python scripts/run.py TQ SISI --force
+python scripts/run.py TQ               # one server
+python scripts/run.py TQ SISI          # both servers
+python scripts/run.py TQ SISI --force  # re-download all languages
 ```
 
-### Searching strings
+The pipeline modifies `latest/`, `state/` and the changelogs in your working copy. It creates a GitHub Release only if both `GITHUB_TOKEN` and `GITHUB_REPO` are set, so leave them unset for local testing.
 
-`search_strings.py` searches the archived JSON for a keyword and exports matching entries to CSV.
+If a run fails after downloading, run it again with `--force`: the build state may already have been updated.
 
-```bash
-# Plain substring match across all languages, TQ server
-python scripts/search_strings.py TQ "warp"
+## Repository layout
 
-# Regex match, search only ZH columns
-python scripts/search_strings.py TQ "跃迁.*启动" --regex --lang zh
-
-# Search SISI, case-sensitive, custom output path
-python scripts/search_strings.py SISI "Warp" --case-sensitive -o cyno_strings.csv
 ```
-
-Output CSV columns: `message_id`, then one column per language present on disk (`en`, `de`, `es`, `fr`, `it`, `ja`, `ko`, `ru`, `zh`).
+latest/{tq,sisi}/     current JSON files
+changelog/{tq,sisi}/  per-build changelogs, grouped by quarter
+state/                last processed build numbers and file hashes
+scripts/
+├── run.py              orchestrates fetch → merge → changelog → release
+├── fetch.py            downloads changed pickles from the EVE CDN
+├── merge.py            exports merged language JSON
+├── changelog.py        generates Markdown changelogs
+├── release.py          creates GitHub Releases and uploads assets
+├── create_release.py   creates the deferred release after push
+└── search_strings.py   searches strings and exports TSV
+.github/workflows/localisation.yml   daily GitHub Actions workflow
+```
 
 ## Acknowledgements
 
