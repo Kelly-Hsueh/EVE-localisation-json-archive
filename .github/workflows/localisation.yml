@@ -56,16 +56,39 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            scripts
+            state
+
+      - name: Check build
+        id: build
+        run: |
+          SERVER_LOWER=$(echo "${{ matrix.server }}" | tr '[:upper:]' '[:lower:]')
+          REMOTE=$(curl -fsS "https://binaries.eveonline.com/eveclient_${{ matrix.server }}.json" | jq -r .build)
+          LOCAL=$(cat "state/${SERVER_LOWER}-build.txt" 2>/dev/null || true)
+          if [ "$REMOTE" != "$LOCAL" ] || [ "${{ github.event.inputs.force }}" = "true" ]; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout server data
+        if: steps.build.outputs.needed == 'true'
+        run: |
+          SERVER_LOWER=$(echo "${{ matrix.server }}" | tr '[:upper:]' '[:lower:]')
+          git sparse-checkout add "latest/${SERVER_LOWER}" "changelog/${SERVER_LOWER}"
 
       - name: Set up Python
         uses: actions/setup-python@v6
+        if: steps.build.outputs.needed == 'true'
         with:
           python-version: "3.14"
 
       - name: Install dependencies
+        if: steps.build.outputs.needed == 'true'
         run: pip install requests
 
       - name: Run localisation pipeline
+        if: steps.build.outputs.needed == 'true'
         run: |
           FORCE_FLAG=""
           if [ "${{ github.event.inputs.force }}" = "true" ]; then
@@ -76,6 +99,7 @@ jobs:
 
       - name: Check for changes
         id: changes
+        if: steps.build.outputs.needed == 'true'
         run: |
           SERVER_LOWER=$(echo "${{ matrix.server }}" | tr '[:upper:]' '[:lower:]')
           git add \
