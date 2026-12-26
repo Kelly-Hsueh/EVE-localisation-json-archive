@@ -78,47 +78,41 @@ def _single_line_diff(old: str, new: str) -> str:
             break
 
     prefix = old[:pfx_len]
-    suffix = old[len(old) - sfx_len:] if sfx_len else ""
-    old_mid = old[pfx_len:len(old) - sfx_len if sfx_len else len(old)]
-    new_mid = new[pfx_len:len(new) - sfx_len if sfx_len else len(new)]
+    suffix = old[len(old) - sfx_len :] if sfx_len else ""
+    old_mid = old[pfx_len : len(old) - sfx_len if sfx_len else len(old)]
+    new_mid = new[pfx_len : len(new) - sfx_len if sfx_len else len(new)]
 
-    pfx_disp = f"[…]{prefix[-CHAR_CONTEXT:]}" if len(
-        prefix) > CHAR_CONTEXT else prefix
-    sfx_disp = f"{suffix[:CHAR_CONTEXT]}[…]" if len(
-        suffix) > CHAR_CONTEXT else suffix
+    pfx_disp = f"[…]{prefix[-CHAR_CONTEXT:]}" if len(prefix) > CHAR_CONTEXT else prefix
+    sfx_disp = f"{suffix[:CHAR_CONTEXT]}[…]" if len(suffix) > CHAR_CONTEXT else suffix
 
     return f"- {pfx_disp}{old_mid}{sfx_disp}\n+ {pfx_disp}{new_mid}{sfx_disp}"
 
 
-def _equal_block_lines(old_lines: list[str], i1: int, i2: int, is_first: bool,
-                       is_last: bool) -> list[str]:
+def _equal_block_lines(
+    old_lines: list[str], i1: int, i2: int, is_first: bool, is_last: bool
+) -> list[str]:
     """Context lines for one equal opcode block, with […] collapsing."""
     n = i2 - i1
     if n <= CONTEXT_LINES * 2:
         return [f"  {line}" for line in old_lines[i1:i2]]
     out = []
     if not is_first:
-        out.extend(f"  {line}" for line in old_lines[i1:i1 + CONTEXT_LINES])
+        out.extend(f"  {line}" for line in old_lines[i1 : i1 + CONTEXT_LINES])
     out.append("[…]")
     if not is_last:
-        out.extend(f"  {line}" for line in old_lines[i2 - CONTEXT_LINES:i2])
+        out.extend(f"  {line}" for line in old_lines[i2 - CONTEXT_LINES : i2])
     return out
 
 
-def _multiline_diff_lines(old_lines: list[str],
-                          new_lines: list[str]) -> list[str]:
+def _multiline_diff_lines(old_lines: list[str], new_lines: list[str]) -> list[str]:
     """Unified diff lines with […] collapsing of unchanged sections."""
-    matcher = difflib.SequenceMatcher(None,
-                                      old_lines,
-                                      new_lines,
-                                      autojunk=False)
+    matcher = difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False)
     opcodes = list(matcher.get_opcodes())
     n_ops = len(opcodes)
     result = []
     for i, (tag, i1, i2, j1, j2) in enumerate(opcodes):
         if tag == "equal":
-            result.extend(
-                _equal_block_lines(old_lines, i1, i2, i == 0, i == n_ops - 1))
+            result.extend(_equal_block_lines(old_lines, i1, i2, i == 0, i == n_ops - 1))
         elif tag in ("replace", "delete"):
             result.extend(f"- {line}" for line in old_lines[i1:i2])
             if tag == "replace":
@@ -193,12 +187,7 @@ def compute_diff(old: dict, new: dict, lang: str) -> dict:
                 src_mod[msg_id] = {"old": o, "new": n}
             else:
                 tr_mod[msg_id] = {"old": o, "new": n}
-    return {
-        "added": added,
-        "removed": removed,
-        "src_mod": src_mod,
-        "tr_mod": tr_mod
-    }
+    return {"added": added, "removed": removed, "src_mod": src_mod, "tr_mod": tr_mod}
 
 
 # ---------------------------------------------------------------------------
@@ -238,7 +227,7 @@ def pivot_diffs(diffs: dict) -> dict:
                 m["langs"][lang] = {
                     "type": "added",
                     "tr_old": "",
-                    "tr_new": entry.get(lang, "")
+                    "tr_new": entry.get(lang, ""),
                 }
 
         for msg_id, entry in d["removed"].items():
@@ -248,7 +237,7 @@ def pivot_diffs(diffs: dict) -> dict:
                 m["langs"][lang] = {
                     "type": "removed",
                     "tr_old": entry.get(lang, ""),
-                    "tr_new": ""
+                    "tr_new": "",
                 }
 
         for msg_id, data in d["src_mod"].items():
@@ -367,8 +356,10 @@ def _summary_row(lang: str, d: dict) -> str:
 
 def _render_summary(build: int, diffs: dict) -> str:
     rows = [_summary_row(lang, d) for lang, d in sorted(diffs.items())]
-    table = ("| Language | Added | Modified | Removed |\n"
-             "|----------|-------|----------|---------|\n" + "\n".join(rows))
+    table = (
+        "| Language | Added | Modified | Removed |\n"
+        "|----------|-------|----------|---------|\n" + "\n".join(rows)
+    )
     return f"# Build {build}\n\n## Summary\n\n{table}\n"
 
 
@@ -420,16 +411,17 @@ def _quarter_bucket(d: date) -> str:
 
 
 def _index_header(server_lower: str) -> str:
-    return ("# Changelog Index\n\n"
-            f"Full per-build details live under `changelog/{server_lower}/`. "
-            "This file is a lightweight index — open the linked file for "
-            "the complete diff of a given build.\n\n"
-            "| Date | Build | Added | Modified | Removed |\n" + _INDEX_SEP)
+    return (
+        "# Changelog Index\n\n"
+        f"Full per-build details live under `changelog/{server_lower}/`. "
+        "This file is a lightweight index — open the linked file for "
+        "the complete diff of a given build.\n\n"
+        "| Date | Build | Added | Modified | Removed |\n" + _INDEX_SEP
+    )
 
 
 def _prepend_index_row(index_path: Path, server_lower: str, row: str) -> None:
-    existing = index_path.read_text(
-        encoding="utf-8") if index_path.exists() else ""
+    existing = index_path.read_text(encoding="utf-8") if index_path.exists() else ""
     if _INDEX_SEP in existing:
         head, _, body = existing.partition(_INDEX_SEP)
         new_content = head + _INDEX_SEP + row + body
@@ -439,8 +431,9 @@ def _prepend_index_row(index_path: Path, server_lower: str, row: str) -> None:
     index_path.write_text(new_content, encoding="utf-8")
 
 
-def archive_build_changelog(server: str, build: int, build_date: date, md: str,
-                            diffs: dict) -> Path:
+def archive_build_changelog(
+    server: str, build: int, build_date: date, md: str, diffs: dict
+) -> Path:
     """
     Write *md* (summary + full Details for this build) to
     changelog/{server}/{year}-Qn}/{build}.md, then prepend a one-line
@@ -457,12 +450,13 @@ def archive_build_changelog(server: str, build: int, build_date: date, md: str,
     per_msg = pivot_diffs(diffs)
     added = sum(m["primary"] == "added" for m in per_msg.values())
     removed = sum(m["primary"] == "removed" for m in per_msg.values())
-    modified = sum(m["primary"] in ("src_mod", "tr_mod")
-                   for m in per_msg.values())
+    modified = sum(m["primary"] in ("src_mod", "tr_mod") for m in per_msg.values())
 
     rel_path = archive_path.relative_to(ROOT).as_posix()
-    row = (f"| {build_date.isoformat()} | [{build}]({rel_path}) "
-           f"| {added} | {modified} | {removed} |\n")
+    row = (
+        f"| {build_date.isoformat()} | [{build}]({rel_path}) "
+        f"| {added} | {modified} | {removed} |\n"
+    )
 
     index_path = ROOT / f"CHANGELOG_{server.upper()}.md"
     _prepend_index_row(index_path, server_lower, row)
@@ -476,8 +470,7 @@ def archive_build_changelog(server: str, build: int, build_date: date, md: str,
 
 
 def load_json(path: Path) -> dict:
-    return json.loads(path.read_text(
-        encoding="utf-8")) if path.exists() else {}
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
 # ---------------------------------------------------------------------------
@@ -498,8 +491,7 @@ def generate_changelog(
     """
     server_lower = server.lower()
     new_dir = LATEST_DIR / server_lower
-    prev_dir = Path(
-        old_json_dir) if old_json_dir else LATEST_DIR / server_lower
+    prev_dir = Path(old_json_dir) if old_json_dir else LATEST_DIR / server_lower
 
     diffs = {}
     for lang in changed_langs:
@@ -538,16 +530,16 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
 
-    summary, md, diffs = generate_changelog(args.server.upper(),
-                                            args.build,
-                                            args.langs,
-                                            old_json_dir=args.old_dir)
+    summary, md, diffs = generate_changelog(
+        args.server.upper(), args.build, args.langs, old_json_dir=args.old_dir
+    )
     if md:
         out_path = args.output or Path(f"changes_{args.build}.md")
         out_path.write_text(md, encoding="utf-8")
         print(f"Wrote {out_path}")
-        archive_path = archive_build_changelog(args.server.upper(), args.build,
-                                               date.today(), md, diffs)
+        archive_path = archive_build_changelog(
+            args.server.upper(), args.build, date.today(), md, diffs
+        )
         print(f"Archived → {archive_path}")
     else:
         print("No changes detected.")

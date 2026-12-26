@@ -39,29 +39,27 @@ LATEST_DIR = ROOT / "latest"
 PREFERRED_LANG_ORDER = ["en", "de", "es", "fr", "it", "ja", "ko", "ru", "zh"]
 
 
-def discover_languages(server_dir: Path,
-                       requested: list[str] | None) -> list[str]:
+def discover_languages(server_dir: Path, requested: list[str] | None) -> list[str]:
     """Return the list of language keys to load, in stable column order."""
     available = sorted(p.stem for p in server_dir.glob("*.json"))
     if requested:
         if missing := [lang for lang in requested if lang not in available]:
             print(
                 f"WARNING: requested language(s) not found on disk: {missing}",
-                file=sys.stderr)
+                file=sys.stderr,
+            )
         langs = [lang for lang in requested if lang in available]
     else:
         langs = available
 
     ordered = [lang for lang in PREFERRED_LANG_ORDER if lang in langs]
-    ordered += sorted(lang for lang in langs
-                      if lang not in PREFERRED_LANG_ORDER)
+    ordered += sorted(lang for lang in langs if lang not in PREFERRED_LANG_ORDER)
     return ordered
 
 
 def load_lang_json(server_dir: Path, lang: str) -> dict:
     path = server_dir / f"{lang}.json"
-    return json.loads(path.read_text(
-        encoding="utf-8")) if path.exists() else {}
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
 def build_matcher(keyword: str, use_regex: bool, ignore_case: bool):
@@ -75,8 +73,13 @@ def build_matcher(keyword: str, use_regex: bool, ignore_case: bool):
     return lambda text: keyword in text
 
 
-def search(server: str, keyword: str, languages: list[str] | None,
-           use_regex: bool, ignore_case: bool) -> tuple[list[str], list[dict]]:
+def search(
+    server: str,
+    keyword: str,
+    languages: list[str] | None,
+    use_regex: bool,
+    ignore_case: bool,
+) -> tuple[list[str], list[dict]]:
     """
     Returns (column_langs, rows) where each row is
     {"messageID": str, lang: text, ...} for every matching MessageID.
@@ -86,8 +89,7 @@ def search(server: str, keyword: str, languages: list[str] | None,
         raise FileNotFoundError(f"No archive found at {server_dir}")
 
     all_langs = discover_languages(server_dir, None)
-    search_langs = discover_languages(server_dir,
-                                      languages) if languages else all_langs
+    search_langs = discover_languages(server_dir, languages) if languages else all_langs
 
     # Load every language file once (needed for full-row context even if we
     # only *search* a subset of languages).
@@ -124,8 +126,7 @@ def search(server: str, keyword: str, languages: list[str] | None,
         row = {"messageID": msg_id}
         for lang in all_langs:
             entry = data[lang].get(msg_id, {})
-            row[lang] = entry.get("en", "") if lang == "en" else entry.get(
-                lang, "")
+            row[lang] = entry.get("en", "") if lang == "en" else entry.get(lang, "")
         rows.append(row)
 
     return all_langs, rows
@@ -149,44 +150,49 @@ def write_tsv(path: Path, langs: list[str], rows: list[dict]) -> None:
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write("\t".join(fieldnames) + "\n")
         for row in rows:
-            f.write("\t".join(
-                _tsv_safe(str(row.get(field, "")))
-                for field in fieldnames) + "\n")
+            f.write(
+                "\t".join(_tsv_safe(str(row.get(field, ""))) for field in fieldnames)
+                + "\n"
+            )
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Search EVE localisation archive for "
-        "a keyword and export matches to TSV.")
+        "a keyword and export matches to TSV."
+    )
     parser.add_argument("server", choices=["TQ", "SISI", "tq", "sisi"])
-    parser.add_argument("keyword",
-                        help="Substring or regex pattern to search for")
+    parser.add_argument("keyword", help="Substring or regex pattern to search for")
     parser.add_argument(
         "--regex",
         action="store_true",
-        help="Treat keyword as a regular expression (default: plain substring)"
+        help="Treat keyword as a regular expression (default: plain substring)",
     )
     parser.add_argument(
         "--case-sensitive",
         action="store_true",
-        help="Case-sensitive match (default: case-insensitive)")
+        help="Case-sensitive match (default: case-insensitive)",
+    )
     parser.add_argument(
         "--lang",
         type=str,
         default=None,
         help="Comma-separated language codes to search in, e.g. 'en,zh' "
-        "(default: search all available languages)")
+        "(default: search all available languages)",
+    )
     parser.add_argument(
         "-o",
         "--output",
         type=Path,
         default=None,
-        help="Output TSV path (default: {server}_{keyword}_matches.tsv)")
+        help="Output TSV path (default: {server}_{keyword}_matches.tsv)",
+    )
     args = parser.parse_args()
 
     server = args.server.upper()
-    requested_langs = [lang.strip().lower()
-                       for lang in args.lang.split(",")] if args.lang else None
+    requested_langs = (
+        [lang.strip().lower() for lang in args.lang.split(",")] if args.lang else None
+    )
 
     langs, rows = search(
         server,

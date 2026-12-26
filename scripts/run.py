@@ -62,8 +62,7 @@ def rollback_on_failure(server: str) -> Iterator[Path]:
         try:
             yield old_json_dir
         except BaseException:  # includes Ctrl+C
-            print(f"[{server}] Failed, restoring previous files...",
-                  file=sys.stderr)
+            print(f"[{server}] Failed, restoring previous files...", file=sys.stderr)
             shutil.rmtree(latest, ignore_errors=True)
             if had_latest:
                 shutil.copytree(old_json_dir, latest)
@@ -74,8 +73,7 @@ def rollback_on_failure(server: str) -> Iterator[Path]:
             raise
 
 
-def update_archive(server: str, build: int, changed: dict,
-                   old_json_dir: Path) -> None:
+def update_archive(server: str, build: int, changed: dict, old_json_dir: Path) -> None:
     """Merge the new pickles and archive the changelog."""
     # English is merged first so other languages can reference it
     exported = merge_module.export_changed(server, changed)
@@ -90,22 +88,24 @@ def update_archive(server: str, build: int, changed: dict,
             print(f"[{server}] Synced stale 'en' fields for: {synced}")
 
     _, md, diffs = changelog_module.generate_changelog(
-        server, build, list(changed), old_json_dir=old_json_dir)
+        server, build, list(changed), old_json_dir=old_json_dir
+    )
     if not md:
         print(f"[{server}] No content differences.")
         return
 
     archive_path = changelog_module.archive_build_changelog(
-        server, build, date.today(), md, diffs)
+        server, build, date.today(), md, diffs
+    )
     print(f"[{server}] Archived changelog → {archive_path}")
 
 
 def process_server(server: str, force: bool = False) -> None:
     """Run the full pipeline for *server*."""
     server = server.upper()
-    print(f"\n{'='*60}")
+    print(f"\n{'=' * 60}")
     print(f"  Processing {server}")
-    print(f"{'='*60}\n")
+    print(f"{'=' * 60}\n")
 
     result = fetch_module.fetch_server(server, force=force)
     build, changed = result["build"], result["changed"]
@@ -128,8 +128,7 @@ def process_server(server: str, force: bool = False) -> None:
 if __name__ == "__main__":
     import argparse
 
-    parser = argparse.ArgumentParser(
-        description="EVE localisation archive pipeline.")
+    parser = argparse.ArgumentParser(description="EVE localisation archive pipeline.")
     parser.add_argument(
         "servers",
         nargs="+",

@@ -91,8 +91,10 @@ def export_language(server: str, lang: str, pickle_path: Path) -> Path:
     en_pickle = PICKLES_DIR / server_lower / "localization_fsd_en-us.pickle"
 
     if lang != "en-us" and not en_pickle.exists():
-        raise FileNotFoundError(f"English pickle not found at {en_pickle}. "
-                                "Fetch en-us first or pass --force.")
+        raise FileNotFoundError(
+            f"English pickle not found at {en_pickle}. "
+            "Fetch en-us first or pass --force."
+        )
 
     # Normalise output language key: en-us → en
     output_key = "en" if lang == "en-us" else lang
@@ -209,15 +211,15 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser(
-        description="Merge EVE localisation pickles to JSON.")
+        description="Merge EVE localisation pickles to JSON."
+    )
     parser.add_argument("server", choices=["TQ", "SISI", "tq", "sisi"])
     parser.add_argument("lang", help='Language code, e.g. "zh", "ja", "en-us"')
     args = parser.parse_args()
 
     server = args.server.upper()
     lang = args.lang.lower()
-    pickle_file = PICKLES_DIR / server.lower(
-    ) / f"localization_fsd_{lang}.pickle"
+    pickle_file = PICKLES_DIR / server.lower() / f"localization_fsd_{lang}.pickle"
     if not pickle_file.exists():
         print(f"Pickle not found: {pickle_file}")
         raise SystemExit(1)

@@ -46,7 +46,6 @@ def newest_build(server: str) -> tuple[int, str] | None:
 
 
 class GitHub:
-
     def __init__(self) -> None:
         token = os.environ.get("GITHUB_TOKEN")
         repo = os.environ.get("GITHUB_REPO")
@@ -54,17 +53,17 @@ class GitHub:
             raise RuntimeError("GITHUB_TOKEN and GITHUB_REPO must be set.")
         self.base = f"https://api.github.com/repos/{repo}"
         self.session = requests.Session()
-        self.session.headers.update({
-            "Authorization": f"Bearer {token}",
-            "Accept": "application/vnd.github+json",
-            "X-GitHub-Api-Version": "2022-11-28",
-        })
+        self.session.headers.update(
+            {
+                "Authorization": f"Bearer {token}",
+                "Accept": "application/vnd.github+json",
+                "X-GitHub-Api-Version": "2022-11-28",
+            }
+        )
 
-    def request(self,
-                method: str,
-                url: str,
-                allow: tuple[int, ...] = (),
-                **kwargs) -> requests.Response:
+    def request(
+        self, method: str, url: str, allow: tuple[int, ...] = (), **kwargs
+    ) -> requests.Response:
         """Call the API; raise on errors other than the *allow* statuses."""
         if not url.startswith("https://"):
             url = f"{self.base}/{url}"
@@ -76,7 +75,7 @@ class GitHub:
 
     def is_published(self, tag: str) -> bool:
         """Drafts are not returned by this endpoint."""
-        r = self.request("GET", f"releases/tags/{tag}", allow=(404, ))
+        r = self.request("GET", f"releases/tags/{tag}", allow=(404,))
         return r.status_code == 200
 
     def clear_leftovers(self, tag: str) -> None:
@@ -86,31 +85,38 @@ class GitHub:
                 print(f"Deleting stale draft {release['id']}")
                 self.request("DELETE", f"releases/{release['id']}")
         # 422: the ref does not exist
-        self.request("DELETE", f"git/refs/tags/{tag}", allow=(422, ))
+        self.request("DELETE", f"git/refs/tags/{tag}", allow=(422,))
 
-    def upload(self, release: dict, name: str, path: Path,
-               content_type: str) -> None:
+    def upload(self, release: dict, name: str, path: Path, content_type: str) -> None:
         data = path.read_bytes()
-        self.request("POST",
-                     release["upload_url"].split("{")[0],
-                     params={"name": name},
-                     headers={"Content-Type": content_type},
-                     data=data,
-                     timeout=120)
+        self.request(
+            "POST",
+            release["upload_url"].split("{")[0],
+            params={"name": name},
+            headers={"Content-Type": content_type},
+            data=data,
+            timeout=120,
+        )
         print(f"  ✓ {name} ({len(data):,} bytes)")
 
 
-def publish_release(github: GitHub, server: str, build: int,
-                    changelog_path: str) -> str:
+def publish_release(
+    github: GitHub, server: str, build: int, changelog_path: str
+) -> str:
     """Create a draft, upload all assets, then publish.  Returns the URL."""
     server_lower = server.lower()
     tag = f"{server_lower}-{build}"
     md_path = ROOT / changelog_path
     summary = md_path.read_text(encoding="utf-8").split("\n## Details")[0]
 
-    assets = [(f"{lang}_{build}.json",
-               LATEST_DIR / server_lower / f"{lang}.json", "application/json")
-              for lang in _SUMMARY_ROW.findall(summary)]
+    assets = [
+        (
+            f"{lang}_{build}.json",
+            LATEST_DIR / server_lower / f"{lang}.json",
+            "application/json",
+        )
+        for lang in _SUMMARY_ROW.findall(summary)
+    ]
     assets.append((f"changes_{build}.md", md_path, "text/markdown"))
     # Fail before touching GitHub, e.g. if the sparse checkout is incomplete
     if missing := [str(path) for _, path, _ in assets if not path.exists()]:
@@ -123,37 +129,39 @@ def publish_release(github: GitHub, server: str, build: int,
         json={
             "tag_name": tag,
             "name": f"{server} Build {build}",
-            "body": summary.replace(f"# Build {build}",
-                                    f"# [Build {build}]({changelog_path})", 1),
+            "body": summary.replace(
+                f"# Build {build}", f"# [Build {build}]({changelog_path})", 1
+            ),
             "draft": True,
             "prerelease": server == "SISI",
-        }).json()
+        },
+    ).json()
 
     for name, path, content_type in assets:
         github.upload(release, name, path, content_type)
 
-    published = github.request("PATCH",
-                               f"releases/{release['id']}",
-                               json={
-                                   "draft": False
-                               }).json()
+    published = github.request(
+        "PATCH", f"releases/{release['id']}", json={"draft": False}
+    ).json()
     return published["html_url"]
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Publish the GitHub Release for the newest build.")
+        description="Publish the GitHub Release for the newest build."
+    )
     parser.add_argument("server", choices=["TQ", "SISI", "tq", "sisi"])
-    parser.add_argument("--check",
-                        action="store_true",
-                        help="Only report whether the release is missing")
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="Only report whether the release is missing",
+    )
     args = parser.parse_args()
     server = args.server.upper()
 
     newest = newest_build(server)
     github = GitHub() if newest else None
-    missing = bool(newest) and not github.is_published(
-        f"{server.lower()}-{newest[0]}")
+    missing = bool(newest) and not github.is_published(f"{server.lower()}-{newest[0]}")
 
     if args.check:
         print(f"missing={str(missing).lower()}")

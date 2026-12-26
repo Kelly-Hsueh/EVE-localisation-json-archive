@@ -86,7 +86,8 @@ def get_resfileindex_url(build: int) -> str:
             if len(parts) >= 2:
                 return f"{BASE_BINARY}/{parts[1]}"
     raise RuntimeError(
-        f"app:/resfileindex.txt entry not found in build manifest {build}")
+        f"app:/resfileindex.txt entry not found in build manifest {build}"
+    )
 
 
 # Language codes that appear in the resfileindex but are NOT real
@@ -115,13 +116,12 @@ def parse_resfileindex(content: str) -> dict[str, dict]:
             lang = m[1].lower()
             if lang in _NON_LANGUAGE_ENTRIES:
                 print(
-                    "\033[31m[WARNING] Skipping non-language entry: "
-                    f"{lang}\033[0m",
-                    file=sys.stderr)
+                    f"\033[31m[WARNING] Skipping non-language entry: {lang}\033[0m",
+                    file=sys.stderr,
+                )
                 continue
             entries[lang] = {
-                "resource_path":
-                f"res:/localizationfsd/localization_fsd_{lang}.pickle",
+                "resource_path": f"res:/localizationfsd/localization_fsd_{lang}.pickle",
                 "download_path": m[2],
                 "hash": m[3],
             }
@@ -205,8 +205,9 @@ def fetch_server(server: str, force: bool = False) -> dict:
             print(f"[{server}] {lang}: hash unchanged, skipping.")
             continue
 
-        print(f"[{server}] {lang}: hash changed "
-              f"({old_hash} → {new_hash}), downloading...")
+        print(
+            f"[{server}] {lang}: hash changed ({old_hash} → {new_hash}), downloading..."
+        )
         pickle_path = _download_pickle(server, lang, info)
         changed[lang] = {"pickle_path": pickle_path, "hash": new_hash}
 
@@ -215,16 +216,17 @@ def fetch_server(server: str, force: bool = False) -> dict:
     # persisted between runner runs, so fetch it as a merge dependency.  It
     # is deliberately kept out of `changed` so it isn't reported as a change.
     if changed and "en-us" not in changed and "en-us" in entries:
-        print(f"[{server}] en-us: hash unchanged, but downloading anyway "
-              "(required as merge base for other changed languages)...")
+        print(
+            f"[{server}] en-us: hash unchanged, but downloading anyway "
+            "(required as merge base for other changed languages)..."
+        )
         _download_pickle(server, "en-us", entries["en-us"])
 
     return {
         "server": server,
         "build": build,
         "changed": changed,
-        "all_hashes": {lang: info["hash"]
-                       for lang, info in entries.items()},
+        "all_hashes": {lang: info["hash"] for lang, info in entries.items()},
     }
 
 
@@ -237,24 +239,25 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser(
         description="Download changed EVE localisation pickles "
-        "(does not update state/).")
+        "(does not update state/)."
+    )
     parser.add_argument("server", choices=["TQ", "SISI", "tq", "sisi"])
-    parser.add_argument("--force",
-                        action="store_true",
-                        help="Re-download all regardless of hash")
+    parser.add_argument(
+        "--force", action="store_true", help="Re-download all regardless of hash"
+    )
     args = parser.parse_args()
 
     result = fetch_server(args.server.upper(), force=args.force)
     print(
         json.dumps(
-            {k: v
-             for k, v in result.items() if k != "changed"},
+            {k: v for k, v in result.items() if k != "changed"},
             indent=2,
-        ))
+        )
+    )
     if result["changed"]:
         print(
-            "\033[32m[SUCCESS] Changed languages: "
-            f"{list(result['changed'])}\033[0m",
-            file=sys.stderr)
+            f"\033[32m[SUCCESS] Changed languages: {list(result['changed'])}\033[0m",
+            file=sys.stderr,
+        )
     else:
         print("\033[33m[NOTICE] No languages changed.\033[0m", file=sys.stderr)
